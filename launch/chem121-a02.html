@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHEM&amp;121 A02 · Where the Electrons Go</title>
+<style>
+  @font-face { font-family: 'Source Sans 3'; font-weight: 400; src: url(../fonts/source-sans-3-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 600; src: url(../fonts/source-sans-3-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 700; src: url(../fonts/source-sans-3-latin-700-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Serif 4'; font-weight: 700; src: url(../fonts/source-serif-4-latin-700-normal.woff2) format('woff2'); }
+  :root {
+    --bg: #F5F7F6; --surface: #FFFFFF; --ink: #17211E; --ink-soft: #445048;
+    --primary: #1D5C6B; --primary-dark: #143F49; --tint: #E4EEEC;
+    --warn-tint: #F6EBD9; --warn-border: #C98A2E; --border: #D8DDD9; --code-bg: #EDF2F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10171A; --surface: #16201F; --ink: #E8EDEA; --ink-soft: #AFC0B8;
+      --primary: #7FC3CE; --primary-dark: #9AD3DC; --tint: #1B2D2C;
+      --warn-tint: #2B2416; --warn-border: #8A6423; --border: #2A3936; --code-bg: #1C2725;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 'Source Sans 3', -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  .back { display: inline-block; margin-bottom: 12px; color: var(--primary); font-weight: 600; text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  .band { display: inline-block; background: var(--primary-dark); color: var(--bg); font-weight: 700; font-size: 13px; letter-spacing: .04em; padding: 3px 10px; border-radius: 4px; }
+  h1 { font-family: 'Source Serif 4', Georgia, serif; color: var(--primary-dark); font-size: 30px; line-height: 1.2; margin: 10px 0 6px; }
+  h3 { font-size: 19px; color: var(--primary-dark); border-bottom: 2px solid var(--border); padding-bottom: 3px; margin: 26px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 22px 18px; }
+  ul { padding-left: 22px; } li { margin-bottom: 4px; }
+  .watch { background: var(--warn-tint); border-left: 4px solid var(--warn-border); padding: 8px 12px; border-radius: 4px; }
+  .check { background: var(--tint); border-left: 4px solid var(--primary); padding: 8px 12px; border-radius: 4px; }
+  .answer { display: block; margin-top: 4px; color: var(--ink-soft); }
+  .work, .boxes { font-variant-numeric: tabular-nums; background: var(--code-bg); padding: 6px 12px; border-radius: 4px; }
+  .boxes { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .03em; }
+  blockquote { margin: 14px 0; padding: 8px 14px; border: 1px dashed var(--primary); border-radius: 6px; background: var(--surface); font-size: 15.5px; }
+  blockquote p { margin: 0; }
+  .printbtn { float: right; font: inherit; font-size: 14px; color: var(--primary); background: none; border: 1px solid var(--primary); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+  @media print {
+    @page { size: Letter; margin: 0.45in; }
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --ink-soft: #333; --primary: #1D5C6B; --primary-dark: #143F49; --tint: #EEF3F2; --warn-tint: #FBF3E6; --code-bg: #F3F5F4; --border: #ccc; }
+    body { font-size: 11.6px; line-height: 1.4; background: #fff; }
+    main { max-width: none; padding: 0; }
+    .back, .printbtn { display: none; }
+    .card { border: none; padding: 0; }
+    h1 { font-size: 19px; margin: 4px 0 2px; }
+    h3 { font-size: 12.5px; margin: 9px 0 3px; padding-bottom: 1px; }
+    p, ul { margin: 3px 0; }
+    .watch, .check, .work, .boxes, blockquote { padding: 3px 8px; margin: 4px 0; font-size: inherit; break-inside: avoid; }
+    .band { background: none; color: #143F49; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html#chem121-covered">← What's Covered</a>
+  <button class="printbtn" onclick="window.print()">Print</button>
+  <div class="band">CHEM&amp;121 · WEEK 1 · A02 ONE-PAGER</div>
+  <h1>Where the Electrons Go</h1>
+  <div class="card">
+<p><em>Your way into A02. Read it, copy it into your comp notebook, then start the activity in your Chemfolio.</em></p>
+<h3>Obj 0–1 · Shells, subshells and orbitals</h3>
+<ul>
+<li>Shell <em>n</em> has <em>n</em> subshells: shell 1 has 1s; shell 2 has 2s and 2p; shell 3 has 3s, 3p and 3d.</li>
+<li>s has 1 orbital, p has 3, and d has 5. <strong>Each orbital holds 2 electrons</strong>, so s holds 2, p holds 6 and d holds 10.</li>
+</ul>
+<h3>Obj 1–2 · Configurations and box diagrams</h3>
+<p>Fill from the lowest energy up: <strong>1s → 2s → 2p → 3s → 3p → 4s</strong>. The superscripts count the electrons in each subshell, and they add up to the total.</p>
+<p>In a box diagram, each box is an orbital and each arrow is an electron.</p>
+<p><em>Example:</em> nitrogen (7 electrons): <strong>1s² 2s² 2p³</strong></p>
+<p class="boxes">1s [↑↓]&nbsp;&nbsp;&nbsp;2s [↑↓]&nbsp;&nbsp;&nbsp;2p [↑][↑][↑]</p><p class="watch"><strong>Watch out:</strong> put one arrow in <em>each</em> box of a subshell before you pair any. Nitrogen's three 2p electrons spread out, one per box.</p><p class="check"><strong>Check:</strong> Write the configuration and box diagram for sulfur (16).<br><span class="answer"><em>Answer:</em> 1s² 2s² 2p⁶ 3s² 3p⁴. Its 3p boxes are [↑↓][↑][↑].</span></p><h3>Obj 2–3 · Valence electrons and the octet</h3>
+<p><strong>Valence electrons</strong> are in the outermost shell. Atoms are most stable with 8 (H and He with 2), the noble-gas arrangement, and they gain or lose electrons to get there. Na (1 valence) → Na⁺. O (6 valence) → O²⁻.</p>
+<blockquote>
+<p><strong>How do we know about shells, and why it matters later.</strong> Ionization energy (IE) is the energy needed to remove one electron. Across a row, IE climbs to a peak at each noble gas (He 2.37, Ne 2.08, Ar 1.52 MJ/mol), then drops sharply at the next element (Li 0.52, Na 0.50, K 0.42). That drop means a new shell has started, farther from the nucleus. The same pull of the nucleus on its electrons explains the periodic trends you&#39;ll use from here on. Across a row, atoms get <em>smaller</em>, because more protons pull on the same shell, and electronegativity <em>rises</em>. Down a group, atoms get <em>larger</em>, because there are more shells, and IE and electronegativity <em>fall</em>.</p>
+</blockquote>
+<h3>Obj 4 · Noble-gas shorthand and the d block</h3>
+<p>Put the previous noble gas in brackets, then add what comes after it. <em>Examples:</em> K (19) = <strong>[Ar] 4s¹</strong>. Mn (25) = <strong>[Ar] 4s² 3d⁵</strong>.</p>
+<p class="watch"><strong>Watch out:</strong> 3d fills <em>after</em> 4s, one shell behind its row: <strong>4s → 3d → 4p</strong>. From there, read the periodic table row by row. Each block tells you which subshell comes next.</p><h3>Obj 5 · Valence electrons from a configuration</h3>
+<p>Count only the s and p electrons of the <strong>highest shell number</strong>. Ge = [Ar] 4s² 3d¹⁰ 4p² has 2 + 2 = <strong>4</strong> valence electrons.</p>
+<p class="watch"><strong>Watch out:</strong> don't count the 3d electrons as valence. They sit in an inner shell.</p><p class="check"><strong>Check:</strong> Write the noble-gas configuration for selenium (34). How many valence electrons does it have, and what ion does it form?<br><span class="answer"><em>Answer:</em> [Ar] 4s² 3d¹⁰ 4p⁴. That's 6 valence electrons, so it gains 2 → <strong>Se²⁻</strong>.</span></p><h3>For your notes</h3>
+<ul>
+<li>Each orbital holds 2 electrons: s = 2, p = 6, d = 10. Box diagrams: one arrow per box before pairing.</li>
+<li>Noble-gas shorthand: [previous noble gas] + the rest. 3d fills after 4s.</li>
+<li>Valence electrons = s + p of the highest shell. Atoms gain or lose electrons to reach 8.</li>
+</ul>
+<p><strong>Where to go next:</strong> start at Obj 0 in your Chemfolio. Use the video key to check your work <em>after</em> you&#39;ve tried it.</p>
+
+  </div>
+</main>
+</body>
+</html>

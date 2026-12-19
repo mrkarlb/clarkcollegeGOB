@@ -22,6 +22,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Lab: Safety orientation; significant figures applied to measurement
   and calculation; density of an unknown; dimensional analysis
 - Required Reading: Smith Ch. 2 (2.1–2.8)
+- One-pagers: [A01 · Atoms, Isotopes and Atomic Mass](launch/chem121-a01.html), [A02 · Where the Electrons Go](launch/chem121-a02.html)
 
 <details>
 <summary>Weekly logistics</summary>

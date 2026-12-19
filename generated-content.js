@@ -44,7 +44,7 @@ const GENERATED = {
           "num": "1",
           "label": "Week 1",
           "title": "Atoms, Isotopes, and Electron Configuration",
-          "html": "<h2>Week 1: Atoms, Isotopes, and Electron Configuration</h2>\n<p><strong>What this week covers:</strong></p>\n<ul>\n<li>Elements, atomic structure, and isotopes (protons/neutrons)</li>\n<li>The periodic table; electronic structure and configuration (electrons)</li>\n<li>Valence electrons and periodic trends</li>\n<li>Lab: Safety orientation; significant figures applied to measurement\nand calculation; density of an unknown; dimensional analysis</li>\n<li>Required Reading: Smith Ch. 2 (2.1–2.8)</li>\n</ul>\n<details>\n<summary>Weekly logistics</summary><ul>\n<li>Activity: A01 (2.1–2.3)</li>\n<li>Activity: A02 (2.4–2.8)</li>\n<li>Lab 1</li>\n</ul>\n</details>\n"
+          "html": "<h2>Week 1: Atoms, Isotopes, and Electron Configuration</h2>\n<p><strong>What this week covers:</strong></p>\n<ul>\n<li>Elements, atomic structure, and isotopes (protons/neutrons)</li>\n<li>The periodic table; electronic structure and configuration (electrons)</li>\n<li>Valence electrons and periodic trends</li>\n<li>Lab: Safety orientation; significant figures applied to measurement\nand calculation; density of an unknown; dimensional analysis</li>\n<li>Required Reading: Smith Ch. 2 (2.1–2.8)</li>\n<li>One-pagers: <a href=\"launch/chem121-a01.html\">A01 · Atoms, Isotopes and Atomic Mass</a>, <a href=\"launch/chem121-a02.html\">A02 · Where the Electrons Go</a></li>\n</ul>\n<details>\n<summary>Weekly logistics</summary><ul>\n<li>Activity: A01 (2.1–2.3)</li>\n<li>Activity: A02 (2.4–2.8)</li>\n<li>Lab 1</li>\n</ul>\n</details>\n"
         },
         {
           "id": "week-2",

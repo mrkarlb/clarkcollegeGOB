@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHEM&amp;121 A01 · Atoms, Isotopes and Atomic Mass</title>
+<style>
+  @font-face { font-family: 'Source Sans 3'; font-weight: 400; src: url(../fonts/source-sans-3-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 600; src: url(../fonts/source-sans-3-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 700; src: url(../fonts/source-sans-3-latin-700-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Serif 4'; font-weight: 700; src: url(../fonts/source-serif-4-latin-700-normal.woff2) format('woff2'); }
+  :root {
+    --bg: #F5F7F6; --surface: #FFFFFF; --ink: #17211E; --ink-soft: #445048;
+    --primary: #1D5C6B; --primary-dark: #143F49; --tint: #E4EEEC;
+    --warn-tint: #F6EBD9; --warn-border: #C98A2E; --border: #D8DDD9; --code-bg: #EDF2F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10171A; --surface: #16201F; --ink: #E8EDEA; --ink-soft: #AFC0B8;
+      --primary: #7FC3CE; --primary-dark: #9AD3DC; --tint: #1B2D2C;
+      --warn-tint: #2B2416; --warn-border: #8A6423; --border: #2A3936; --code-bg: #1C2725;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 'Source Sans 3', -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  .back { display: inline-block; margin-bottom: 12px; color: var(--primary); font-weight: 600; text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  .band { display: inline-block; background: var(--primary-dark); color: var(--bg); font-weight: 700; font-size: 13px; letter-spacing: .04em; padding: 3px 10px; border-radius: 4px; }
+  h1 { font-family: 'Source Serif 4', Georgia, serif; color: var(--primary-dark); font-size: 30px; line-height: 1.2; margin: 10px 0 6px; }
+  h3 { font-size: 19px; color: var(--primary-dark); border-bottom: 2px solid var(--border); padding-bottom: 3px; margin: 26px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 22px 18px; }
+  ul { padding-left: 22px; } li { margin-bottom: 4px; }
+  .watch { background: var(--warn-tint); border-left: 4px solid var(--warn-border); padding: 8px 12px; border-radius: 4px; }
+  .check { background: var(--tint); border-left: 4px solid var(--primary); padding: 8px 12px; border-radius: 4px; }
+  .answer { display: block; margin-top: 4px; color: var(--ink-soft); }
+  .work, .boxes { font-variant-numeric: tabular-nums; background: var(--code-bg); padding: 6px 12px; border-radius: 4px; }
+  .boxes { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .03em; }
+  blockquote { margin: 14px 0; padding: 8px 14px; border: 1px dashed var(--primary); border-radius: 6px; background: var(--surface); font-size: 15.5px; }
+  blockquote p { margin: 0; }
+  .printbtn { float: right; font: inherit; font-size: 14px; color: var(--primary); background: none; border: 1px solid var(--primary); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+  @media print {
+    @page { size: Letter; margin: 0.45in; }
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --ink-soft: #333; --primary: #1D5C6B; --primary-dark: #143F49; --tint: #EEF3F2; --warn-tint: #FBF3E6; --code-bg: #F3F5F4; --border: #ccc; }
+    body { font-size: 11.6px; line-height: 1.4; background: #fff; }
+    main { max-width: none; padding: 0; }
+    .back, .printbtn { display: none; }
+    .card { border: none; padding: 0; }
+    h1 { font-size: 19px; margin: 4px 0 2px; }
+    h3 { font-size: 12.5px; margin: 9px 0 3px; padding-bottom: 1px; }
+    p, ul { margin: 3px 0; }
+    .watch, .check, .work, .boxes, blockquote { padding: 3px 8px; margin: 4px 0; font-size: inherit; break-inside: avoid; }
+    .band { background: none; color: #143F49; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html#chem121-covered">← What's Covered</a>
+  <button class="printbtn" onclick="window.print()">Print</button>
+  <div class="band">CHEM&amp;121 · WEEK 1 · A01 ONE-PAGER</div>
+  <h1>Atoms, Isotopes and Atomic Mass</h1>
+  <div class="card">
+<p><em>Your way into A01. Read it, copy it into your comp notebook, then start the activity in your Chemfolio.</em></p>
+<h3>Obj 0–1 · What&#39;s in an atom, and what makes it that element</h3>
+<ul>
+<li><strong>Protons</strong> (+) and <strong>neutrons</strong> (no charge) sit in the nucleus. <strong>Electrons</strong> (−) are outside it.</li>
+<li>The <strong>atomic number</strong> is the number of protons. It <em>is</em> the element&#39;s identity: every atom with 12 protons is magnesium.</li>
+<li>In a neutral atom, electrons = protons. An <strong>ion</strong> has gained or lost electrons.</li>
+</ul>
+<p><em>Example:</em> a neutral Mg atom has 12 protons and 12 electrons. The ion Mg²⁺ still has 12 protons but only 10 electrons: +12 − 10 = +2.</p>
+<p class="watch"><strong>Watch out:</strong> an ion changes its <em>electrons</em>, never its protons. Change the protons and you have a different element.</p><h3>Obj 2 · Isotopes and the mass number</h3>
+<ul>
+<li><strong>Isotopes</strong> are atoms of the same element (same protons) with different numbers of neutrons.</li>
+<li><strong>Mass number</strong> = protons + neutrons. It&#39;s always a whole number.</li>
+<li>In the nuclide symbol ²⁵₁₂Mg, the top number is the mass number and the bottom number is the atomic number.</li>
+</ul>
+<p><em>Example:</em> ¹³₆C has 6 protons, so neutrons = 13 − 6 = <strong>7</strong>. It&#39;s neutral, so it has 6 electrons.</p>
+<p class="check"><strong>Check:</strong> How many protons, neutrons and electrons are in ²⁶₁₂Mg?<br><span class="answer"><em>Answer:</em> 12 protons, 14 neutrons, 12 electrons.</span></p><h3>Obj 3 · Average atomic mass, a weighted average</h3>
+<p class="watch"><strong>Watch out:</strong> the mass on the periodic table is <em>not</em> the mass number. It's the average mass of an element's atoms, weighted by how common each isotope is, so it's rarely a whole number.</p><p><em>Marbles first:</em> 25% of a bag of marbles weigh 5.00 g each, and 75% weigh 7.00 g. Write each percent as a decimal (25% = 0.2500, 75% = 0.7500), multiply by its mass, and add:</p>
+<p class="work">(0.2500 × 5.00 g) + (0.7500 × 7.00 g) = <strong>6.50 g</strong></p><p>No single marble weighs 6.50 g. It&#39;s an average.</p>
+<p><em>Now carbon:</em> 98.89% ¹²₆C (12.00 amu) and 1.11% ¹³₆C (13.00 amu).</p>
+<p class="work">(0.9889 × 12.00) + (0.0111 × 13.00) = 11.87 + 0.14 = <strong>12.01 amu</strong></p><p>That&#39;s the number on the periodic table. It&#39;s just above 12 because almost every carbon atom is ¹²₆C.</p>
+<p class="check"><strong>Check:</strong> Magnesium is 78.99% ²⁴₁₂Mg (23.99 amu), 10.00% ²⁵₁₂Mg (24.99 amu) and 11.01% ²⁶₁₂Mg (25.98 amu). What is its average atomic mass?<br><span class="answer"><em>Answer:</em> (0.7899 × 23.99) + (0.1000 × 24.99) + (0.1101 × 25.98) = <strong>24.31 amu</strong></span></p><h3>For your notes</h3>
+<ul>
+<li>Atomic number = protons = identity. Ions change electrons, not protons.</li>
+<li>Mass number = protons + neutrons (a whole number). Isotopes differ only in neutrons.</li>
+<li>Average atomic mass = Σ (decimal abundance × isotope mass).</li>
+</ul>
+<p><strong>Where to go next:</strong> start at Obj 0 in your Chemfolio. Use the video key to check your work <em>after</em> you&#39;ve tried it.</p>
+
+  </div>
+</main>
+</body>
+</html>
