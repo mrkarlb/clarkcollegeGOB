@@ -28,7 +28,7 @@ If you read one part of this syllabus, read this one.
 | **The AI rule** | No AI-generated content in anything you submit — ever, no exceptions. See the AI Agreement below for the full policy. |
 | **If you fall behind** | No explanation needed. Late work loses 1% per hour after the due date, down to zero after about 5 days — then it can still be submitted for zero credit. See Late Work below for the full policy. |
 
-**Your grade in one line:** 2-1-1 Team Posts 15% · OOL Discussions 15% · Lab Experiments 25% · Exams 20% · ALEKS Problem Sets 15% · Final TYC Project 10%. **You need at least 65% in every one of these six categories to pass**, not just a passing overall average.
+**Your grade in one line:** 2-1-1 Team Posts 15% · OOL Discussions 15% · Lab Experiments 25% · Exams 20% · ALEKS Problem Sets 15% · Final TYC Project 10%. **You need at least 65% in every category except Exams to pass**, not just a passing overall average.
 
 ## Course Terms You'll See
 
@@ -295,7 +295,7 @@ These weights aren't arbitrary. Lab Experiments carry the most weight because th
 | ALEKS Problem Sets | 15% | Online adaptive homework for content practice |
 | Final TYC Project | 10% | Teach Your Community project — no final exam – details in the TYC Canvas module |
 
-**You must earn at least 65% in every one of the six grading categories above to pass this course — not just an overall passing average.** Falling below 65% in any single category, even with a passing overall grade, means you cannot pass.
+**You must earn at least 65% in each of the five non-exam grading categories above to pass this course — not just an overall passing average.** Falling below 65% in any one of those five, even with a passing overall grade, means you cannot pass. Exams have no minimum; they count toward your grade at their full weight.
 
 ## About the Lab Requirement
 
