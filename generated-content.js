@@ -34,10 +34,10 @@ const GENERATED = {
         "fullTitle": "CHEM&121: Introduction to Chemistry — What's Covered",
         "tabLabel": "CHEM&121",
         "courseKey": "chem121",
-        "term": "Fall 2026 (September 21 – December 10, 2026)",
+        "term": "Winter 2027 (January 4 – March 12, 2027)",
         "instructor": "Dr. Karl Bailey (Dr. B)"
       },
-      "introHtml": "<h1>What&#39;s Covered</h1>\n<p>Everything covered in this course, organized by topic and week — useful for comparing against an equivalent course at another institution, and for previewing what&#39;s ahead before the term starts.</p>\n<p><em>Built from the Fall 2026 Chemfolio schedule — first term using this material, so some groupings may shift slightly as the term settles in.</em></p>\n",
+      "introHtml": "<h1>What&#39;s Covered</h1>\n<p>Everything covered in this course, organized by topic and week — useful for comparing against an equivalent course at another institution, and for previewing what&#39;s ahead before the term starts.</p>\n<p><em>Built from the Chemfolio schedule — some groupings may shift slightly as the term settles in.</em></p>\n",
       "modules": [
         {
           "id": "week-1",
@@ -107,7 +107,7 @@ const GENERATED = {
           "num": "10",
           "label": "Week 10",
           "title": "Nuclear Energy, Medical Applications, and Final Project",
-          "html": "<h2>Week 10: Nuclear Energy, Medical Applications, and Final Project</h2>\n<p><strong>What this week covers:</strong></p>\n<ul>\n<li>Isotopes and radioactivity; nuclear reactions; half-life</li>\n<li>Detecting and measuring radioactivity; medical uses of radioisotopes</li>\n<li>Nuclear fission and fusion; medical imaging without radioactivity</li>\n<li>Lab: UV Radiation and Alginate Beads</li>\n<li>Final Project: Teach Your Community (TYC) — final exam assessment,\n10% of course grade, due Thursday, 12/10</li>\n<li>Required Reading: Smith Ch. 9 (9.1–9.7)</li>\n</ul>\n<details>\n<summary>Weekly logistics</summary><ul>\n<li>Activity: A19 (9.1–9.3)</li>\n<li>Activity: A20 (9.4–9.7)</li>\n<li>Lab 10</li>\n<li>Field trip / TYC Outline work sessions</li>\n<li>Also this week: Exam 5 (Ch. 8 + Ch. 9)</li>\n<li>Finals week: course potluck</li>\n<li>Calendar note: campus closed 11/25–11/26 during this content window</li>\n</ul>\n</details>\n"
+          "html": "<h2>Week 10: Nuclear Energy, Medical Applications, and Final Project</h2>\n<p><strong>What this week covers:</strong></p>\n<ul>\n<li>Isotopes and radioactivity; nuclear reactions; half-life</li>\n<li>Detecting and measuring radioactivity; medical uses of radioisotopes</li>\n<li>Nuclear fission and fusion; medical imaging without radioactivity</li>\n<li>Lab: UV Radiation and Alginate Beads</li>\n<li>Final Project: Teach Your Community (TYC) — final exam assessment,\n10% of course grade, due Friday, 3/12</li>\n<li>Required Reading: Smith Ch. 9 (9.1–9.7)</li>\n</ul>\n<details>\n<summary>Weekly logistics</summary><ul>\n<li>Activity: A19 (9.1–9.3)</li>\n<li>Activity: A20 (9.4–9.7)</li>\n<li>Lab 10</li>\n<li>Field trip / TYC Outline work sessions</li>\n<li>Also this week: Exam 5 (Ch. 8 + Ch. 9)</li>\n<li>Finals week: course potluck</li>\n</ul>\n</details>\n"
         }
       ]
     }
@@ -144,10 +144,10 @@ const GENERATED = {
         "fullTitle": "CHEM&131: Introduction to Organic and Biochemistry — What's Covered",
         "tabLabel": "CHEM&131",
         "courseKey": "chem131",
-        "term": "Fall 2026 (September 21 – December 10, 2026)",
+        "term": "Winter 2027 (January 4 – March 12, 2027)",
         "instructor": "Dr. Karl Bailey (Dr. B)"
       },
-      "introHtml": "<h1>What&#39;s Covered</h1>\n<p>Everything covered in this course, organized by topic and week — useful for comparing against an equivalent course at another institution, and for previewing what&#39;s ahead before the term starts.</p>\n<p><em>Built from the Fall 2026 Chemfolio schedule — first term using this material, so some groupings may shift slightly as the term settles in.</em></p>\n",
+      "introHtml": "<h1>What&#39;s Covered</h1>\n<p>Everything covered in this course, organized by topic and week — useful for comparing against an equivalent course at another institution, and for previewing what&#39;s ahead before the term starts.</p>\n<p><em>Built from the Chemfolio schedule — some groupings may shift slightly as the term settles in.</em></p>\n",
       "modules": [
         {
           "id": "week-1",
@@ -217,7 +217,7 @@ const GENERATED = {
           "num": "10",
           "label": "Week 10",
           "title": "Catabolism, Energy Expenditure, and Final Project",
-          "html": "<h2>Week 10: Catabolism, Energy Expenditure, and Final Project</h2>\n<p><strong>What this week covers:</strong></p>\n<ul>\n<li>Revisiting glycolysis (Week 6) and β-oxidation (Week 8) to account for every\nNADH, FADH₂, ATP, and GTP produced</li>\n<li>The fate of pyruvate; the citric acid cycle; electron transport chain and\noxidative phosphorylation; ATP yield from glucose</li>\n<li>Ketone bodies; amino acid metabolism and the urea cycle</li>\n<li>Lab: Seed Toxicology</li>\n<li>Final Project: Teach Your Community (TYC) — final exam assessment,\n10% of course grade, due Thursday, 12/10</li>\n<li>Required Reading: Smith Ch. 18 (18.4–18.11; 18.4 and 18.9 revisited from Weeks 6 and 8)</li>\n<li>Reactions guide: <a href=\"https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#pattern\">One Pattern, Used Again and Again</a>, <a href=\"https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#combustion\">Combustion: The Whole Trip at Once</a></li>\n</ul>\n<details>\n<summary>Weekly logistics</summary><ul>\n<li>Activity: A39 (18.4–18.8; revisits 18.4)</li>\n<li>Activity: A40 (18.8–18.11; revisits 18.9)</li>\n<li>Also this week: Exam 4 (Ch. 15, 17, and 18); TYC Outline work\ncontinues</li>\n<li>Finals week: course potluck</li>\n</ul>\n</details>\n"
+          "html": "<h2>Week 10: Catabolism, Energy Expenditure, and Final Project</h2>\n<p><strong>What this week covers:</strong></p>\n<ul>\n<li>Revisiting glycolysis (Week 6) and β-oxidation (Week 8) to account for every\nNADH, FADH₂, ATP, and GTP produced</li>\n<li>The fate of pyruvate; the citric acid cycle; electron transport chain and\noxidative phosphorylation; ATP yield from glucose</li>\n<li>Ketone bodies; amino acid metabolism and the urea cycle</li>\n<li>Lab: Seed Toxicology</li>\n<li>Final Project: Teach Your Community (TYC) — final exam assessment,\n10% of course grade, due Friday, 3/12</li>\n<li>Required Reading: Smith Ch. 18 (18.4–18.11; 18.4 and 18.9 revisited from Weeks 6 and 8)</li>\n<li>Reactions guide: <a href=\"https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#pattern\">One Pattern, Used Again and Again</a>, <a href=\"https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#combustion\">Combustion: The Whole Trip at Once</a></li>\n</ul>\n<details>\n<summary>Weekly logistics</summary><ul>\n<li>Activity: A39 (18.4–18.8; revisits 18.4)</li>\n<li>Activity: A40 (18.8–18.11; revisits 18.9)</li>\n<li>Also this week: Exam 4 (Ch. 15, 17, and 18); TYC Outline work\ncontinues</li>\n<li>Finals week: course potluck</li>\n</ul>\n</details>\n"
         }
       ]
     }

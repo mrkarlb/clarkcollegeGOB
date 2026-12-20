@@ -1,0 +1,201 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Clark College//Living Syllabus//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:CHEM&121 Schedule – Winter 2027 (TTh sections)
+X-WR-TIMEZONE:America/Los_Angeles
+BEGIN:VEVENT
+UID:121-tth-w27-0@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:CHEM&121 – Atoms and Isotopes (p/n)
+DESCRIPTION:Week 1 — Activity A01 (2.0-2.3): Atoms and Isotopes (p/n) | C
+ heck-In & Safety Scavenger Hunt\, Using Models\, Sci Notation\, Sig Figs
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-1@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:CHEM&121 – Atomic Orbitals and Electron Configuration (e)
+DESCRIPTION:Week 1 — Activity A02 (2.4-2.8): Atomic Orbitals and Electron
+  Configuration (e) | LAB1: Safety\; Sig Figs for measurements -> Soap\; Si
+ g Figs for calculations\; Density of Unknown\; Dimensional Analysis
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-2@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:CHEM&121 – Ionic Bonds
+DESCRIPTION:Week 2 — Activity A03 (3.0-3.6): Ionic Bonds | LAB2: Density\
+ , Seawater and Thermohaline Circulation
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-3@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:CHEM&121 – Covalent Bonds + Exam
+DESCRIPTION:Week 2 — Activity A04 (3.7-3.9): Covalent Bonds | Writing Wor
+ kshop 1 | Exam 1 – scale & structure of atoms (Ch.1+2\, no dimensional a
+ nalysis)
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-4@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:CHEM&121 – Polar Molecules
+DESCRIPTION:Week 3 — Activity A05 (3.10-3.12): Polar Molecules | LAB3: Mo
+ lecular Shapes and GHGs
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-5@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:CHEM&121 – IMFs
+DESCRIPTION:Week 3 — Activity A06 (4.0-4.4): IMFs | Writing Workshop 2 (f
+ inish LAB3 simulations)
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-6@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:CHEM&121 – States of Matter (equilibrium)
+DESCRIPTION:Week 4 — Activity A07 (4.5-4.7): States of Matter (equilibriu
+ m) | LAB4: Copper Cycle and AMD
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-7@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:CHEM&121 – Mass Balance and Moles
+DESCRIPTION:Week 4 — Activity A08 (5.0-5.4): Mass Balance and Moles | Lib
+ rary Visit 1 (finish LAB4 – weigh copper)
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-8@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:CHEM&121 – Stoichiometry + Exam
+DESCRIPTION:Week 5 — Activity A09 (5.5-5.8): Stoichiometry | LAB5 Day 1: 
+ Urban Gardens (soil sampling) | Exam 2 – Bonds\, Compounds\, Polarity\, 
+ IMFs (Ch.3+4)
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-9@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:CHEM&121 – Heat and Energy Diagrams
+DESCRIPTION:Week 5 — Activity A10 (5.9-5.10): Heat and Energy Diagrams | 
+ LAB5 Day 2 + Graphing Workshop
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-10@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:CHEM&121 – Equilibrium and Le Châtelier's Principle
+DESCRIPTION:Week 6 — Activity A11 (5.11-5.12): Equilibrium and Le Châtel
+ ier's Principle | LAB6 Day 1: Soil Quality Analysis\, deploy NOx tubes
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-11@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:CHEM&121 – Pressure & Kinetic Molecular Theory
+DESCRIPTION:Week 6 — Activity A12 (6.0-6.4): Pressure & Kinetic Molecular
+  Theory | LAB6 Day 2 + Library Visit 2
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-12@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:CHEM&121 – Gas Laws & Pollutants
+DESCRIPTION:Week 7 — Activity A13 (6.5-6.9): Gas Laws & Pollutants | LAB7
+ : Air Pollution & Pollinators (collect NOx tubes\, place ozone strips)
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-13@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:CHEM&121 – Solubility + Exam
+DESCRIPTION:Week 7 — Activity A14 (7.0-7.4): Solubility | Graphing Worksh
+ op 2 for air-quality results | Exam 3 – Stoichiometry\, Energy\, Equilib
+ rium (Ch.5)
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-14@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:CHEM&121 – Concentrations
+DESCRIPTION:Week 8 — Activity A15 (7.5-7.8): Concentrations | LAB8: Drink
+ ing Water
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-15@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:CHEM&121 – Acids\, Bases
+DESCRIPTION:Week 8 — Activity A16 (8.0-8.3): Acids\, Bases | LAB8 Day 2 A
+ nalysis – My Waterway Report
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-16@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:CHEM&121 – pH + pOH
+DESCRIPTION:Week 9 — Activity A17 (8.4-8.6): pH + pOH | LAB9: Surface and
+  Ground Water
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-17@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:CHEM&121 – Buffers + Exam
+DESCRIPTION:Week 9 — Activity A18 (8.8-8.9): Buffers | Finish LAB9 – WQ
+ I Calculations | Exam 4 – Gases and Solubility\, Dosing (Ch.6+7)
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-18@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:CHEM&121 – Nuclear Decay and Radiomedicine
+DESCRIPTION:Week 10 — Activity A19 (9.0-9.3): Nuclear Decay and Radiomedi
+ cine | Field trip\, or work on TYC Outline
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-19@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:CHEM&121 – Imaging and Nuclear Energy + Exam
+DESCRIPTION:Week 10 — Activity A20 (9.4-9.7): Imaging and Nuclear Energy 
+ | LAB10: UV Radiation and Alginate Beads | Exam 5 – Proton and Electron 
+ Transfer Reactions (Ch.8+9) — confirm exact day in Canvas
+END:VEVENT
+BEGIN:VEVENT
+UID:121-tth-w27-tyc@clarkcollegeGOB
+DTSTAMP:20261220T005458Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:CHEM&121 – Final Project (TYC) Due
+DESCRIPTION:Teach Your Community final project due — final exam assessmen
+ t\, 10% of course grade
+END:VEVENT
+END:VCALENDAR

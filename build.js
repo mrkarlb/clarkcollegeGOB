@@ -254,15 +254,15 @@ async function main() {
 
   const courses = [
     { md: "content/chem121.md", key: "chem121", pdfTitle: "CHEM&121: Introduction to Chemistry",
-      docx: "downloads/CHEM121_Syllabus_Fall2026.docx", pdf: "downloads/CHEM121_Syllabus_Fall2026.pdf",
-      dayone: "downloads/CHEM121_DayOne_Fall2026.pdf",
+      docx: "downloads/CHEM121_Syllabus.docx", pdf: "downloads/CHEM121_Syllabus.pdf",
+      dayone: "downloads/CHEM121_DayOne.pdf",
       whatsCoveredMd: "content/chem121-whatscovered.md", whatsCoveredPdfTitle: "CHEM&121: Introduction to Chemistry",
-      whatsCoveredPdf: "downloads/CHEM121_WhatsCovered_Fall2026.pdf" },
+      whatsCoveredPdf: "downloads/CHEM121_WhatsCovered.pdf" },
     { md: "content/chem131.md", key: "chem131", pdfTitle: "CHEM&131: Introduction to Organic and Biochemistry",
-      docx: "downloads/CHEM131_Syllabus_Fall2026.docx", pdf: "downloads/CHEM131_Syllabus_Fall2026.pdf",
-      dayone: "downloads/CHEM131_DayOne_Fall2026.pdf",
+      docx: "downloads/CHEM131_Syllabus.docx", pdf: "downloads/CHEM131_Syllabus.pdf",
+      dayone: "downloads/CHEM131_DayOne.pdf",
       whatsCoveredMd: "content/chem131-whatscovered.md", whatsCoveredPdfTitle: "CHEM&131: Introduction to Organic and Biochemistry",
-      whatsCoveredPdf: "downloads/CHEM131_WhatsCovered_Fall2026.pdf" },
+      whatsCoveredPdf: "downloads/CHEM131_WhatsCovered.pdf" },
   ];
 
   const generated = {};

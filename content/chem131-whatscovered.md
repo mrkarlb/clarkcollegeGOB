@@ -3,7 +3,7 @@ title: "CHEM&131: What's Covered"
 fullTitle: "CHEM&131: Introduction to Organic and Biochemistry — What's Covered"
 tabLabel: "CHEM&131"
 courseKey: chem131
-term: "Fall 2026 (September 21 – December 10, 2026)"
+term: "Winter 2027 (January 4 – March 12, 2027)"
 instructor: "Dr. Karl Bailey (Dr. B)"
 ---
 
@@ -11,7 +11,7 @@ instructor: "Dr. Karl Bailey (Dr. B)"
 
 Everything covered in this course, organized by topic and week — useful for comparing against an equivalent course at another institution, and for previewing what's ahead before the term starts.
 
-*Built from the Fall 2026 Chemfolio schedule — first term using this material, so some groupings may shift slightly as the term settles in.*
+*Built from the Chemfolio schedule — some groupings may shift slightly as the term settles in.*
 
 ## Week 1: Introduction to Organic Molecules and Alkanes
 
@@ -204,7 +204,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Ketone bodies; amino acid metabolism and the urea cycle
 - Lab: Seed Toxicology
 - Final Project: Teach Your Community (TYC) — final exam assessment,
-  10% of course grade, due Thursday, 12/10
+  10% of course grade, due Friday, 3/12
 - Required Reading: Smith Ch. 18 (18.4–18.11; 18.4 and 18.9 revisited from Weeks 6 and 8)
 - Reactions guide: [One Pattern, Used Again and Again](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#pattern), [Combustion: The Whole Trip at Once](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#combustion)
 

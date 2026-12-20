@@ -8,10 +8,10 @@ Live site source for: `https://mrkarlb.github.io/clarkcollegeGOB/`
 - `content/chem121-whatscovered.md` and `content/chem131-whatscovered.md` — the "What's Covered" module-by-module content guide, sibling to the syllabus (not nested under it) — separate top-level nav item, aimed at both previewing students and outside transfer evaluators. Term-agnostic (topics/labs/objectives, no dates) — the 3-2-1/OOL/ALEKS numbering is provisional GOB-era placeholder pending the Fall 2026 Chemfolio revision.
 - `build.js` — run `node build.js` after editing any of the four .md files. It regenerates:
   1. `generated-content.js` — feeds the web page (both the syllabus sections and the What's Covered module cards)
-  2. `downloads/CHEM121_Syllabus_Fall2026.docx` / `CHEM131_...docx` — via Pandoc, straight from the syllabus Markdown
-  3. `downloads/CHEM121_Syllabus_Fall2026.pdf` / `CHEM131_...pdf` — via Pandoc + a styled print pass
-  4. `downloads/CHEM121_DayOne_Fall2026.pdf` / `CHEM131_...pdf` — the one-page condensed version, extracted automatically from the Start Here + Weekly Flow sections of the same Markdown. Nothing here is separately authored, so it cannot drift out of sync with the full syllabus.
-  5. `downloads/CHEM121_WhatsCovered_Fall2026.pdf` / `CHEM131_...pdf` — evaluator-facing course content summary, generated from the What's Covered Markdown with all logistics details forced open (no clicking needed on paper).
+  2. `downloads/CHEM121_Syllabus.docx` / `CHEM131_...docx` — via Pandoc, straight from the syllabus Markdown
+  3. `downloads/CHEM121_Syllabus.pdf` / `CHEM131_...pdf` — via Pandoc + a styled print pass
+  4. `downloads/CHEM121_DayOne.pdf` / `CHEM131_...pdf` — the one-page condensed version, extracted automatically from the Start Here + Weekly Flow sections of the same Markdown. Nothing here is separately authored, so it cannot drift out of sync with the full syllabus.
+  5. `downloads/CHEM121_WhatsCovered.pdf` / `CHEM131_...pdf` — evaluator-facing course content summary, generated from the What's Covered Markdown with all logistics details forced open (no clicking needed on paper).
 
 ## Other files
 - `index.html` — page shell (header, layout, CSS)

@@ -3,7 +3,7 @@ title: "CHEM&121: What's Covered"
 fullTitle: "CHEM&121: Introduction to Chemistry — What's Covered"
 tabLabel: "CHEM&121"
 courseKey: chem121
-term: "Fall 2026 (September 21 – December 10, 2026)"
+term: "Winter 2027 (January 4 – March 12, 2027)"
 instructor: "Dr. Karl Bailey (Dr. B)"
 ---
 
@@ -11,7 +11,7 @@ instructor: "Dr. Karl Bailey (Dr. B)"
 
 Everything covered in this course, organized by topic and week — useful for comparing against an equivalent course at another institution, and for previewing what's ahead before the term starts.
 
-*Built from the Fall 2026 Chemfolio schedule — first term using this material, so some groupings may shift slightly as the term settles in.*
+*Built from the Chemfolio schedule — some groupings may shift slightly as the term settles in.*
 
 ## Week 1: Atoms, Isotopes, and Electron Configuration
 
@@ -194,7 +194,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Nuclear fission and fusion; medical imaging without radioactivity
 - Lab: UV Radiation and Alginate Beads
 - Final Project: Teach Your Community (TYC) — final exam assessment,
-  10% of course grade, due Thursday, 12/10
+  10% of course grade, due Friday, 3/12
 - Required Reading: Smith Ch. 9 (9.1–9.7)
 
 <details>
@@ -206,6 +206,5 @@ Everything covered in this course, organized by topic and week — useful for co
 - Field trip / TYC Outline work sessions
 - Also this week: Exam 5 (Ch. 8 + Ch. 9)
 - Finals week: course potluck
-- Calendar note: campus closed 11/25–11/26 during this content window
 
 </details>

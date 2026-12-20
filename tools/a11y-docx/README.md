@@ -2,8 +2,8 @@
 
 Builds one combined, accessible .docx per course from the same Markdown source as the site.
 
-    python3 tools/a11y-docx/build_a11y_docx.py chem121 "CHEM&121" . downloads/CHEM121_Syllabus_Fall2026_Accessible.docx
-    python3 tools/a11y-docx/build_a11y_docx.py chem131 "CHEM&131" . downloads/CHEM131_Syllabus_Fall2026_Accessible.docx
+    python3 tools/a11y-docx/build_a11y_docx.py chem121 "CHEM&121" . downloads/CHEM121_Syllabus_Accessible.docx
+    python3 tools/a11y-docx/build_a11y_docx.py chem131 "CHEM&131" . downloads/CHEM131_Syllabus_Accessible.docx
 
 Requires pandoc. What it fixes versus the plain pandoc export:
 - <br><br> in table cells become real paragraphs (3+ items become a real bulleted list)
