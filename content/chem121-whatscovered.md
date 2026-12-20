@@ -49,7 +49,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Activity: A03 (3.1–3.6)
 - Activity: A04 (3.7–3.9)
 - Lab 2
-- Also this week: Unit Quiz 1 (Ch. 1 + Ch. 2, no dimensional analysis); Writing Workshop 1
+- Also this week: Exam 1 (Ch. 1 + Ch. 2, no dimensional analysis); Writing Workshop 1
 
 </details>
 
@@ -106,7 +106,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Activity: A09 (5.5–5.8)
 - Activity: A10 (5.9–5.10)
 - Lab 5 (finished with a Graphing Workshop)
-- Also this week: Unit Quiz 2 (Ch. 3 + Ch. 4)
+- Also this week: Exam 2 (Ch. 3 + Ch. 4)
 
 </details>
 
@@ -145,7 +145,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Activity: A14 (7.1–7.4)
 - Lab 7 (NOx tube collection, ozone strip placement; finished with a
   Graphing Workshop for air-quality results)
-- Also this week: Unit Quiz 3 (Ch. 5)
+- Also this week: Exam 3 (Ch. 5)
 
 </details>
 
@@ -181,7 +181,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Activity: A17 (8.4–8.6)
 - Activity: A18 (8.8–8.9)
 - Lab 9 (finished with Water Quality Index calculations)
-- Also this week: Unit Quiz 4 (Ch. 6 + Ch. 7)
+- Also this week: Exam 4 (Ch. 6 + Ch. 7)
 
 </details>
 
@@ -204,7 +204,8 @@ Everything covered in this course, organized by topic and week — useful for co
 - Activity: A20 (9.4–9.7)
 - Lab 10
 - Field trip / TYC Outline work sessions
-- Finals week: Unit Quiz 5 (Ch. 8 + Ch. 9); course potluck
+- Also this week: Exam 5 (Ch. 8 + Ch. 9)
+- Finals week: course potluck
 - Calendar note: campus closed 11/25–11/26 during this content window
 
 </details>

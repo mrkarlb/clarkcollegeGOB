@@ -23,7 +23,7 @@ const COURSE_META = {
   chem121: {
     tabLabel: "CHEM&121",
     title: "CHEM&121: Introduction to Chemistry",
-    subLine: "Dr. Karl Bailey (Dr. B) · Hybrid, September 21 – December 10, 2026",
+    subLine: "Dr. Karl Bailey (Dr. B) · Hybrid, January 4 – March 12, 2027",
     whatsCoveredTitle: "CHEM&121: What's Covered",
     downloads: {
       pdf: "downloads/CHEM121_Syllabus_Fall2026.pdf",
@@ -37,7 +37,7 @@ const COURSE_META = {
   chem131: {
     tabLabel: "CHEM&131",
     title: "CHEM&131: Intro to Organic/Biochemistry",
-    subLine: "Dr. Karl Bailey (Dr. B) · Hybrid, September 21 – December 10, 2026",
+    subLine: "Dr. Karl Bailey (Dr. B) · Hybrid, January 4 – March 12, 2027",
     whatsCoveredTitle: "CHEM&131: What's Covered",
     downloads: {
       pdf: "downloads/CHEM131_Syllabus_Fall2026.pdf",

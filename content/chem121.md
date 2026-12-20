@@ -3,7 +3,7 @@ title: "CHEM&121: Introduction to Chemistry"
 fullTitle: "CHEM&121: Introduction to Chemistry (Pre-Health)"
 tabLabel: "CHEM&121"
 courseKey: chem121
-term: "Fall 2026 (September 21 – December 10, 2026)"
+term: "Winter 2027 (January 4 – March 12, 2027)"
 instructor: "Dr. Karl Bailey (Dr. B)"
 ---
 
@@ -23,11 +23,12 @@ If you read one part of this syllabus, read this one.
 | **When things are due** | Wednesday through Sunday each carry something — see Weekly Flow below for the exact rhythm. Once you learn it, it repeats every module. |
 | **Time to budget** | About 10–12 hours a week outside of lab, plus your 4-hour on-campus lab — see How to Work in This Class. |
 | **How to reach me** | Canvas Inbox only — I don't use email during the term. I reply within 24 hours on weekdays. |
+| **Help Hours** | Monday–Thursday, 10:00 AM–12:00 PM and 4:00–5:00 PM. Bring your Chemfolio and whatever you're stuck on. |
 | **The two big ones** | Weekly lab attendance (required every week — see About the Lab Requirement for how a missed lab is handled) and the Final TYC (Teach Your Community) Project — 10% of your grade, in place of a final exam. |
 | **The AI rule** | No AI-generated content in anything you submit — ever, no exceptions. See the AI Agreement below for the full policy. |
 | **If you fall behind** | No explanation needed. Late work loses 1% per hour after the due date, down to zero after about 5 days — then it can still be submitted for zero credit. See Late Work below for the full policy. |
 
-**Your grade in one line:** 3-2-1 Team Posts 15% · OOL Discussions 15% · Lab Experiments 25% · Quizzes 20% · ALEKS Problem Sets 15% · Final TYC Project 10%.
+**Your grade in one line:** 2-1-1 Team Posts 15% · OOL Discussions 15% · Lab Experiments 25% · Exams 20% · ALEKS Problem Sets 15% · Final TYC Project 10%. **You need at least 65% in every one of these six categories to pass**, not just a passing overall average.
 
 ## Course Terms You'll See
 
@@ -35,8 +36,10 @@ A few abbreviations come up constantly in this course. Here's what they mean, so
 
 | Term | What it means |
 |---|---|
-| 3-2-1 | Your weekly Team Discussion format — named for its posting structure (three problem areas, two areas of interest, one triage question you bring to your team's huddle in lab). |
-| OOL | Outside Of Lecture — a separate weekly class discussion, not the 3-2-1. |
+| 2-1-1 | Your weekly Team Discussion post, which takes the place of coming to lecture: two STUCK POINTS (one per Activity), one TRIAGE question for your team, and one CALLBACK to last week's TRIAGE digest. Full format: HOW TO: 2-1-1 Team Post Format in Canvas. |
+| TRIAGE digest | Dr. B's weekly answers to your teams' TRIAGE questions, posted Saturdays in Canvas. Week 1 starts with a prepared math digest. |
+| Launch | A short video (in Canvas) and a one-page notebook guide (on this site) that set up each week's Activities. |
+| OOL | Outside Of Lecture — a separate weekly class discussion, not the 2-1-1. |
 | TYC | Teach Your Community — your Final Project, replacing a final exam. |
 | ALEKS | Your online adaptive homework and textbook-access platform. |
 | DAC | Disability Access Center — Clark's office for accommodations. |
@@ -48,17 +51,17 @@ A few abbreviations come up constantly in this course. Here's what they mean, so
 1. Attend your scheduled lab session. Missing it means being dropped from the course.
 2. Log into Canvas and read the announcements at the top of the course.
 3. Work through Getting Started: Course Orientation, including the ALEKS/Office/OneDrive setup guide — both need to be done by the end of your first lab, so budget the time.
-4. Read this syllabus, especially the Start Here box and the Course Agreements section.
-5. Confirm you have both your Chemfolio and lab manual from the Clark Bookstore before class — your first 3-2-1 team post is due that Thursday, the day after your second lab day.
+4. Read this syllabus, especially the Start Here box and the Course Agreements section, and watch the Week 1 Launch.
+5. Confirm you have both your Chemfolio and lab manual from the Clark Bookstore before class — your first 2-1-1 team post is due Thursday of Week 1. In Week 1 only, your TRIAGE question can come from the math in your lab manual Appendices, and your CALLBACK cites a section of the Week 1 Starter TRIAGE digest.
 
 # Course Information
 
 | Item | Details |
 |---|---|
 | **Course Title** | CHEM&121: Introduction to Chemistry (Pre-Health) |
-| **Course Nbr/Sec** | 18405/18406, 18407/18408 |
-| **Quarter/Year** | Fall 2026 (September 21 – December 10, 2026) |
-| **Location/Time** | Lab: STEM Building 222, Mo/We 2:00–3:50 PM (18405) or Mo/We 5:00–6:50 PM (18407). Lecture/discussion: online, asynchronous. |
+| **Course Nbr/Sec** | 12348/12349, 12358, 12360 |
+| **Quarter/Year** | Winter 2027 (January 4 – March 12, 2027) |
+| **Location/Time** | Lab: STEM Building 222, Mo/We 10:00–11:50 AM (12348, lab taught by Prof. Trejo), Mo/We 2:00–3:50 PM (12358), or Tu/Th 12:00–1:50 PM (12360). Lecture/discussion: online, asynchronous. |
 | **Course Site** | [Canvas Learning Management System](https://clarkcollege.instructure.com) |
 | **Course Modality** | Hybrid — asynchronous online lecture/discussion + twice-weekly on-campus lab |
 | **Credit Hours** | 5 credits (3.0 hours lecture-equivalent / 4.0 hours lab) |
@@ -79,9 +82,9 @@ CHEM is a math class combined with a foreign language course, and we move fast. 
 
 ## What can I expect in class?
 
-This course is entirely discussion-based online — there are no traditional lectures. Instead, you'll work through weekly Activities from your Chemfolio in a 3-2-1 Team Discussion format and apply what you're learning hands-on in your required weekly on-campus labs. Labs involve real data collection and analysis, not cookbook steps — more on exactly how in Weekly Flow and the Grading section below.
+This course is entirely discussion-based online — there are no traditional lectures. Instead, you'll work through weekly Activities from your Chemfolio in a 2-1-1 Team Discussion format and apply what you're learning hands-on in your required weekly on-campus labs. Labs involve real data collection and analysis, not cookbook steps — more on exactly how in Weekly Flow and the Grading section below.
 
-> **Dr. B's Note:** *If you've taken a science course before, don't assume this one works the same way: there are no traditional lectures, quizzes happen in person during lab, and labs are real science, not a recipe to follow. More on exactly how below.*
+> **Dr. B's Note:** *If you've taken a science course before, don't assume this one works the same way: there are no traditional lectures, exams happen in person during lab, and labs are real science, not a recipe to follow. More on exactly how below.*
 
 ## What if I need an accommodation?
 
@@ -96,41 +99,52 @@ Canvas Modules are your home base. This rhythm repeats every module — once you
 | Day | What's due |
 |---|---|
 | Monday | New module opens |
-| Wednesday (second lab day) | Team huddle in lab; OOL discussion post due |
-| Thursday | 3-2-1 Team post due, covering both Activities |
-| Friday | TEAM LEAD POST due (Team Lead only, that week); OOL replies due; Lab Results (20 pts), Findings (10 pts), and Conclusions (20 pts) due |
-| Sunday | 3-2-1 replies to two teammates' ONE questions + both Activity PDF uploads due; ALEKS homework due; Lab Background (10 pts) and Methods (40 pts) due |
+| Wednesday | OOL discussion post due; team huddle in lab for Mo/We sections (second lab day) |
+| Thursday (Tu/Th sections) | Team huddle in lab (second lab day) |
+| Thursday | 2-1-1 Team post due, covering both Activities (posting unlocks your Activity uploads, Video Keys, and ALEKS) |
+| Friday | TEAM LEAD TRIAGE post due (Team Lead only, that week); OOL replies due; Lab Results (20 pts), Findings (10 pts), and Conclusions (20 pts) due; next week's Launch goes live |
+| Saturday | TRIAGE digest posted in Canvas |
+| Sunday | 2-1-1 reply to one teammate's STUCK POINTS + both Activity PDF uploads due (one submission each); ALEKS homework due; Lab Background (10 pts) and Methods (40 pts) due |
 
 Attend lab both days assigned in your schedule.
 
-Quizzes are the one exception to this weekly pattern — they're in-person during lab, in Weeks 2, 5, 7, 9, and 10.
+Exams are the one exception to this weekly pattern — they're in person during lab, in Weeks 2, 5, 7, 9, and 10. When your next exam score improves, it replaces your lowest exam score so far.
+
+No classes Monday, January 18 (Martin Luther King Jr. Day) or Monday, February 15 (Presidents' Day). Mo/We sections: watch Canvas for that week's lab plan.
 
 > **Dr. B's Note:** *Prioritize content learning in your Chemfolio with your team first. Labs are based on the assigned content from the module.*
 
 ## How to Work in This Class
 
-*TL;DR: Same Activities as the in-person sections, on your schedule. Try each Activity on your own first, then use the Video Key to check and correct your work. Plan on 10–12 hours a week outside of lab. If it's taking more, or you're putting in that time and your quiz scores are low, check in with me.*
+*TL;DR: Same Activities as the in-person sections, on your schedule. Start with the Launch, try each Activity on your own, post your 2-1-1, then use the Video Key to check and correct your work. Plan on 10–12 hours a week outside of lab. If it's taking more, or you're putting in that time and your exam scores are low, check in with me.*
 
 **Same course, your schedule.** In-person sections spend 3 hours a week in class working these same Chemfolio Activities together, then finish and review outside class with the Video Keys. You do the same work. The only difference is that you choose when, and how fast.
 
 **How to work an Activity**
 
-1. Read the assigned Smith section.
-2. Work the Activity in your Chemfolio on your own. Don't start the video yet.
-3. Mark where you got stuck. That's your THREE.
-4. Watch the Video Key to check and correct your work, and note in your Chemfolio what changed.
-5. Bring what's still unclear to your team's huddle. That's your ONE.
+1. Watch the week's Launch video in Canvas and copy the Launch one-pager into your notebook.
+2. Work the Activity in your Chemfolio on your own, with the assigned Smith reading as your reference. Every question gets an honest attempt: wrong answers are fine, blanks are not.
+3. Mark where you got stuck. Those become your STUCK POINTS. Bring your TRIAGE question to the huddle on your second lab day.
+4. Post your 2-1-1 (due Thursday; earlier is better). Posting unlocks your Activity uploads (with their Video Keys) and ALEKS.
+5. Use the Video Key to check and correct your work, note in your Chemfolio what changed, then upload each Activity PDF once by Sunday.
 
-**Why this order matters.** Points come from completing the work, but quizzes measure what you learned, and quizzes don't come with a video. If you can only do a problem while the video is playing, you haven't learned it yet. Getting stuck first and then fixing it is what makes it stick.
+**Why this order matters.** Points come from completing the work, but exams measure what you learned, and exams don't come with a video. If you can only do a problem while the video is playing, you haven't learned it yet. Getting stuck first and then fixing it is what makes it stick.
 
 **How much time.** Plan on 10–12 hours a week outside of lab. Check in with me if either of these happens:
 
 - You're regularly spending more than 12 hours a week.
-- You're putting in 10–12 hours and doing all the work, but your quiz scores are low.
+- You're putting in 10–12 hours and doing all the work, but your exam scores are low.
 
 Either one means something about how you're working needs adjusting, and that's what Help Hours are for.
 
-> **Dr. B's Note:** *Work smarter, not harder. Slow is smooth, and smooth is fast. Put your effort where it pays off most directly in learning: 3-2-1 Team Posts (15%), ALEKS Problem Sets (15%), and Quizzes (20%) together make up 50% of your grade — see How Will I Be Graded below. Lab work and OOL matter too, and both take real writing and analysis. Both will feel slow at first, and you'll get faster as we go. That's the point: both are professional expectations in your future career, which is why they're in this class.*
+**When things pile up.** Almost everyone falls behind at least once. Skipping a week to "catch up later" is how one bad week becomes a bad term. Instead:
+
+1. **Post your 2-1-1 now, even if it's short and late.** Your stuck point *is* your post, and posting unlocks your Activity uploads (with their Video Keys) and ALEKS. Not posting keeps all of them locked.
+2. **List what's due and when, then take the smallest next step:** one objective, not the whole Activity.
+3. **Use what's already there:** the Launch one-pager and video, your teammates' posts, and the latest TRIAGE digest.
+4. **Message me in Canvas Inbox and tell me where you are.** No explanation or apology needed. Telling me early is how I can help.
+
+> **Dr. B's Note:** *Work smarter, not harder. Slow is smooth, and smooth is fast. Put your effort where it pays off most directly in learning: 2-1-1 Team Posts (15%), ALEKS Problem Sets (15%), and Exams (20%) together make up 50% of your grade — see How Will I Be Graded below. Lab work and OOL matter too, and both take real writing and analysis. Both will feel slow at first, and you'll get faster as we go. That's the point: both are professional expectations in your future career, which is why they're in this class.*
 
 # About Your Instructor
 
@@ -141,7 +155,7 @@ Either one means something about how you're working needs adjusting, and that's 
 | **Instructor Name and pronouns** | Dr. Karl Bailey, Ph.D. (he/him) |
 | **How I like to be addressed** | Dr. B |
 | **Communication** | Canvas Inbox only — I do not use email during the term.<br><br>Not a current student? Reach me at kbailey@clark.edu or 360-992-2313. |
-| **Help Hours** | Monday & Wednesday, 1:00–2:00 PM and 4:00–5:00 PM (1 hour before each lab section) |
+| **Help Hours** | Monday–Thursday, 10:00 AM–12:00 PM and 4:00–5:00 PM |
 | **Preferred Mode of Communication** | Canvas Inbox — I reply within 24 hours on weekdays. |
 
 ## What can you expect from me?
@@ -157,7 +171,7 @@ I've spent more than 25 years building and refining active-learning chemistry co
 
 | Item | Details |
 |---|---|
-| **Texts/Other learning materials** | **Chemfolio** (lecture workbook) — required, drives our 3-2-1 discussion format. *($19.50, edition/ISBN TBD)*<br><br>**CHEM&121 Lab Manual** (lab manual) — required. *($16.70, edition/ISBN TBD)*<br><br>**Composition Notebook**, college ruled, 7.5 x 10 in — required.<br><br>**Scientific or Graphing Calculator** — required physical calculator, no alternative electronic devices. If you'll be taking Math 146 Statistics, we recommend a graphing calculator (Ti-84 or Ti-Nspire); otherwise any scientific calculator (Ti-34 Multiview, Ti-36 Pro, or Ti-30Xs Multiview) works. Available for purchase at the Clark Bookstore or rent at the Library.<br><br>**ALEKS** — required online homework platform, includes access to the Smith textbook. Paid through your course registration. |
+| **Texts/Other learning materials** | **Chemfolio** (lecture workbook) — required, drives our 2-1-1 discussion format. *($19.50, edition/ISBN TBD)*<br><br>**CHEM&121 Lab Manual** (lab manual) — required. *($16.70, edition/ISBN TBD)*<br><br>**Composition Notebook**, college ruled, 7.5 x 10 in — required.<br><br>**Scientific or Graphing Calculator** — required physical calculator, no alternative electronic devices. If you'll be taking Math 146 Statistics, we recommend a graphing calculator (Ti-84 or Ti-Nspire); otherwise any scientific calculator (Ti-34 Multiview, Ti-36 Pro, or Ti-30Xs Multiview) works. Available for purchase at the Clark Bookstore or rent at the Library.<br><br>**ALEKS** — required online homework platform, includes access to the Smith textbook. Paid through your course registration. |
 | **Companion Web Site** | ALEKS (aleks.com), accessed through Canvas |
 | **Software** | Microsoft Office (primarily Word and Excel) — accessible right inside Canvas through the Microsoft Education integration, using your free Clark student Office 365 account. |
 | **Electronic Resources** | Canvas Learning Management System. You'll need to scan and upload multi-page PDF files to Canvas — Microsoft OneDrive or Adobe Scan are recommended.<br><br>Follow the directions in the Getting Started: Course Orientation guide, which include enabling your Clark student email and Clark Labs account to activate your free Microsoft Office 365 account. |
@@ -182,7 +196,7 @@ A citation is when you give credit to another source of information that you are
 
 ## AI (Artificial Intelligence) Guidelines — Community AI Agreement
 
-*TL;DR: No AI-generated content anywhere, in anything you submit — discussions, labs, ALEKS, quizzes, the Final Project. No exceptions, no declaring your way around it. Any AI use in a submission earns 20% on that assignment — a failing score — with repeated or more serious violations dropping to zero.*
+*TL;DR: No AI-generated content anywhere, in anything you submit — discussions, labs, ALEKS, exams, the Final Project. No exceptions, no declaring your way around it. Any AI use in a submission earns 20% on that assignment — a failing score — with repeated or more serious violations dropping to zero.*
 
 **Writing is integral to thinking. It is also hard.** In this class, I look forward to and am excited to see your original work and perspectives written in your own voice. You are not graded on grammar. Natural language processing (NLP) applications like ChatGPT, OpenAI, xAI, and LLMs like DeepSeek may not be used to create any part of the work you submit in this course. You should note that the material generated by these programs may be inaccurate, incomplete, biased, or otherwise really crappy. Beware that use WILL stifle your own independent thinking and creativity. You cannot submit any work or even one sentence generated by an AI tool as your own. That includes "brainstormed" material or ideas — AI cannot brainstorm for you, even if you credit it. **Assignments with AI-generated or AI-edited content earn 20% — a failing score. Repeated or more serious violations may result in a zero on that assignment.**
 
@@ -260,25 +274,25 @@ The table below lists the learning outcomes for this course with the correspondi
 
 | Course Outcomes | Assessment of Course Outcomes |
 |---|---|
-| CLO1 | ALEKS Problem Sets, 3-2-1 Team Posts, Lab Experiments, OOL Discussions, Final TYC Project |
-| CLO2 | Quizzes, ALEKS Problem Sets, 3-2-1 Team Posts, Lab Experiments, Final TYC Project |
-| CLO3 | Quizzes, ALEKS Problem Sets, 3-2-1 Team Posts, Lab Experiments, Final TYC Project |
+| CLO1 | ALEKS Problem Sets, 2-1-1 Team Posts, Lab Experiments, OOL Discussions, Final TYC Project |
+| CLO2 | Exams, ALEKS Problem Sets, 2-1-1 Team Posts, Lab Experiments, Final TYC Project |
+| CLO3 | Exams, ALEKS Problem Sets, 2-1-1 Team Posts, Lab Experiments, Final TYC Project |
 | CLO4 | OOL Discussions, Lab Experiments, Final TYC Project |
 
 # How Will I Be Graded, and Why?
 
-*TL;DR: 3-2-1 Team Posts 15% · OOL Discussions 15% · Lab Experiments 25% · Quizzes 20% · ALEKS Problem Sets 15% · Final TYC Project 10%. Here's why those weights, and the full breakdown.*
+*TL;DR: 2-1-1 Team Posts 15% · OOL Discussions 15% · Lab Experiments 25% · Exams 20% · ALEKS Problem Sets 15% · Final TYC Project 10%. Here's why those weights, and the full breakdown.*
 
-These weights aren't arbitrary. Lab Experiments carry the most weight because that's where the real demonstration of your learning happens — applying what you know, not just recognizing it. Quizzes are the next-largest individual measure of your understanding. 3-2-1 Team Posts and OOL Discussions are lighter individually, but combined (30%) they carry as much weight as Labs. ALEKS Problem Sets support your learning but aren't proof of understanding on their own, which is why they're weighted below Labs and Quizzes. The Final TYC Project replaces a comprehensive exam because teaching a concept to someone else is a better test of whether you actually understand it than a timed exam is (e.g. “Learn one, do one, teach one.”)
+These weights aren't arbitrary. Lab Experiments carry the most weight because that's where the real demonstration of your learning happens — applying what you know, not just recognizing it. Exams are the next-largest individual measure of your understanding. 2-1-1 Team Posts and OOL Discussions are lighter individually, but combined (30%) they carry as much weight as Labs. ALEKS Problem Sets support your learning but aren't proof of understanding on their own, which is why they're weighted below Labs and Exams. The Final TYC Project replaces a comprehensive exam because teaching a concept to someone else is a better test of whether you actually understand it than a timed exam is (e.g. “Learn one, do one, teach one.”)
 
 ## Assignment Categories and Their Percentage of the Final Grade
 
 | Category | Weight | What it is |
 |---|---|---|
-| 3-2-1 Team Posts | 15% | Weekly 3-2-1 Team Discussions — one post Thursday after an in-lab team huddle, two replies answering teammates' questions, and lecture Activities completed and uploaded |
+| 2-1-1 Team Posts | 15% | Weekly 2-1-1 Team Discussions — one post Thursday (STUCK POINTS, TRIAGE, CALLBACK), one reply Sunday to a teammate's STUCK POINTS, and both lecture Activities completed and uploaded |
 | OOL Discussions | 15% | Weekly Outside-of-Lecture discussion post and replies |
 | Lab Experiments | 25% | Weekly on-campus labs — Background, Methods, Results, Findings, and Conclusions (100 points per lab) |
-| Quizzes | 20% | In-person, given during lab (Weeks 2, 5, 7, 9, and 10) |
+| Exams | 20% | In person, given during lab (Weeks 2, 5, 7, 9, and 10). When your next exam score improves, it replaces your lowest exam score so far. |
 | ALEKS Problem Sets | 15% | Online adaptive homework for content practice |
 | Final TYC Project | 10% | Teach Your Community project — no final exam – details in the TYC Canvas module |
 

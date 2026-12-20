@@ -88,7 +88,7 @@ Everything covered in this course, organized by topic and week — useful for co
 
 - Activity: A27 (12.8–12.12)
 - Activity: A28 (13.1–13.6)
-- Also this week: Unit Quiz 1 (Ch. 10 + Ch. 11)
+- Also this week: Exam 1 (Ch. 10 + Ch. 11)
 
 </details>
 
@@ -129,7 +129,7 @@ Everything covered in this course, organized by topic and week — useful for co
 
 - Activity: A31 (16.8–16.11)
 - Activity: A32 (14.1–14.3, 18.4)
-- Also this week: Unit Quiz 2 (organic reactions and functional groups);
+- Also this week: Exam 2 (organic reactions and functional groups);
   Archer Gallery Visit in place of a lab
 
 </details>
@@ -169,7 +169,7 @@ Everything covered in this course, organized by topic and week — useful for co
 
 - Activity: A35 (15.6–15.10, 18.9)
 - Activity: A36 (17.1–17.5)
-- Also this week: Unit Quiz 3 (Ch. 16 + Ch. 14)
+- Also this week: Exam 3 (Ch. 16 + Ch. 14)
 
 </details>
 
@@ -213,8 +213,8 @@ Everything covered in this course, organized by topic and week — useful for co
 
 - Activity: A39 (18.4–18.8; revisits 18.4)
 - Activity: A40 (18.8–18.11; revisits 18.9)
-- Also this week: Unit Quiz 4 (Ch. 15 + Ch. 17); Unit Quiz 5
-  (Ch. 18); TYC Outline work continues
+- Also this week: Exam 4 (Ch. 15, 17, and 18); TYC Outline work
+  continues
 - Finals week: course potluck
 
 </details>
