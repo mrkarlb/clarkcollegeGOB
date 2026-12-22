@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHEM&amp;121 A14 · Solubility and Ions in Water</title>
+<style>
+  @font-face { font-family: 'Source Sans 3'; font-weight: 400; src: url(../fonts/source-sans-3-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 600; src: url(../fonts/source-sans-3-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 700; src: url(../fonts/source-sans-3-latin-700-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Serif 4'; font-weight: 700; src: url(../fonts/source-serif-4-latin-700-normal.woff2) format('woff2'); }
+  :root {
+    --bg: #F5F7F6; --surface: #FFFFFF; --ink: #17211E; --ink-soft: #445048;
+    --primary: #1D5C6B; --primary-dark: #143F49; --tint: #E4EEEC;
+    --warn-tint: #F6EBD9; --warn-border: #C98A2E; --border: #D8DDD9; --code-bg: #EDF2F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10171A; --surface: #16201F; --ink: #E8EDEA; --ink-soft: #AFC0B8;
+      --primary: #7FC3CE; --primary-dark: #9AD3DC; --tint: #1B2D2C;
+      --warn-tint: #2B2416; --warn-border: #8A6423; --border: #2A3936; --code-bg: #1C2725;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 'Source Sans 3', -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  .back { display: inline-block; margin-bottom: 12px; color: var(--primary); font-weight: 600; text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  .band { display: inline-block; background: var(--primary-dark); color: var(--bg); font-weight: 700; font-size: 13px; letter-spacing: .04em; padding: 3px 10px; border-radius: 4px; }
+  h1 { font-family: 'Source Serif 4', Georgia, serif; color: var(--primary-dark); font-size: 30px; line-height: 1.2; margin: 10px 0 6px; }
+  h3 { font-size: 19px; color: var(--primary-dark); border-bottom: 2px solid var(--border); padding-bottom: 3px; margin: 26px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 22px 18px; }
+  ul { padding-left: 22px; } li { margin-bottom: 4px; }
+  .watch { background: var(--warn-tint); border-left: 4px solid var(--warn-border); padding: 8px 12px; border-radius: 4px; }
+  .check { background: var(--tint); border-left: 4px solid var(--primary); padding: 8px 12px; border-radius: 4px; }
+  .answer { display: block; margin-top: 4px; color: var(--ink-soft); }
+  .work, .boxes { font-variant-numeric: tabular-nums; background: var(--code-bg); padding: 6px 12px; border-radius: 4px; }
+  .boxes { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .03em; }
+  blockquote { margin: 14px 0; padding: 8px 14px; border: 1px dashed var(--primary); border-radius: 6px; background: var(--surface); font-size: 15.5px; }
+  blockquote p { margin: 0; }
+  .printbtn { float: right; font: inherit; font-size: 14px; color: var(--primary); background: none; border: 1px solid var(--primary); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+  @media print {
+    @page { size: Letter; margin: 0.45in; }
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --ink-soft: #333; --primary: #1D5C6B; --primary-dark: #143F49; --tint: #EEF3F2; --warn-tint: #FBF3E6; --code-bg: #F3F5F4; --border: #ccc; }
+    body { font-size: 11.6px; line-height: 1.4; background: #fff; }
+    main { max-width: none; padding: 0; }
+    .back, .printbtn { display: none; }
+    .card { border: none; padding: 0; }
+    h1 { font-size: 19px; margin: 4px 0 2px; }
+    h3 { font-size: 12.5px; margin: 9px 0 3px; padding-bottom: 1px; }
+    p, ul { margin: 3px 0; }
+    .watch, .check, .work, .boxes, blockquote { padding: 3px 8px; margin: 4px 0; font-size: inherit; break-inside: avoid; }
+    .band { background: none; color: #143F49; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html#chem121-covered">← What's Covered</a>
+  <button class="printbtn" onclick="window.print()">Print</button>
+  <div class="band">CHEM&amp;121 · WEEK 7 · A14 ONE-PAGER</div>
+  <h1>Solubility and Ions in Water</h1>
+  <div class="card">
+<p><em>Your way into A14. Read it, copy it into your comp notebook, then start the activity in your Chemfolio.</em></p>
+<p><strong>Why it matters:</strong> IV saline works because NaCl separates into Na⁺ and Cl⁻ in water, and fat-soluble pollutants like DDT build up in animal fat up the food chain while salts dissolve and wash away. <strong>This week:</strong> the prelab reading on Canvas tells how the world fixed the ozone layer. CFCs barely dissolve in water, so rain never washed them out, and they lasted long enough to reach the stratosphere.</p>
+<h3>Obj 0–2 · Like dissolves like</h3>
+<ul>
+<li><strong>Polar and ionic solutes dissolve in polar solvents</strong> like water. <strong>Nonpolar solutes dissolve in nonpolar solvents</strong> like oil.</li>
+<li><strong>Solids and gases (Obj 0):</strong> salt and sugar dissolve in water; nonpolar O₂ dissolves only a little, which is why blood needs hemoglobin to carry it. <strong>Liquids (Obj 1):</strong> ethanol mixes with water in any amount; oil floats on top.</li>
+<li>Predict solubility from IMFs (A06): a solute dissolves when its attractions to the solvent can replace the attractions it gives up.</li>
+</ul>
+<p><em>Example:</em> vitamin C has many O–H groups that hydrogen-bond with water, so it dissolves in blood. Vitamin A is mostly a long hydrocarbon chain, so it dissolves in fat.</p>
+<p class="watch"><strong>Watch out:</strong> a molecule doesn't need its own O–H to hydrogen-bond with water. Acetone has an O with lone pairs, so water's H atoms can bond to it, and acetone dissolves.</p><h3>Obj 3 · How ionic compounds dissolve</h3>
+<p>Water molecules surround each ion: the <strong>δ− O end faces cations</strong> and the <strong>δ+ H ends face anions</strong>. This pulls the ions apart (<strong>dissociation</strong>). Ions in solution carry current, so ionic compounds are <strong>electrolytes</strong>.</p>
+<h3>Obj 4–5 · Predicting the ions</h3>
+<p>Ionic compounds are metal + nonmetal, or contain a polyatomic ion (A03). They split into their ions; <strong>polyatomic ions stay together</strong>.</p>
+<p><em>Example:</em> CaCl₂ → Ca²⁺ + 2 Cl⁻. Na₂SO₄ → 2 Na⁺ + SO₄²⁻.</p>
+<p class="check"><strong>Check:</strong> What ions form when K₃PO₄, Mg(NO₃)₂ and glucose (C₆H₁₂O₆) dissolve?<br><span class="answer"><em>Answer:</em> K₃PO₄ → 3 K⁺ + PO₄³⁻. Mg(NO₃)₂ → Mg²⁺ + 2 NO₃⁻. Glucose is molecular, so it dissolves without forming ions: a nonelectrolyte.</span></p><h3>For your notes</h3>
+<ul>
+<li>Like dissolves like: polar/ionic ↔ polar (water); nonpolar ↔ nonpolar (oil, fat).</li>
+<li>Ionic compounds dissociate; water&#39;s δ− O faces cations, δ+ H faces anions. Ions = electrolytes.</li>
+<li>Polyatomic ions stay intact: count them with the subscript outside the parentheses.</li>
+</ul>
+<p><strong>Where to go next:</strong> start at Obj 0 in your Chemfolio, and use the <a href="https://mrkarlb.github.io/clarkcollegeGOBStructures/shape.html">Shape, Polarity, and IMF guide</a>. Post your 2-1-1 to unlock the Video Key, then check your work.</p>
+
+  </div>
+</main>
+</body>
+</html>

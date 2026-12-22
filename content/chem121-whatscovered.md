@@ -122,6 +122,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Lab: Soil Quality Analysis (Day 1) and Water Quality Analysis (Day 2)
 - Library Visit 2
 - Required Reading: Smith Ch. 5 (5.11–5.12), Ch. 6 (6.1–6.4)
+- One-pagers: [A11 · Equilibrium and Le Châtelier's Principle](launch/chem121-a11.html), [A12 · Pressure and Kinetic Molecular Theory](launch/chem121-a12.html)
 
 <details>
 <summary>Weekly logistics</summary>
@@ -141,6 +142,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Solubility fundamentals; electrolytes and nonelectrolytes
 - Lab: Air Pollution and Pollinators
 - Required Reading: Smith Ch. 6 (6.5–6.9), Ch. 7 (7.1–7.4)
+- One-pagers: [A13 · The Ideal and Combined Gas Laws](launch/chem121-a13.html), [A14 · Solubility and Ions in Water](launch/chem121-a14.html)
 
 <details>
 <summary>Weekly logistics</summary>
