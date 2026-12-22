@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHEM&amp;121 A05 · Electronegativity, Shape and Polarity</title>
+<style>
+  @font-face { font-family: 'Source Sans 3'; font-weight: 400; src: url(../fonts/source-sans-3-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 600; src: url(../fonts/source-sans-3-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 700; src: url(../fonts/source-sans-3-latin-700-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Serif 4'; font-weight: 700; src: url(../fonts/source-serif-4-latin-700-normal.woff2) format('woff2'); }
+  :root {
+    --bg: #F5F7F6; --surface: #FFFFFF; --ink: #17211E; --ink-soft: #445048;
+    --primary: #1D5C6B; --primary-dark: #143F49; --tint: #E4EEEC;
+    --warn-tint: #F6EBD9; --warn-border: #C98A2E; --border: #D8DDD9; --code-bg: #EDF2F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10171A; --surface: #16201F; --ink: #E8EDEA; --ink-soft: #AFC0B8;
+      --primary: #7FC3CE; --primary-dark: #9AD3DC; --tint: #1B2D2C;
+      --warn-tint: #2B2416; --warn-border: #8A6423; --border: #2A3936; --code-bg: #1C2725;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 'Source Sans 3', -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  .back { display: inline-block; margin-bottom: 12px; color: var(--primary); font-weight: 600; text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  .band { display: inline-block; background: var(--primary-dark); color: var(--bg); font-weight: 700; font-size: 13px; letter-spacing: .04em; padding: 3px 10px; border-radius: 4px; }
+  h1 { font-family: 'Source Serif 4', Georgia, serif; color: var(--primary-dark); font-size: 30px; line-height: 1.2; margin: 10px 0 6px; }
+  h3 { font-size: 19px; color: var(--primary-dark); border-bottom: 2px solid var(--border); padding-bottom: 3px; margin: 26px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 22px 18px; }
+  ul { padding-left: 22px; } li { margin-bottom: 4px; }
+  .watch { background: var(--warn-tint); border-left: 4px solid var(--warn-border); padding: 8px 12px; border-radius: 4px; }
+  .check { background: var(--tint); border-left: 4px solid var(--primary); padding: 8px 12px; border-radius: 4px; }
+  .answer { display: block; margin-top: 4px; color: var(--ink-soft); }
+  .work, .boxes { font-variant-numeric: tabular-nums; background: var(--code-bg); padding: 6px 12px; border-radius: 4px; }
+  .boxes { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .03em; }
+  blockquote { margin: 14px 0; padding: 8px 14px; border: 1px dashed var(--primary); border-radius: 6px; background: var(--surface); font-size: 15.5px; }
+  blockquote p { margin: 0; }
+  .printbtn { float: right; font: inherit; font-size: 14px; color: var(--primary); background: none; border: 1px solid var(--primary); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+  @media print {
+    @page { size: Letter; margin: 0.45in; }
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --ink-soft: #333; --primary: #1D5C6B; --primary-dark: #143F49; --tint: #EEF3F2; --warn-tint: #FBF3E6; --code-bg: #F3F5F4; --border: #ccc; }
+    body { font-size: 11.6px; line-height: 1.4; background: #fff; }
+    main { max-width: none; padding: 0; }
+    .back, .printbtn { display: none; }
+    .card { border: none; padding: 0; }
+    h1 { font-size: 19px; margin: 4px 0 2px; }
+    h3 { font-size: 12.5px; margin: 9px 0 3px; padding-bottom: 1px; }
+    p, ul { margin: 3px 0; }
+    .watch, .check, .work, .boxes, blockquote { padding: 3px 8px; margin: 4px 0; font-size: inherit; break-inside: avoid; }
+    .band { background: none; color: #143F49; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html#chem121-covered">← What's Covered</a>
+  <button class="printbtn" onclick="window.print()">Print</button>
+  <div class="band">CHEM&amp;121 · WEEK 3 · A05 ONE-PAGER</div>
+  <h1>Electronegativity, Shape and Polarity</h1>
+  <div class="card">
+<p><em>Your way into A05. Read it, copy it into your comp notebook, then start the activity in your Chemfolio.</em></p>
+<p><strong>Why it matters:</strong> whether a molecule is polar decides whether it dissolves in blood (mostly water) or in fat, which shapes how drugs and vitamins move through the body. <strong>This week in lab:</strong> in Lab 3 you&#39;ll build models and connect molecular shape to how greenhouse gases behave.</p>
+<h3>Obj 0–1 · Sharing electrons, evenly or not</h3>
+<ul>
+<li>A covalent bond forms when two atoms share a pair of electrons, each reaching a full outer shell.</li>
+<li><strong>Electronegativity</strong> is an atom&#39;s pull on those shared electrons. It increases across a row and decreases down a group; F pulls hardest.</li>
+<li>Equal pull (H–H, C–C): electrons shared <strong>evenly</strong>, a nonpolar bond. Unequal pull (O–H): shared <strong>unevenly</strong>, a polar bond.</li>
+</ul>
+<h3>Obj 2–3 · Predicting and showing bond polarity</h3>
+<p>Subtract the two atoms&#39; <strong>Pauling electronegativity values</strong>. The bigger the difference, the more polar the bond; a very large difference means the electrons transfer and the bond is ionic. Use the cutoffs in your Chemfolio.</p>
+<p><em>Example:</em> O–H: 3.5 − 2.1 = <strong>1.4</strong>, a polar bond. C–H: 2.5 − 2.1 = <strong>0.4</strong>, nearly nonpolar.</p>
+<p>On a structure, mark the more electronegative atom <strong>δ−</strong> and the other <strong>δ+</strong>, or draw a dipole arrow pointing toward the δ− atom: H<sup>δ+</sup>–O<sup>δ−</sup>.</p>
+<h3>Obj 4 · Assigning molecular polarity</h3>
+<p>A molecule is polar only if its polar bonds <strong>don&#39;t cancel</strong>, and shape decides. Lone pairs on the central atom bend the shape: H₂O&#39;s two lone pairs make it <strong>bent</strong>. CO₂ has two polar C=O bonds, but it&#39;s linear, so they pull in opposite directions and cancel: <strong>nonpolar</strong>. H₂O is bent, so its O–H dipoles add up: <strong>polar</strong>.</p>
+<p class="watch"><strong>Watch out:</strong> polar bonds don't guarantee a polar molecule. Draw the Lewis structure, find the shape, <em>then</em> ask whether the pulls cancel.</p><p class="check"><strong>Check:</strong> Which is polar, CH₄ or CH₃Cl?<br><span class="answer"><em>Answer:</em> both are tetrahedral. In CH₄ the four identical C–H bonds cancel, so it's nonpolar. In CH₃Cl the C–Cl bond pulls harder than the others, so it's polar.</span></p><h3>For your notes</h3>
+<ul>
+<li>Electronegativity: up across a row, down a group. Unequal sharing = polar bond (δ+/δ−).</li>
+<li>Mark polar bonds δ+/δ− (arrow points to δ−). ΔEN from the Pauling table: bigger difference = more polar.</li>
+<li>Polar molecule = polar bonds that don&#39;t cancel. Symmetric shapes with identical bonds cancel.</li>
+</ul>
+<p><strong>Where to go next:</strong> start at Obj 0 in your Chemfolio, and use the <a href="https://mrkarlb.github.io/clarkcollegeGOBStructures/shape.html">Shape, Polarity, and IMF guide</a>. Post your 2-1-1 to unlock the Video Key, then check your work.</p>
+
+  </div>
+</main>
+</body>
+</html>

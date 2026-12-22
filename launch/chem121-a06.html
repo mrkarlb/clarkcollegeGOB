@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHEM&amp;121 A06 · Intermolecular Forces and Boiling Points</title>
+<style>
+  @font-face { font-family: 'Source Sans 3'; font-weight: 400; src: url(../fonts/source-sans-3-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 600; src: url(../fonts/source-sans-3-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 700; src: url(../fonts/source-sans-3-latin-700-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Serif 4'; font-weight: 700; src: url(../fonts/source-serif-4-latin-700-normal.woff2) format('woff2'); }
+  :root {
+    --bg: #F5F7F6; --surface: #FFFFFF; --ink: #17211E; --ink-soft: #445048;
+    --primary: #1D5C6B; --primary-dark: #143F49; --tint: #E4EEEC;
+    --warn-tint: #F6EBD9; --warn-border: #C98A2E; --border: #D8DDD9; --code-bg: #EDF2F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10171A; --surface: #16201F; --ink: #E8EDEA; --ink-soft: #AFC0B8;
+      --primary: #7FC3CE; --primary-dark: #9AD3DC; --tint: #1B2D2C;
+      --warn-tint: #2B2416; --warn-border: #8A6423; --border: #2A3936; --code-bg: #1C2725;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 'Source Sans 3', -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  .back { display: inline-block; margin-bottom: 12px; color: var(--primary); font-weight: 600; text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  .band { display: inline-block; background: var(--primary-dark); color: var(--bg); font-weight: 700; font-size: 13px; letter-spacing: .04em; padding: 3px 10px; border-radius: 4px; }
+  h1 { font-family: 'Source Serif 4', Georgia, serif; color: var(--primary-dark); font-size: 30px; line-height: 1.2; margin: 10px 0 6px; }
+  h3 { font-size: 19px; color: var(--primary-dark); border-bottom: 2px solid var(--border); padding-bottom: 3px; margin: 26px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 22px 18px; }
+  ul { padding-left: 22px; } li { margin-bottom: 4px; }
+  .watch { background: var(--warn-tint); border-left: 4px solid var(--warn-border); padding: 8px 12px; border-radius: 4px; }
+  .check { background: var(--tint); border-left: 4px solid var(--primary); padding: 8px 12px; border-radius: 4px; }
+  .answer { display: block; margin-top: 4px; color: var(--ink-soft); }
+  .work, .boxes { font-variant-numeric: tabular-nums; background: var(--code-bg); padding: 6px 12px; border-radius: 4px; }
+  .boxes { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .03em; }
+  blockquote { margin: 14px 0; padding: 8px 14px; border: 1px dashed var(--primary); border-radius: 6px; background: var(--surface); font-size: 15.5px; }
+  blockquote p { margin: 0; }
+  .printbtn { float: right; font: inherit; font-size: 14px; color: var(--primary); background: none; border: 1px solid var(--primary); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+  @media print {
+    @page { size: Letter; margin: 0.45in; }
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --ink-soft: #333; --primary: #1D5C6B; --primary-dark: #143F49; --tint: #EEF3F2; --warn-tint: #FBF3E6; --code-bg: #F3F5F4; --border: #ccc; }
+    body { font-size: 11.6px; line-height: 1.4; background: #fff; }
+    main { max-width: none; padding: 0; }
+    .back, .printbtn { display: none; }
+    .card { border: none; padding: 0; }
+    h1 { font-size: 19px; margin: 4px 0 2px; }
+    h3 { font-size: 12.5px; margin: 9px 0 3px; padding-bottom: 1px; }
+    p, ul { margin: 3px 0; }
+    .watch, .check, .work, .boxes, blockquote { padding: 3px 8px; margin: 4px 0; font-size: inherit; break-inside: avoid; }
+    .band { background: none; color: #143F49; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html#chem121-covered">← What's Covered</a>
+  <button class="printbtn" onclick="window.print()">Print</button>
+  <div class="band">CHEM&amp;121 · WEEK 3 · A06 ONE-PAGER</div>
+  <h1>Intermolecular Forces and Boiling Points</h1>
+  <div class="card">
+<p><em>Your way into A06. Read it, copy it into your comp notebook, then start the activity in your Chemfolio.</em></p>
+<p><strong>Why it matters:</strong> the forces <em>between</em> molecules explain why water stays liquid at body temperature and why some vitamins dissolve in water while others are stored in fat. <strong>This week in lab:</strong> Lab 3 connects shape to polarity; A06 takes the next step, from polarity to how molecules hold onto each other.</p>
+<h3>Obj 0–1 · Attractions, energy and states of matter</h3>
+<ul>
+<li>Particles in a <strong>solid</strong> are held tightly by attractions, in a <strong>liquid</strong> they slide past each other, and in a <strong>gas</strong> they&#39;re nearly free. Adding energy overcomes the attractions: solid → liquid → gas.</li>
+<li>These attractions are <strong>inter</strong>molecular forces (IMFs), <em>between</em> molecules. Melting and boiling overcome IMFs only; the bonds inside the molecule stay intact. Steam is still H₂O.</li>
+<li>A molecule&#39;s <strong>structure</strong> sets its IMFs: its <strong>polarity</strong> (from A05) and its <strong>size</strong>. A <strong>higher boiling point means stronger attractions</strong>.</li>
+</ul>
+<h3>Obj 2 · The three intermolecular forces</h3>
+<ul>
+<li><strong>Dispersion forces:</strong> temporary dipoles, present in <strong>every</strong> substance. Bigger molecules (more electrons) have stronger dispersion: propane (C₃H₈) boils higher than methane (CH₄).</li>
+<li><strong>Dipole–dipole:</strong> between polar molecules, which have permanent δ+ and δ− ends.</li>
+<li><strong>Hydrogen bonding:</strong> an H bonded directly to <strong>N, O or F</strong>, attracted to a lone pair on N, O or F in another molecule. The strongest of the three for molecules of similar size.</li>
+</ul>
+<p class="watch"><strong>Watch out:</strong> hydrogen bonding needs H <em>directly</em> bonded to N, O or F. CH₃Cl has H and Cl, but its H atoms are bonded to C, so it has no hydrogen bonds.</p><h3>Obj 3 · Applying IMFs to boiling points</h3>
+<p>For molecules of <strong>similar size</strong>, compare the strongest IMF: hydrogen bonding &gt; dipole–dipole &gt; dispersion only. For molecules with the <strong>same type</strong> of IMF, the larger molecule boils higher.</p>
+<p><em>Example:</em> CH₄ (16 g/mol) boils at −162 °C. H₂O (18 g/mol) boils at 100 °C. They&#39;re nearly the same size, but water hydrogen-bonds.</p>
+<p class="check"><strong>Check:</strong> Rank CH₄, CH₃Cl and CH₃OH from lowest to highest boiling point.<br><span class="answer"><em>Answer:</em> CH₄ (dispersion only, −162 °C) &lt; CH₃Cl (dipole–dipole, −24 °C) &lt; CH₃OH (hydrogen bonding, 65 °C).</span></p><h3>For your notes</h3>
+<ul>
+<li>IMFs are between molecules; boiling overcomes IMFs, not bonds. Higher boiling point = stronger IMFs.</li>
+<li>Dispersion (all, grows with size) &lt; dipole–dipole (polar) &lt; hydrogen bonding (H on N, O or F).</li>
+<li>Rank boiling points: similar size → strongest IMF wins; same IMF → bigger wins.</li>
+</ul>
+<p><strong>Where to go next:</strong> start at Obj 0 in your Chemfolio, and use the <a href="https://mrkarlb.github.io/clarkcollegeGOBStructures/shape.html">Shape, Polarity, and IMF guide</a>. Post your 2-1-1 to unlock the Video Key, then check your work.</p>
+
+  </div>
+</main>
+</body>
+</html>

@@ -42,6 +42,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Lab: Density, Seawater, and Thermohaline Circulation
 - Required Reading: Smith Ch. 3 (3.1–3.9)
 - Structure guide: [Naming Compounds](https://mrkarlb.github.io/clarkcollegeGOBStructures/naming.html), [Lewis Structures](https://mrkarlb.github.io/clarkcollegeGOBStructures/)
+- One-pagers: [A03 · Ions and Naming Compounds](launch/chem121-a03.html), [A04 · Covalent Bonds and Lewis Structures](launch/chem121-a04.html)
 
 <details>
 <summary>Weekly logistics</summary>
@@ -62,6 +63,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Writing Workshop 2
 - Required Reading: Smith Ch. 3 (3.10–3.12), Ch. 4 (4.1–4.4)
 - Structure guide: [Shape, Polarity, and Intermolecular Forces](https://mrkarlb.github.io/clarkcollegeGOBStructures/shape.html)
+- One-pagers: [A05 · Electronegativity, Shape and Polarity](launch/chem121-a05.html), [A06 · Intermolecular Forces and Boiling Points](launch/chem121-a06.html)
 
 <details>
 <summary>Weekly logistics</summary>
