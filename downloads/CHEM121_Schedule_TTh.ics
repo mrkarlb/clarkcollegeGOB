@@ -53,8 +53,8 @@ DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:CHEM&121 – Polar Molecules
 DESCRIPTION:Week 3 — Activity A05 (3.10-3.12): Polar Molecules | LAB3: Mo
- lecular Shapes and GHGs
-SEQUENCE:1
+ lecular Shapes and HTGs
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:121-tth-w27-5@clarkcollegeGOB

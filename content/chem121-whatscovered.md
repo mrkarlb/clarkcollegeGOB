@@ -59,7 +59,7 @@ Everything covered in this course, organized by topic and week — useful for co
 **What this week covers:**
 - Molecular shape; electronegativity and bond polarity; polarity of molecules
 - Energy; the three states of matter; intermolecular forces; boiling and melting point
-- Lab: Molecular Shapes and GHGs
+- Lab: Molecular Shapes and HTGs
 - Writing Workshop 2
 - Required Reading: Smith Ch. 3 (3.10–3.12), Ch. 4 (4.1–4.4)
 - Structure guide: [Shape, Polarity, and Intermolecular Forces](https://mrkarlb.github.io/clarkcollegeGOBStructures/shape.html)
