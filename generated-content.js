@@ -65,14 +65,14 @@ const GENERATED = {
           "num": "4",
           "label": "Week 4",
           "title": "Heat, Phase Changes, and the Mole",
-          "html": "<h2>Week 4: Heat, Phase Changes, and the Mole</h2>\n<p><strong>What this week covers:</strong></p>\n<ul>\n<li>Specific heat; energy and phase changes; heating and cooling curves</li>\n<li>Mass balance; introduction to reactions, balancing equations, reaction\ntypes, and oxidation/reduction</li>\n<li>Lab: Copper Cycle and AMD</li>\n<li>Library Visit 1</li>\n<li>Required Reading: Smith Ch. 4 (4.5–4.7), Ch. 5 (5.1–5.4)</li>\n</ul>\n<details>\n<summary>Weekly logistics</summary><ul>\n<li>Activity: A07 (4.5–4.7)</li>\n<li>Activity: A08 (5.1–5.4)</li>\n<li>Lab 4 (continued — weighing copper — alongside Library Visit 1)</li>\n</ul>\n</details>\n"
+          "html": "<h2>Week 4: Heat, Phase Changes, and the Mole</h2>\n<p><strong>What this week covers:</strong></p>\n<ul>\n<li>Specific heat; energy and phase changes; heating and cooling curves</li>\n<li>Mass balance; introduction to reactions, balancing equations, reaction\ntypes, and oxidation/reduction</li>\n<li>Lab: Copper Cycle and AMD</li>\n<li>Library Visit 1</li>\n<li>Required Reading: Smith Ch. 4 (4.5–4.7), Ch. 5 (5.1–5.4)</li>\n<li>One-pagers: <a href=\"launch/chem121-a07.html\">A07 · Phase Changes and Vapor Pressure</a>, <a href=\"launch/chem121-a08.html\">A08 · Mass Balance, Atomic Mass and the Mole</a></li>\n</ul>\n<details>\n<summary>Weekly logistics</summary><ul>\n<li>Activity: A07 (4.5–4.7)</li>\n<li>Activity: A08 (5.1–5.4)</li>\n<li>Lab 4 (continued — weighing copper — alongside Library Visit 1)</li>\n</ul>\n</details>\n"
         },
         {
           "id": "week-5",
           "num": "5",
           "label": "Week 5",
           "title": "Stoichiometry and Reaction Energy",
-          "html": "<h2>Week 5: Stoichiometry and Reaction Energy</h2>\n<p><strong>What this week covers:</strong></p>\n<ul>\n<li>The mole and Avogadro&#39;s number; mass-to-mole conversions; mole and\nmass calculations in chemical equations</li>\n<li>Energy changes in reactions; reaction rates</li>\n<li>Lab: Urban Gardens (soil sampling)</li>\n<li>Required Reading: Smith Ch. 5 (5.5–5.10)</li>\n</ul>\n<details>\n<summary>Weekly logistics</summary><ul>\n<li>Activity: A09 (5.5–5.8)</li>\n<li>Activity: A10 (5.9–5.10)</li>\n<li>Lab 5 (finished with a Graphing Workshop)</li>\n<li>Also this week: Exam 2 (Ch. 3 + Ch. 4)</li>\n</ul>\n</details>\n"
+          "html": "<h2>Week 5: Stoichiometry and Reaction Energy</h2>\n<p><strong>What this week covers:</strong></p>\n<ul>\n<li>The mole and Avogadro&#39;s number; mass-to-mole conversions; mole and\nmass calculations in chemical equations</li>\n<li>Energy changes in reactions; reaction rates</li>\n<li>Lab: Urban Gardens (soil sampling)</li>\n<li>Required Reading: Smith Ch. 5 (5.5–5.10)</li>\n<li>One-pagers: <a href=\"launch/chem121-a09.html\">A09 · Stoichiometry: Mole Ratios at Work</a>, <a href=\"launch/chem121-a10.html\">A10 · Energy in Reactions and Catalysts</a></li>\n</ul>\n<details>\n<summary>Weekly logistics</summary><ul>\n<li>Activity: A09 (5.5–5.8)</li>\n<li>Activity: A10 (5.9–5.10)</li>\n<li>Lab 5 (finished with a Graphing Workshop)</li>\n<li>Also this week: Exam 2 (Ch. 3 + Ch. 4)</li>\n</ul>\n</details>\n"
         },
         {
           "id": "week-6",

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHEM&amp;121 A09 · Stoichiometry: Mole Ratios at Work</title>
+<style>
+  @font-face { font-family: 'Source Sans 3'; font-weight: 400; src: url(../fonts/source-sans-3-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 600; src: url(../fonts/source-sans-3-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 700; src: url(../fonts/source-sans-3-latin-700-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Serif 4'; font-weight: 700; src: url(../fonts/source-serif-4-latin-700-normal.woff2) format('woff2'); }
+  :root {
+    --bg: #F5F7F6; --surface: #FFFFFF; --ink: #17211E; --ink-soft: #445048;
+    --primary: #1D5C6B; --primary-dark: #143F49; --tint: #E4EEEC;
+    --warn-tint: #F6EBD9; --warn-border: #C98A2E; --border: #D8DDD9; --code-bg: #EDF2F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10171A; --surface: #16201F; --ink: #E8EDEA; --ink-soft: #AFC0B8;
+      --primary: #7FC3CE; --primary-dark: #9AD3DC; --tint: #1B2D2C;
+      --warn-tint: #2B2416; --warn-border: #8A6423; --border: #2A3936; --code-bg: #1C2725;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 'Source Sans 3', -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  .back { display: inline-block; margin-bottom: 12px; color: var(--primary); font-weight: 600; text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  .band { display: inline-block; background: var(--primary-dark); color: var(--bg); font-weight: 700; font-size: 13px; letter-spacing: .04em; padding: 3px 10px; border-radius: 4px; }
+  h1 { font-family: 'Source Serif 4', Georgia, serif; color: var(--primary-dark); font-size: 30px; line-height: 1.2; margin: 10px 0 6px; }
+  h3 { font-size: 19px; color: var(--primary-dark); border-bottom: 2px solid var(--border); padding-bottom: 3px; margin: 26px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 22px 18px; }
+  ul { padding-left: 22px; } li { margin-bottom: 4px; }
+  .watch { background: var(--warn-tint); border-left: 4px solid var(--warn-border); padding: 8px 12px; border-radius: 4px; }
+  .check { background: var(--tint); border-left: 4px solid var(--primary); padding: 8px 12px; border-radius: 4px; }
+  .answer { display: block; margin-top: 4px; color: var(--ink-soft); }
+  .work, .boxes { font-variant-numeric: tabular-nums; background: var(--code-bg); padding: 6px 12px; border-radius: 4px; }
+  .boxes { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .03em; }
+  blockquote { margin: 14px 0; padding: 8px 14px; border: 1px dashed var(--primary); border-radius: 6px; background: var(--surface); font-size: 15.5px; }
+  blockquote p { margin: 0; }
+  .printbtn { float: right; font: inherit; font-size: 14px; color: var(--primary); background: none; border: 1px solid var(--primary); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+  @media print {
+    @page { size: Letter; margin: 0.45in; }
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --ink-soft: #333; --primary: #1D5C6B; --primary-dark: #143F49; --tint: #EEF3F2; --warn-tint: #FBF3E6; --code-bg: #F3F5F4; --border: #ccc; }
+    body { font-size: 11.6px; line-height: 1.4; background: #fff; }
+    main { max-width: none; padding: 0; }
+    .back, .printbtn { display: none; }
+    .card { border: none; padding: 0; }
+    h1 { font-size: 19px; margin: 4px 0 2px; }
+    h3 { font-size: 12.5px; margin: 9px 0 3px; padding-bottom: 1px; }
+    p, ul { margin: 3px 0; }
+    .watch, .check, .work, .boxes, blockquote { padding: 3px 8px; margin: 4px 0; font-size: inherit; break-inside: avoid; }
+    .band { background: none; color: #143F49; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html#chem121-covered">← What's Covered</a>
+  <button class="printbtn" onclick="window.print()">Print</button>
+  <div class="band">CHEM&amp;121 · WEEK 5 · A09 ONE-PAGER</div>
+  <h1>Stoichiometry: Mole Ratios at Work</h1>
+  <div class="card">
+<p><em>Your way into A09. Read it, copy it into your comp notebook, then start the activity in your Chemfolio.</em></p>
+<p><strong>Why it matters:</strong> a balanced equation is a recipe. It tells you how much CO₂, a heat-trapping gas, comes from burning a tank of fuel, and how much CO₂ your body exhales for every gram of glucose it burns. <strong>This week in lab:</strong> Lab 5 samples urban garden soil; this week&#39;s reading shows how composting keeps food waste out of landfills, where it rots into methane, another HTG.</p>
+<h3>Obj 0–1 · Quantitative relationships in reactions</h3>
+<ul>
+<li>The <strong>coefficients</strong> in a balanced equation give the ratio of molecules, and so the ratio of <strong>moles</strong>.</li>
+<li>C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O reads: 1 mol propane reacts with 5 mol O₂ to make 3 mol CO₂ and 4 mol H₂O.</li>
+</ul>
+<p class="watch"><strong>Watch out:</strong> coefficients are mole ratios, not mass ratios. 1 g of propane does not react with 5 g of O₂. To work with grams, convert to moles first.</p><h3>Obj 2 · Mole ratios in stoichiometry calculations</h3>
+<p>Every problem follows the same path through moles, the <strong>mole map</strong> in your Chemfolio:</p>
+<p><strong>grams A → (÷ molar mass) → moles A → (× mole ratio) → moles B → (× molar mass) → grams B</strong></p>
+<p><em>Example:</em> how many grams of CO₂ come from burning 44.1 g of propane (44.09 g/mol)?
+44.1 g ÷ 44.09 g/mol = 1.00 mol C₃H₈ → × (3 mol CO₂ / 1 mol C₃H₈) = 3.00 mol CO₂ → × 44.01 g/mol = <strong>132 g CO₂</strong>.</p>
+<p class="watch"><strong>Watch out:</strong> not sure where to start? Write down what you're given and what you want, then fill in the steps between. Working it one step at a time is fine; you don't need one long line.</p><p class="check"><strong>Check:</strong> Your cells burn glucose: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. How many grams of CO₂ come from 45.0 g of glucose (180.18 g/mol)?<br><span class="answer"><em>Answer:</em> 45.0 ÷ 180.18 = 0.250 mol glucose → × 6 = 1.50 mol CO₂ → × 44.01 = 66.0 g CO₂.</span></p><h3>For your notes</h3>
+<ul>
+<li>Coefficients = mole ratios (not gram ratios).</li>
+<li>Mole map: grams → moles → mole ratio → moles → grams.</li>
+<li>Check your answer: total mass of reactants = total mass of products.</li>
+</ul>
+<p><strong>Where to go next:</strong> start at Obj 0 in your Chemfolio. Post your 2-1-1 to unlock the Video Key, then check your work.</p>
+
+  </div>
+</main>
+</body>
+</html>

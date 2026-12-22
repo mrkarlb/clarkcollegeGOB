@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHEM&amp;121 A10 · Energy in Reactions and Catalysts</title>
+<style>
+  @font-face { font-family: 'Source Sans 3'; font-weight: 400; src: url(../fonts/source-sans-3-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 600; src: url(../fonts/source-sans-3-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 700; src: url(../fonts/source-sans-3-latin-700-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Serif 4'; font-weight: 700; src: url(../fonts/source-serif-4-latin-700-normal.woff2) format('woff2'); }
+  :root {
+    --bg: #F5F7F6; --surface: #FFFFFF; --ink: #17211E; --ink-soft: #445048;
+    --primary: #1D5C6B; --primary-dark: #143F49; --tint: #E4EEEC;
+    --warn-tint: #F6EBD9; --warn-border: #C98A2E; --border: #D8DDD9; --code-bg: #EDF2F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10171A; --surface: #16201F; --ink: #E8EDEA; --ink-soft: #AFC0B8;
+      --primary: #7FC3CE; --primary-dark: #9AD3DC; --tint: #1B2D2C;
+      --warn-tint: #2B2416; --warn-border: #8A6423; --border: #2A3936; --code-bg: #1C2725;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 'Source Sans 3', -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  .back { display: inline-block; margin-bottom: 12px; color: var(--primary); font-weight: 600; text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  .band { display: inline-block; background: var(--primary-dark); color: var(--bg); font-weight: 700; font-size: 13px; letter-spacing: .04em; padding: 3px 10px; border-radius: 4px; }
+  h1 { font-family: 'Source Serif 4', Georgia, serif; color: var(--primary-dark); font-size: 30px; line-height: 1.2; margin: 10px 0 6px; }
+  h3 { font-size: 19px; color: var(--primary-dark); border-bottom: 2px solid var(--border); padding-bottom: 3px; margin: 26px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 22px 18px; }
+  ul { padding-left: 22px; } li { margin-bottom: 4px; }
+  .watch { background: var(--warn-tint); border-left: 4px solid var(--warn-border); padding: 8px 12px; border-radius: 4px; }
+  .check { background: var(--tint); border-left: 4px solid var(--primary); padding: 8px 12px; border-radius: 4px; }
+  .answer { display: block; margin-top: 4px; color: var(--ink-soft); }
+  .work, .boxes { font-variant-numeric: tabular-nums; background: var(--code-bg); padding: 6px 12px; border-radius: 4px; }
+  .boxes { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .03em; }
+  blockquote { margin: 14px 0; padding: 8px 14px; border: 1px dashed var(--primary); border-radius: 6px; background: var(--surface); font-size: 15.5px; }
+  blockquote p { margin: 0; }
+  .printbtn { float: right; font: inherit; font-size: 14px; color: var(--primary); background: none; border: 1px solid var(--primary); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+  @media print {
+    @page { size: Letter; margin: 0.45in; }
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --ink-soft: #333; --primary: #1D5C6B; --primary-dark: #143F49; --tint: #EEF3F2; --warn-tint: #FBF3E6; --code-bg: #F3F5F4; --border: #ccc; }
+    body { font-size: 11.6px; line-height: 1.4; background: #fff; }
+    main { max-width: none; padding: 0; }
+    .back, .printbtn { display: none; }
+    .card { border: none; padding: 0; }
+    h1 { font-size: 19px; margin: 4px 0 2px; }
+    h3 { font-size: 12.5px; margin: 9px 0 3px; padding-bottom: 1px; }
+    p, ul { margin: 3px 0; }
+    .watch, .check, .work, .boxes, blockquote { padding: 3px 8px; margin: 4px 0; font-size: inherit; break-inside: avoid; }
+    .band { background: none; color: #143F49; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html#chem121-covered">← What's Covered</a>
+  <button class="printbtn" onclick="window.print()">Print</button>
+  <div class="band">CHEM&amp;121 · WEEK 5 · A10 ONE-PAGER</div>
+  <h1>Energy in Reactions and Catalysts</h1>
+  <div class="card">
+<p><em>Your way into A10. Read it, copy it into your comp notebook, then start the activity in your Chemfolio.</em></p>
+<p><strong>Why it matters:</strong> enzymes are catalysts that let the reactions in your body run fast at 37 °C, and the catalytic converter in a car turns toxic carbon monoxide into CO₂ before it leaves the tailpipe. <strong>This week in lab:</strong> the compost behind Lab 5&#39;s soil is a slow reaction run by microbes and their enzymes, and the warmth of an active compost pile is that reaction releasing heat.</p>
+<h3>Obj 0–1 · The first law and the language of energy</h3>
+<ul>
+<li><strong>First law of thermodynamics:</strong> energy is never created or destroyed, only transferred between the <strong>system</strong> (the reaction) and the <strong>surroundings</strong>.</li>
+<li><strong>Exothermic:</strong> the reaction releases heat; ΔH is <strong>negative</strong> and the surroundings warm up (burning fuel, cellular respiration).</li>
+<li><strong>Endothermic:</strong> the reaction absorbs heat; ΔH is <strong>positive</strong> and the surroundings cool (photosynthesis, an instant cold pack).</li>
+</ul>
+<p class="watch"><strong>Watch out:</strong> describe the sign from the reaction's point of view. A cold pack feels cold because its reaction absorbs heat from your hand: that's endothermic.</p><h3>Obj 2 · Collision theory and energy diagrams</h3>
+<p>Molecules react only when they <strong>collide</strong> with enough energy, the <strong>activation energy (Ea)</strong>, and in the right orientation. Higher temperature and concentration mean more useful collisions, so a faster reaction.</p>
+<p>On an energy diagram: <strong>Ea = top of the hill − reactants</strong>, and <strong>ΔH = products − reactants</strong>.</p>
+<p><em>Example:</em> reactants at 50 kJ, peak at 120 kJ, products at 20 kJ. Ea = 70 kJ; ΔH = −30 kJ, so exothermic. The reverse reaction&#39;s Ea is 120 − 20 = 100 kJ.</p>
+<h3>Obj 3 · The role of a catalyst</h3>
+<p>A <strong>catalyst</strong> speeds up a reaction by providing a different pathway with a <strong>lower activation energy</strong>. It isn&#39;t used up, and it <strong>doesn&#39;t change ΔH</strong>: reactants and products sit at the same energies.</p>
+<p class="check"><strong>Check:</strong> A catalyst is added to the reaction in the example. What happens to Ea and to ΔH?<br><span class="answer"><em>Answer:</em> Ea drops below 70 kJ, so the reaction runs faster. ΔH stays at −30 kJ.</span></p><h3>For your notes</h3>
+<ul>
+<li>Energy is conserved. Exothermic: heat out, ΔH −. Endothermic: heat in, ΔH +.</li>
+<li>Ea = peak − reactants; ΔH = products − reactants.</li>
+<li>Catalysts (including enzymes) lower Ea, aren&#39;t used up and don&#39;t change ΔH.</li>
+</ul>
+<p><strong>Where to go next:</strong> start at Obj 0 in your Chemfolio. Post your 2-1-1 to unlock the Video Key, then check your work.</p>
+
+  </div>
+</main>
+</body>
+</html>

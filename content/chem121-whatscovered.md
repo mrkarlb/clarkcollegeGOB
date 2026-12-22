@@ -83,6 +83,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Lab: Copper Cycle and AMD
 - Library Visit 1
 - Required Reading: Smith Ch. 4 (4.5–4.7), Ch. 5 (5.1–5.4)
+- One-pagers: [A07 · Phase Changes and Vapor Pressure](launch/chem121-a07.html), [A08 · Mass Balance, Atomic Mass and the Mole](launch/chem121-a08.html)
 
 <details>
 <summary>Weekly logistics</summary>
@@ -101,6 +102,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Energy changes in reactions; reaction rates
 - Lab: Urban Gardens (soil sampling)
 - Required Reading: Smith Ch. 5 (5.5–5.10)
+- One-pagers: [A09 · Stoichiometry: Mole Ratios at Work](launch/chem121-a09.html), [A10 · Energy in Reactions and Catalysts](launch/chem121-a10.html)
 
 <details>
 <summary>Weekly logistics</summary>
