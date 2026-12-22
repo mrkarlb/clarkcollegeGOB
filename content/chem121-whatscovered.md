@@ -162,6 +162,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Introduction to acids and bases; Brønsted–Lowry reactions; acid/base strength
 - Lab: Drinking Water
 - Required Reading: Smith Ch. 7 (7.5–7.8), Ch. 8 (8.1–8.3)
+- One-pagers: [A15 · Concentration, Dilution and Mole Island](launch/chem121-a15.html), [A16 · Acids, Bases and Neutralization](launch/chem121-a16.html)
 
 <details>
 <summary>Weekly logistics</summary>
@@ -180,6 +181,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Buffers; buffers in the blood
 - Lab: Surface and Ground Water
 - Required Reading: Smith Ch. 8 (8.4–8.6, 8.8–8.9)
+- One-pagers: [A17 · Water, pH and the Behavior of Acids and Bases](launch/chem121-a17.html), [A18 · Buffers](launch/chem121-a18.html)
 
 <details>
 <summary>Weekly logistics</summary>
@@ -202,6 +204,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Final Project: Teach Your Community (TYC) — final exam assessment,
   10% of course grade, due Friday, 3/12
 - Required Reading: Smith Ch. 9 (9.1–9.7)
+- One-pagers: [A19 · Radioisotopes and Nuclear Reactions](launch/chem121-a19.html), [A20 · Light, Mass and Nuclear Energy](launch/chem121-a20.html)
 
 <details>
 <summary>Weekly logistics</summary>
