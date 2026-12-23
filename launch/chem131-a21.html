@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHEM&amp;131 A21 · Organic Molecules and Naming Alkanes</title>
+<style>
+  @font-face { font-family: 'Source Sans 3'; font-weight: 400; src: url(../fonts/source-sans-3-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 600; src: url(../fonts/source-sans-3-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 700; src: url(../fonts/source-sans-3-latin-700-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Serif 4'; font-weight: 700; src: url(../fonts/source-serif-4-latin-700-normal.woff2) format('woff2'); }
+  :root {
+    --bg: #F5F7F6; --surface: #FFFFFF; --ink: #17211E; --ink-soft: #445048;
+    --primary: #1D5C6B; --primary-dark: #143F49; --tint: #E4EEEC;
+    --warn-tint: #F6EBD9; --warn-border: #C98A2E; --border: #D8DDD9; --code-bg: #EDF2F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10171A; --surface: #16201F; --ink: #E8EDEA; --ink-soft: #AFC0B8;
+      --primary: #7FC3CE; --primary-dark: #9AD3DC; --tint: #1B2D2C;
+      --warn-tint: #2B2416; --warn-border: #8A6423; --border: #2A3936; --code-bg: #1C2725;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 'Source Sans 3', -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  .back { display: inline-block; margin-bottom: 12px; color: var(--primary); font-weight: 600; text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  .band { display: inline-block; background: var(--primary-dark); color: var(--bg); font-weight: 700; font-size: 13px; letter-spacing: .04em; padding: 3px 10px; border-radius: 4px; }
+  h1 { font-family: 'Source Serif 4', Georgia, serif; color: var(--primary-dark); font-size: 30px; line-height: 1.2; margin: 10px 0 6px; }
+  h3 { font-size: 19px; color: var(--primary-dark); border-bottom: 2px solid var(--border); padding-bottom: 3px; margin: 26px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 22px 18px; }
+  ul { padding-left: 22px; } li { margin-bottom: 4px; }
+  .watch { background: var(--warn-tint); border-left: 4px solid var(--warn-border); padding: 8px 12px; border-radius: 4px; }
+  .check { background: var(--tint); border-left: 4px solid var(--primary); padding: 8px 12px; border-radius: 4px; }
+  .answer { display: block; margin-top: 4px; color: var(--ink-soft); }
+  .work, .boxes { font-variant-numeric: tabular-nums; background: var(--code-bg); padding: 6px 12px; border-radius: 4px; }
+  .boxes { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .03em; }
+  blockquote { margin: 14px 0; padding: 8px 14px; border: 1px dashed var(--primary); border-radius: 6px; background: var(--surface); font-size: 15.5px; }
+  blockquote p { margin: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 15px; }
+  th, td { border: 1px solid var(--border); padding: 5px 9px; text-align: left; vertical-align: top; }
+  th { background: var(--tint); color: var(--primary-dark); }
+  .source { font-size: 13px; color: var(--ink-soft); border-top: 1px solid var(--border); padding-top: 6px; margin-top: 14px; }
+  .printbtn { float: right; font: inherit; font-size: 14px; color: var(--primary); background: none; border: 1px solid var(--primary); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+  @media print {
+    @page { size: Letter; margin: 0.45in; }
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --ink-soft: #333; --primary: #1D5C6B; --primary-dark: #143F49; --tint: #EEF3F2; --warn-tint: #FBF3E6; --code-bg: #F3F5F4; --border: #ccc; }
+    body { font-size: 11.6px; line-height: 1.4; background: #fff; }
+    main { max-width: none; padding: 0; }
+    .back, .printbtn { display: none; }
+    .card { border: none; padding: 0; }
+    h1 { font-size: 19px; margin: 4px 0 2px; }
+    h3 { font-size: 12.5px; margin: 9px 0 3px; padding-bottom: 1px; }
+    p, ul { margin: 3px 0; }
+    .watch, .check, .work, .boxes, blockquote { padding: 3px 8px; margin: 4px 0; font-size: inherit; break-inside: avoid; }
+    .band { background: none; color: #143F49; padding: 0; }
+    table { font-size: inherit; margin: 4px 0; } th, td { padding: 2px 6px; }
+    .source { font-size: 9.5px; margin-top: 6px; padding-top: 3px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html#chem131-covered">← What's Covered</a>
+  <button class="printbtn" onclick="window.print()">Print</button>
+  <div class="band">CHEM&amp;131 · WEEK 1 · A21 ONE-PAGER</div>
+  <h1>Organic Molecules and Naming Alkanes</h1>
+  <div class="card">
+<p><em>Your way into A21. Read it, copy it into your comp notebook, then start the activity in your Chemfolio.</em></p>
+<p><strong>Why it matters:</strong> alkanes are the fuels in your car and stove, and methane is a heat-trapping gas (HTG) that warms the planet far more per molecule than CO₂. Every drug name you&#39;ll read on a label follows the naming rules that start here. <strong>This week in lab:</strong> safety orientation and a scavenger hunt on compounds, shapes and IMFs.</p>
+<h3>Obj 1 · What makes a molecule organic?</h3>
+<p>Organic molecules are built on <strong>carbon</strong>, almost always with hydrogen, and often with O, N, S or a halogen. Carbon makes <strong>4 bonds</strong>, so it can form long chains, branches and rings. A few carbon compounds are treated as inorganic: CO₂, CO, carbonates and cyanides.</p>
+<h3>Obj 2 · Naming branched alkanes</h3>
+<p>Naming is a set of rules, so that a name always means one molecule. You need the parent names for 1–10 carbons: meth-, eth-, prop-, but-, pent-, hex-, hept-, oct-, non-, dec-.</p>
+<ol>
+<li>Find the <strong>longest continuous chain</strong>. It can bend.</li>
+<li>Number it from the end that gives the <strong>branches the lowest numbers</strong>.</li>
+<li>Name the branches (methyl, ethyl…), list them <strong>alphabetically</strong>, then add the parent.</li>
+</ol>
+<p><em>Example:</em> CH₃CH(CH₃)CH₂CH(CH₂CH₃)CH₂CH₃. The longest chain is 6 carbons, hexane. Numbering from the left puts branches on C2 and C4; from the right, C3 and C5. Left wins: <strong>4-ethyl-2-methylhexane</strong>.</p>
+<p class="watch"><strong>Watch out:</strong> branches go in alphabetical order, not number order, and di-, tri- and tetra- don't count when you alphabetize.</p><h3>Obj 3 · Rings: cycloalkanes</h3>
+<p>A ring of carbons takes <strong>cyclo-</strong> before the parent: a 5-carbon ring is cyclopentane. With one branch, no number is needed (methylcyclohexane). With two or more, number around the ring for the lowest numbers; if that ties, the branch first in the alphabet gets C1.</p>
+<p><em>Example:</em> a cyclohexane with an ethyl and a methyl two carbons apart is <strong>1-ethyl-3-methylcyclohexane</strong>. Ethyl comes first alphabetically, so it gets C1.</p>
+<p class="check"><strong>Check:</strong> A cyclopentane has methyl groups on two neighboring carbons. Name it.<br><span class="answer"><em>Answer:</em> 1,2-dimethylcyclopentane.</span></p><h3>For your notes</h3>
+<ul>
+<li>Organic = carbon-based; C always makes 4 bonds.</li>
+<li>Longest chain → lowest numbers → alphabetical order (ignore di/tri).</li>
+<li>Rings take cyclo-; a tie in numbering goes to the branch first in the alphabet.</li>
+</ul>
+<p><strong>Where to go next:</strong> start at Obj 1 in your Chemfolio, and use the <a href="https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#alkanes">nomenclature site</a> for the rules and practice. Post your 2-1-1 to unlock the Video Key, then check your work.</p>
+
+  </div>
+</main>
+</body>
+</html>

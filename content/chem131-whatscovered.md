@@ -23,6 +23,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Required Reading: Smith Ch. 10 (10.1–10.10)
 - Naming guide: [How a Name Is Built](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#build), [Alkanes and Cycloalkanes](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#alkanes)
 - Structure guide for lab workbook Appendices 1–3: [Molecular Shapes](https://mrkarlb.github.io/clarkcollegeGOBStructures/shape.html#shape), [Molecular Polarity](https://mrkarlb.github.io/clarkcollegeGOBStructures/shape.html#polarity), [Solubility of Organic Compounds](https://mrkarlb.github.io/clarkcollegeGOBStructures/shape.html#imf-properties)
+- One-pagers: [A21 · Organic Molecules and Naming Alkanes](launch/chem131-a21.html), [A22 · Bonding Patterns and Functional Groups](launch/chem131-a22.html)
 
 <details>
 <summary>Weekly logistics</summary>
@@ -42,6 +43,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Lab: Solubility and Oil Spills
 - Required Reading: Smith Ch. 11 (11.1–11.2, 11.3–11.4, 11.8–11.10), Ch. 10 (10.5–10.8)
 - Naming guide: [Alkenes, Alkynes, and Cis/Trans](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#alkenes), [Aromatic Compounds](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#aromatics)
+- One-pagers: [A23 · Translating Structures and Naming Alkenes, Alkynes and Aromatics](launch/chem131-a23.html), [A24 · Same Formula, Different Molecule: Isomers](launch/chem131-a24.html)
 
 <details>
 <summary>Weekly logistics</summary>
@@ -52,17 +54,20 @@ Everything covered in this course, organized by topic and week — useful for co
 
 </details>
 
-## Week 3: Alkene Reactions, Polymers, and Alcohols
+## Week 3: Polymers, Plastics, and Organic Reactions
 
 **What this week covers:**
-- Reactions of alkenes; polymers; margarine vs. butter
-- Alcohols and ethers — structure, properties, and reactions; alkyl
-  halides; thiols
+- Polymers and plastics: addition and condensation polymers, the Big Six
+  and their recycling codes
+- Reaction types common in biological systems (addition and elimination,
+  oxidation and reduction, condensation and hydrolysis), practiced on
+  alkenes, alcohols, ethers, alkyl halides, and thiols; margarine vs. butter
 - Lab: Plastics and Nurdles
 - Library Visit 1
 - Required Reading: Smith Ch. 11 (11.5–11.7), Ch. 12 (12.1–12.7)
 - Naming guide: [Alcohols, Ethers, Halides, Nitro Compounds, and Thiols](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#alcohols)
 - Reactions guide: [Identify the Reaction Type](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#identify), [Addition and Elimination](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#addelim), [Oxidizing Alcohols](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#alcohols)
+- One-pagers: [A25 · Polymers and Plastics](launch/chem131-a25.html)
 
 <details>
 <summary>Weekly logistics</summary>

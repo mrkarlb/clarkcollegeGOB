@@ -38,6 +38,10 @@
   .boxes { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .03em; }
   blockquote { margin: 14px 0; padding: 8px 14px; border: 1px dashed var(--primary); border-radius: 6px; background: var(--surface); font-size: 15.5px; }
   blockquote p { margin: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 15px; }
+  th, td { border: 1px solid var(--border); padding: 5px 9px; text-align: left; vertical-align: top; }
+  th { background: var(--tint); color: var(--primary-dark); }
+  .source { font-size: 13px; color: var(--ink-soft); border-top: 1px solid var(--border); padding-top: 6px; margin-top: 14px; }
   .printbtn { float: right; font: inherit; font-size: 14px; color: var(--primary); background: none; border: 1px solid var(--primary); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
   @media print {
     @page { size: Letter; margin: 0.45in; }
@@ -51,6 +55,8 @@
     p, ul { margin: 3px 0; }
     .watch, .check, .work, .boxes, blockquote { padding: 3px 8px; margin: 4px 0; font-size: inherit; break-inside: avoid; }
     .band { background: none; color: #143F49; padding: 0; }
+    table { font-size: inherit; margin: 4px 0; } th, td { padding: 2px 6px; }
+    .source { font-size: 9.5px; margin-top: 6px; padding-top: 3px; }
   }
 </style>
 </head>
@@ -79,7 +85,7 @@
 <p class="watch"><strong>Watch out:</strong> the mass on the periodic table is <em>not</em> the mass number. It's the average mass of an element's atoms, weighted by how common each isotope is, so it's rarely a whole number.</p><p><em>Marbles first:</em> 25% of a bag of marbles weigh 5.00 g each, and 75% weigh 7.00 g. Write each percent as a decimal (25% = 0.2500, 75% = 0.7500), multiply by its mass, and add:</p>
 <p class="work">(0.2500 × 5.00 g) + (0.7500 × 7.00 g) = <strong>6.50 g</strong></p> No single marble weighs 6.50 g.<p><em>Now carbon:</em> 98.89% ¹²₆C (12.00 amu) and 1.11% ¹³₆C (13.00 amu).</p>
 <p class="work">(0.9889 × 12.00) + (0.0111 × 13.00) = 11.87 + 0.14 = <strong>12.01 amu</strong></p><p class="check"><strong>Check:</strong> Magnesium is 78.99% ²⁴₁₂Mg (23.99 amu), 10.00% ²⁵₁₂Mg (24.99 amu) and 11.01% ²⁶₁₂Mg (25.98 amu). What is its average atomic mass?<br><span class="answer"><em>Answer:</em> (0.7899 × 23.99) + (0.1000 × 24.99) + (0.1101 × 25.98) = <strong>24.31 amu</strong></span></p><h3>Obj 3 · Groups and periods</h3>
-<p>Rows are <strong>periods</strong>; columns are <strong>groups</strong>, and elements in a group behave alike (1 alkali metals, 2 alkaline earth metals, 17 halogens, 18 noble gases). Metals sit left of the staircase, nonmetals right.</p>
+<p>Rows are <strong>periods</strong>; columns are <strong>groups</strong>, and elements in a group behave alike: group 1 (1A) alkali metals, 2 (2A) alkaline earth metals, 17 (7A) halogens, 18 (8A) noble gases. Metals sit left of the staircase, nonmetals right.</p>
 <h3>For your notes</h3>
 <ul>
 <li>Atomic number = protons = identity. Ions change electrons, not protons.</li>
