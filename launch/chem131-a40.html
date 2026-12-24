@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHEM&amp;131 A40 · Fats, Amino Acids and the Rest of Metabolism</title>
+<style>
+  @font-face { font-family: 'Source Sans 3'; font-weight: 400; src: url(../fonts/source-sans-3-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 600; src: url(../fonts/source-sans-3-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 700; src: url(../fonts/source-sans-3-latin-700-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Serif 4'; font-weight: 700; src: url(../fonts/source-serif-4-latin-700-normal.woff2) format('woff2'); }
+  :root {
+    --bg: #F5F7F6; --surface: #FFFFFF; --ink: #17211E; --ink-soft: #445048;
+    --primary: #1D5C6B; --primary-dark: #143F49; --tint: #E4EEEC;
+    --warn-tint: #F6EBD9; --warn-border: #C98A2E; --border: #D8DDD9; --code-bg: #EDF2F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10171A; --surface: #16201F; --ink: #E8EDEA; --ink-soft: #AFC0B8;
+      --primary: #7FC3CE; --primary-dark: #9AD3DC; --tint: #1B2D2C;
+      --warn-tint: #2B2416; --warn-border: #8A6423; --border: #2A3936; --code-bg: #1C2725;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 'Source Sans 3', -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  .back { display: inline-block; margin-bottom: 12px; color: var(--primary); font-weight: 600; text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  .band { display: inline-block; background: var(--primary-dark); color: var(--bg); font-weight: 700; font-size: 13px; letter-spacing: .04em; padding: 3px 10px; border-radius: 4px; }
+  h1 { font-family: 'Source Serif 4', Georgia, serif; color: var(--primary-dark); font-size: 30px; line-height: 1.2; margin: 10px 0 6px; }
+  h3 { font-size: 19px; color: var(--primary-dark); border-bottom: 2px solid var(--border); padding-bottom: 3px; margin: 26px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 22px 18px; }
+  ul { padding-left: 22px; } li { margin-bottom: 4px; }
+  .watch { background: var(--warn-tint); border-left: 4px solid var(--warn-border); padding: 8px 12px; border-radius: 4px; }
+  .check { background: var(--tint); border-left: 4px solid var(--primary); padding: 8px 12px; border-radius: 4px; }
+  .answer { display: block; margin-top: 4px; color: var(--ink-soft); }
+  .work, .boxes { font-variant-numeric: tabular-nums; background: var(--code-bg); padding: 6px 12px; border-radius: 4px; }
+  .boxes { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .03em; }
+  blockquote { margin: 14px 0; padding: 8px 14px; border: 1px dashed var(--primary); border-radius: 6px; background: var(--surface); font-size: 15.5px; }
+  blockquote p { margin: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 15px; }
+  th, td { border: 1px solid var(--border); padding: 5px 9px; text-align: left; vertical-align: top; }
+  th { background: var(--tint); color: var(--primary-dark); }
+  .source { font-size: 13px; color: var(--ink-soft); border-top: 1px solid var(--border); padding-top: 6px; margin-top: 14px; }
+  .printbtn { float: right; font: inherit; font-size: 14px; color: var(--primary); background: none; border: 1px solid var(--primary); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+  @media print {
+    @page { size: Letter; margin: 0.45in; }
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --ink-soft: #333; --primary: #1D5C6B; --primary-dark: #143F49; --tint: #EEF3F2; --warn-tint: #FBF3E6; --code-bg: #F3F5F4; --border: #ccc; }
+    body { font-size: 11.6px; line-height: 1.4; background: #fff; }
+    body.two-page { font-size: 13.4px; line-height: 1.45; }
+    main { max-width: none; padding: 0; }
+    .back, .printbtn { display: none; }
+    .card { border: none; padding: 0; }
+    h1 { font-size: 19px; margin: 4px 0 2px; }
+    h3 { font-size: 12.5px; margin: 9px 0 3px; padding-bottom: 1px; }
+    p, ul { margin: 3px 0; }
+    .watch, .check, .work, .boxes, blockquote { padding: 3px 8px; margin: 4px 0; font-size: inherit; break-inside: avoid; }
+    .band { background: none; color: #143F49; padding: 0; }
+    table { font-size: inherit; margin: 4px 0; } th, td { padding: 2px 6px; }
+    .source { font-size: 9.5px; margin-top: 6px; padding-top: 3px; }
+  }
+</style>
+</head>
+<body class="two-page">
+<main>
+  <a class="back" href="../index.html#chem131-covered">← What's Covered</a>
+  <button class="printbtn" onclick="window.print()">Print</button>
+  <div class="band">CHEM&amp;131 · WEEK 10 · A40 TWO-PAGER</div>
+  <h1>Fats, Amino Acids and the Rest of Metabolism</h1>
+  <div class="card">
+<p><em>Your way into A40. It runs two pages because A40 pulls together everything since A38. Read it, copy it into your comp notebook, then start the activity in your Chemfolio.</em></p>
+<p><strong>Why it matters:</strong> when you&#39;re sick, fasting or have uncontrolled diabetes, your body switches fuels, and those switches explain ketoacidosis, muscle loss and why liver failure lets ammonia build up. <strong>This week in lab:</strong> Seed Toxicology.</p>
+<blockquote><p><strong>The map you already have</strong> (A32, A35, A38, A39). Everything in A40 plugs into it:</p>
+<ul><li><strong>Glycolysis:</strong> glucose → 2 pyruvate, net 2 ATP + 2 NADH.</li>
+<li><strong>Bridge step:</strong> pyruvate → acetyl CoA + CO₂ + NADH.</li>
+<li><strong>β-oxidation:</strong> fatty acid → acetyl CoA, 2 carbons at a time; 1 FADH₂ + 1 NADH per round.</li>
+<li><strong>Citric acid cycle,</strong> per acetyl CoA: 2 CO₂, 3 NADH, 1 FADH₂, 1 GTP.</li>
+<li><strong>Electron transport:</strong> NADH ≈ 2.5 ATP, FADH₂ ≈ 1.5 ATP.</li></ul></blockquote><h3>Obj 0 · Review: energy from lipids</h3>
+<p>Each acetyl CoA that runs the citric acid cycle is worth <strong>10 ATP</strong>: 3 NADH (7.5) + 1 FADH₂ (1.5) + 1 GTP (1).</p>
+<p><em>Example:</em> palmitic acid, 16 C.</p>
+<ol>
+<li>Acetyl CoA: 16 ÷ 2 = 8, and 8 × 10 = <strong>80 ATP</strong>.</li>
+<li>Rounds of β-oxidation: 8 − 1 = 7, giving 7 NADH (17.5) + 7 FADH₂ (10.5) = <strong>28 ATP</strong>.</li>
+<li>Activating the fatty acid costs <strong>2 ATP</strong>, once.</li>
+<li>Total: 80 + 28 − 2 = <strong>106 ATP</strong>.</li>
+</ol>
+<p><strong>Ketone bodies:</strong> when the liver makes more acetyl CoA than the citric acid cycle can use (fasting, very low-carb diets, uncontrolled type 1 diabetes), it joins acetyl CoA into ketone bodies: acetoacetate, β-hydroxybutyrate and acetone (the fruity smell on the breath). The brain and muscles can burn them, but too many lower blood pH: <strong>ketoacidosis</strong>.</p>
+<p class="watch"><strong>Watch out:</strong> the 2 ATP to activate a fatty acid are spent once per fatty acid, not once per round.</p><h3>Obj 1 · Amino acid metabolism</h3>
+<ul>
+<li><strong>Transamination</strong> moves an amino group from an amino acid to α-ketoglutarate, making glutamate and leaving the amino acid&#39;s carbon skeleton as an α-keto acid. <em>Example:</em> alanine + α-ketoglutarate → <strong>pyruvate</strong> + glutamate.</li>
+<li><strong>Oxidative deamination</strong> pulls the nitrogen off glutamate as NH₄⁺ and regenerates α-ketoglutarate.</li>
+<li><strong>The urea cycle</strong> in the liver turns toxic NH₄⁺ into urea, spending ATP to do it, and the kidneys excrete it. When the liver fails, ammonia builds up in the blood.</li>
+</ul>
+<h3>Obj 2 · Catabolism of proteins</h3>
+<p>Proteins are first hydrolyzed into amino acids (A30). After the nitrogen comes off, each <strong>carbon skeleton</strong> enters the map at one of three places: pyruvate, acetyl CoA (or acetoacetyl CoA), or a citric acid cycle intermediate such as α-ketoglutarate, succinyl CoA, fumarate or oxaloacetate.</p>
+<ul>
+<li><strong>Glucogenic:</strong> skeletons that become pyruvate or a cycle intermediate can be built back into glucose. Alanine → pyruvate is glucogenic.</li>
+<li><strong>Ketogenic:</strong> skeletons that become acetyl CoA or acetoacetyl CoA can&#39;t make glucose; they make ketone bodies or fat. Leucine is ketogenic.</li>
+</ul>
+<p class="watch"><strong>Watch out:</strong> amino acids make little ATP directly. The NADH and FADH₂ they produce on the way through the map are cashed in for ATP later, in electron transport.</p><p class="check"><strong>Check:</strong> Aspartate's carbon skeleton becomes oxaloacetate. Glucogenic or ketogenic?<br><span class="answer"><em>Answer:</em> Glucogenic. Oxaloacetate is a citric acid cycle intermediate, and the liver can turn it into glucose.</span></p><h3>Obj 3 · Additional carbohydrate pathways</h3>
+<p><strong>Glucose-6-phosphate</strong> is the branch point. From there, glucose can go:</p>
+<ul>
+<li><strong>into glycogen</strong> for storage, mostly in liver and muscle;</li>
+<li><strong>down glycolysis</strong> for energy;</li>
+<li><strong>into the pentose phosphate pathway,</strong> which makes <strong>NADPH</strong> and ribose for nucleotides.</li>
+</ul>
+<p>When blood glucose drops, the liver breaks down glycogen and releases glucose into the blood; muscle keeps its glycogen for itself. The liver can also run <strong>gluconeogenesis</strong>, building new glucose from lactate, glycerol and glucogenic amino acids. Insulin signals &quot;store,&quot; and glucagon signals &quot;release and make glucose.&quot;</p>
+<h3>Obj 4 · The energy needs of anabolism</h3>
+<p>Building molecules is uphill: anabolic pathways spend <strong>ATP</strong>, and their reduction steps use <strong>NADPH</strong>, not NADH. A useful split: NADH carries electrons toward electron transport to make ATP; NADPH carries them into building fatty acids, cholesterol and nucleotides.</p>
+<p class="check"><strong>Check:</strong> Can your body turn fatty acids into glucose?<br><span class="answer"><em>Answer:</em> No. Fatty acids become acetyl CoA, and the bridge step can't run backward to pyruvate. Only the glycerol from a fat can become glucose.</span></p><h3>Obj 5 · Illness, toxicants and energy balance</h3>
+<p><strong>Total energy expenditure</strong> = basal metabolic rate (keeping you alive at rest) + physical activity + the energy used to digest food.</p>
+<ul>
+<li><strong>Not enough food</strong> (illness, fasting): liver glycogen lasts about a day. Then muscle protein supplies amino acids for gluconeogenesis, and fat supplies fatty acids and ketone bodies. Over longer fasts the brain burns more ketone bodies, which spares muscle.</li>
+<li><strong>Toxicants:</strong> cyanide blocks the last step of electron transport. With electron transport stopped, cells fall back on glycolysis to lactate, only 2 ATP per glucose, which isn&#39;t enough for the brain and heart. Uncouplers such as DNP let H⁺ leak back across the membrane, so the energy is lost as heat instead of making ATP; DNP has killed people who took it as a diet pill.</li>
+</ul>
+<h3>For your notes</h3>
+<ul>
+<li>Acetyl CoA ≈ 10 ATP; palmitic acid ≈ 106 ATP. Excess acetyl CoA → ketone bodies.</li>
+<li>Amino acid N → urea. Glucogenic skeletons can make glucose; ketogenic can&#39;t.</li>
+<li>Glucose-6-phosphate branches to glycogen, glycolysis or pentose phosphate (NADPH for building).</li>
+</ul>
+<p><strong>Where to go next:</strong> start at Obj 0 in your Chemfolio, and use the nomenclature site&#39;s <a href="https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#combustion">Combustion: The Whole Trip at Once</a> section for the big picture. Post your 2-1-1 to unlock the Video Key, then check your work.</p>
+
+  </div>
+</main>
+</body>
+</html>

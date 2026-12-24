@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHEM&amp;131 A29 · Nitrogen in Organic Molecules: Amines and Amides</title>
+<style>
+  @font-face { font-family: 'Source Sans 3'; font-weight: 400; src: url(../fonts/source-sans-3-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 600; src: url(../fonts/source-sans-3-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 700; src: url(../fonts/source-sans-3-latin-700-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Serif 4'; font-weight: 700; src: url(../fonts/source-serif-4-latin-700-normal.woff2) format('woff2'); }
+  :root {
+    --bg: #F5F7F6; --surface: #FFFFFF; --ink: #17211E; --ink-soft: #445048;
+    --primary: #1D5C6B; --primary-dark: #143F49; --tint: #E4EEEC;
+    --warn-tint: #F6EBD9; --warn-border: #C98A2E; --border: #D8DDD9; --code-bg: #EDF2F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10171A; --surface: #16201F; --ink: #E8EDEA; --ink-soft: #AFC0B8;
+      --primary: #7FC3CE; --primary-dark: #9AD3DC; --tint: #1B2D2C;
+      --warn-tint: #2B2416; --warn-border: #8A6423; --border: #2A3936; --code-bg: #1C2725;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 'Source Sans 3', -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  .back { display: inline-block; margin-bottom: 12px; color: var(--primary); font-weight: 600; text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  .band { display: inline-block; background: var(--primary-dark); color: var(--bg); font-weight: 700; font-size: 13px; letter-spacing: .04em; padding: 3px 10px; border-radius: 4px; }
+  h1 { font-family: 'Source Serif 4', Georgia, serif; color: var(--primary-dark); font-size: 30px; line-height: 1.2; margin: 10px 0 6px; }
+  h3 { font-size: 19px; color: var(--primary-dark); border-bottom: 2px solid var(--border); padding-bottom: 3px; margin: 26px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 22px 18px; }
+  ul { padding-left: 22px; } li { margin-bottom: 4px; }
+  .watch { background: var(--warn-tint); border-left: 4px solid var(--warn-border); padding: 8px 12px; border-radius: 4px; }
+  .check { background: var(--tint); border-left: 4px solid var(--primary); padding: 8px 12px; border-radius: 4px; }
+  .answer { display: block; margin-top: 4px; color: var(--ink-soft); }
+  .work, .boxes { font-variant-numeric: tabular-nums; background: var(--code-bg); padding: 6px 12px; border-radius: 4px; }
+  .boxes { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .03em; }
+  blockquote { margin: 14px 0; padding: 8px 14px; border: 1px dashed var(--primary); border-radius: 6px; background: var(--surface); font-size: 15.5px; }
+  blockquote p { margin: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 15px; }
+  th, td { border: 1px solid var(--border); padding: 5px 9px; text-align: left; vertical-align: top; }
+  th { background: var(--tint); color: var(--primary-dark); }
+  .source { font-size: 13px; color: var(--ink-soft); border-top: 1px solid var(--border); padding-top: 6px; margin-top: 14px; }
+  .printbtn { float: right; font: inherit; font-size: 14px; color: var(--primary); background: none; border: 1px solid var(--primary); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+  @media print {
+    @page { size: Letter; margin: 0.45in; }
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --ink-soft: #333; --primary: #1D5C6B; --primary-dark: #143F49; --tint: #EEF3F2; --warn-tint: #FBF3E6; --code-bg: #F3F5F4; --border: #ccc; }
+    body { font-size: 11.6px; line-height: 1.4; background: #fff; }
+    body.two-page { font-size: 13.4px; line-height: 1.45; }
+    main { max-width: none; padding: 0; }
+    .back, .printbtn { display: none; }
+    .card { border: none; padding: 0; }
+    h1 { font-size: 19px; margin: 4px 0 2px; }
+    h3 { font-size: 12.5px; margin: 9px 0 3px; padding-bottom: 1px; }
+    p, ul { margin: 3px 0; }
+    .watch, .check, .work, .boxes, blockquote { padding: 3px 8px; margin: 4px 0; font-size: inherit; break-inside: avoid; }
+    .band { background: none; color: #143F49; padding: 0; }
+    table { font-size: inherit; margin: 4px 0; } th, td { padding: 2px 6px; }
+    .source { font-size: 9.5px; margin-top: 6px; padding-top: 3px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html#chem131-covered">← What's Covered</a>
+  <button class="printbtn" onclick="window.print()">Print</button>
+  <div class="band">CHEM&amp;131 · WEEK 5 · A29 ONE-PAGER</div>
+  <h1>Nitrogen in Organic Molecules: Amines and Amides</h1>
+  <div class="card">
+<p><em>Your way into A29. Read it, copy it into your comp notebook, then start the activity in your Chemfolio.</em></p>
+<p><strong>Why it matters:</strong> a large share of drugs contain nitrogen, and &quot;hydrochloride&quot; on a label means the drug was turned into an amine salt so it dissolves in water and blood. The smell of fish is an amine too, which is why a squeeze of lemon helps. <strong>This week in lab:</strong> Reactions of Functional Groups.</p>
+<h3>Obj 0 · Nitrogen&#39;s bonding pattern</h3>
+<p>Nitrogen makes <strong>3 bonds</strong> and keeps <strong>1 lone pair</strong>. An <strong>amine</strong> has N bonded to carbons and H; an <strong>amide</strong> has N bonded to a C=O.</p>
+<p>Classify an amine by counting the <strong>carbons bonded to the N</strong>: one is 1° (CH₃NH₂), two is 2° ((CH₃)₂NH), three is 3° ((CH₃)₃N).</p>
+<p class="watch"><strong>Watch out:</strong> this is not the alcohol rule. For alcohols you count carbons on the carbon holding the OH; for amines you count carbons on the nitrogen itself.</p><h3>Obj 1 · Sites of interaction and solubility</h3>
+<ul>
+<li>An <strong>N–H</strong> donates a hydrogen bond; the <strong>lone pair</strong> on N accepts one. A 3° amine has no N–H, so it can only accept.</li>
+<li>N is less electronegative than O, so amines hydrogen-bond more weakly than alcohols and boil lower. Small amines still dissolve in water.</li>
+</ul>
+<h3>Obj 2 · Amines as sites of reactivity</h3>
+<ul>
+<li><strong>Acid–base comes first.</strong> The lone pair on N picks up H⁺, and the amine becomes an ammonium ion. Trimethylamine, the fishy smell, takes H⁺ from the citric acid in lemon juice and becomes a salt that no longer evaporates.</li>
+<li><strong>Amides take condensation:</strong> carboxylic acid + amine → amide + water, forced by heat or an enzyme. The water is built from the acid&#39;s OH and an H from the nitrogen, so the amine needs an <strong>N–H</strong>. A 3° amine can&#39;t form an amide.</li>
+</ul>
+<p class="check"><strong>Check:</strong> Diphenhydramine (Benadryl) is sold as diphenhydramine hydrochloride. Why sell the salt instead of the amine?<br><span class="answer"><em>Answer:</em> The ammonium salt is ionic, so it dissolves in water far better than the neutral amine.</span></p><h3>For your notes</h3>
+<ul>
+<li>N: 3 bonds, 1 lone pair. Amines are 1°/2°/3° by carbons on the N.</li>
+<li>Amines are bases: N picks up H⁺ to form an ammonium salt.</li>
+<li>Acid + amine → amide + water needs heat or an enzyme, and an N–H.</li>
+</ul>
+<p><strong>Where to go next:</strong> start at Obj 0 in your Chemfolio, and use the nomenclature site&#39;s <a href="https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#amines">Amines and Amides</a> and <a href="https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#amines">Amines Pick Up H⁺</a> sections. Post your 2-1-1 to unlock the Video Key, then check your work.</p>
+
+  </div>
+</main>
+</body>
+</html>

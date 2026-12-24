@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHEM&amp;131 A36 · Nucleic Acids: Building Blocks and Structure</title>
+<style>
+  @font-face { font-family: 'Source Sans 3'; font-weight: 400; src: url(../fonts/source-sans-3-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 600; src: url(../fonts/source-sans-3-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 700; src: url(../fonts/source-sans-3-latin-700-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Serif 4'; font-weight: 700; src: url(../fonts/source-serif-4-latin-700-normal.woff2) format('woff2'); }
+  :root {
+    --bg: #F5F7F6; --surface: #FFFFFF; --ink: #17211E; --ink-soft: #445048;
+    --primary: #1D5C6B; --primary-dark: #143F49; --tint: #E4EEEC;
+    --warn-tint: #F6EBD9; --warn-border: #C98A2E; --border: #D8DDD9; --code-bg: #EDF2F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10171A; --surface: #16201F; --ink: #E8EDEA; --ink-soft: #AFC0B8;
+      --primary: #7FC3CE; --primary-dark: #9AD3DC; --tint: #1B2D2C;
+      --warn-tint: #2B2416; --warn-border: #8A6423; --border: #2A3936; --code-bg: #1C2725;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 'Source Sans 3', -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  .back { display: inline-block; margin-bottom: 12px; color: var(--primary); font-weight: 600; text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  .band { display: inline-block; background: var(--primary-dark); color: var(--bg); font-weight: 700; font-size: 13px; letter-spacing: .04em; padding: 3px 10px; border-radius: 4px; }
+  h1 { font-family: 'Source Serif 4', Georgia, serif; color: var(--primary-dark); font-size: 30px; line-height: 1.2; margin: 10px 0 6px; }
+  h3 { font-size: 19px; color: var(--primary-dark); border-bottom: 2px solid var(--border); padding-bottom: 3px; margin: 26px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 22px 18px; }
+  ul { padding-left: 22px; } li { margin-bottom: 4px; }
+  .watch { background: var(--warn-tint); border-left: 4px solid var(--warn-border); padding: 8px 12px; border-radius: 4px; }
+  .check { background: var(--tint); border-left: 4px solid var(--primary); padding: 8px 12px; border-radius: 4px; }
+  .answer { display: block; margin-top: 4px; color: var(--ink-soft); }
+  .work, .boxes { font-variant-numeric: tabular-nums; background: var(--code-bg); padding: 6px 12px; border-radius: 4px; }
+  .boxes { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .03em; }
+  blockquote { margin: 14px 0; padding: 8px 14px; border: 1px dashed var(--primary); border-radius: 6px; background: var(--surface); font-size: 15.5px; }
+  blockquote p { margin: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 15px; }
+  th, td { border: 1px solid var(--border); padding: 5px 9px; text-align: left; vertical-align: top; }
+  th { background: var(--tint); color: var(--primary-dark); }
+  .source { font-size: 13px; color: var(--ink-soft); border-top: 1px solid var(--border); padding-top: 6px; margin-top: 14px; }
+  .printbtn { float: right; font: inherit; font-size: 14px; color: var(--primary); background: none; border: 1px solid var(--primary); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+  @media print {
+    @page { size: Letter; margin: 0.45in; }
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --ink-soft: #333; --primary: #1D5C6B; --primary-dark: #143F49; --tint: #EEF3F2; --warn-tint: #FBF3E6; --code-bg: #F3F5F4; --border: #ccc; }
+    body { font-size: 11.6px; line-height: 1.4; background: #fff; }
+    body.two-page { font-size: 13.4px; line-height: 1.45; }
+    main { max-width: none; padding: 0; }
+    .back, .printbtn { display: none; }
+    .card { border: none; padding: 0; }
+    h1 { font-size: 19px; margin: 4px 0 2px; }
+    h3 { font-size: 12.5px; margin: 9px 0 3px; padding-bottom: 1px; }
+    p, ul { margin: 3px 0; }
+    .watch, .check, .work, .boxes, blockquote { padding: 3px 8px; margin: 4px 0; font-size: inherit; break-inside: avoid; }
+    .band { background: none; color: #143F49; padding: 0; }
+    table { font-size: inherit; margin: 4px 0; } th, td { padding: 2px 6px; }
+    .source { font-size: 9.5px; margin-top: 6px; padding-top: 3px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html#chem131-covered">← What's Covered</a>
+  <button class="printbtn" onclick="window.print()">Print</button>
+  <div class="band">CHEM&amp;131 · WEEK 8 · A36 ONE-PAGER</div>
+  <h1>Nucleic Acids: Building Blocks and Structure</h1>
+  <div class="card">
+<p><em>Your way into A36. Read it, copy it into your comp notebook, then start the activity in your Chemfolio.</em></p>
+<p><strong>Why it matters:</strong> DNA carries the instructions for every protein you make, and UV light from the sun damages it by fusing neighboring bases, which is how sunburn can lead to skin cancer. mRNA vaccines work by delivering a short RNA strand your cells read like their own. <strong>This week in lab:</strong> Bioplastics design challenge.</p>
+<h3>Obj 0 · What DNA and RNA are made of</h3>
+<p>A <strong>nucleotide</strong> has three parts: a phosphate, a five-carbon sugar and a nitrogen base.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Sugar</th>
+<th>Bases</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>DNA</td>
+<td>deoxyribose (no –OH on C2′)</td>
+<td>A, G, C, T</td>
+</tr>
+<tr>
+<td>RNA</td>
+<td>ribose</td>
+<td>A, G, C, U</td>
+</tr>
+</tbody></table>
+<h3>Obj 1 · Primary structure</h3>
+<p>Nucleotides join by <strong>condensation</strong> between the phosphate on one sugar&#39;s 5′ carbon and the –OH on the next sugar&#39;s 3′ carbon, forming a <strong>phosphodiester</strong> bond. The building blocks arrive as triphosphates; two phosphates leave as each new link forms, so each unit in the chain keeps one. The sequence is written <strong>5′ → 3′</strong>: 5′-ACG-3′ is not the same as 5′-GCA-3′.</p>
+<h3>Obj 2 · The DNA double helix</h3>
+<p>Two strands run in <strong>opposite directions</strong> (antiparallel) and pair by hydrogen bonds: <strong>A–T</strong> (2 H-bonds) and <strong>G–C</strong> (3 H-bonds). The bases also stack on top of each other inside the helix, and that stacking holds the helix together as much as the hydrogen bonds do.</p>
+<p><em>Example:</em> the strand 5′-TACG-3′ pairs with 3′-ATGC-5′. Written 5′ → 3′, the partner strand is <strong>5′-CGTA-3′</strong>.</p>
+<p class="watch"><strong>Watch out:</strong> pairing the bases is only half the job. The partner strand runs the other way, so reverse it before writing it 5′ → 3′.</p><h3>Obj 3 · RNA&#39;s tertiary structure</h3>
+<p>RNA is usually a single strand, so it folds back on itself and pairs bases within the same strand (A–U, G–C). Transfer RNA (tRNA) folds into a fixed shape that carries an amino acid at one end and reads the mRNA code at the other.</p>
+<p class="check"><strong>Check:</strong> Write the strand that pairs with 5′-AACG-3′, in the 5′ → 3′ direction.<br><span class="answer"><em>Answer:</em> 5′-CGTT-3′. The pairs are 3′-TTGC-5′; reversed, that reads CGTT from the 5′ end.</span></p><h3>For your notes</h3>
+<ul>
+<li>Nucleotide = phosphate + sugar + base. DNA: deoxyribose, T. RNA: ribose, U.</li>
+<li>Phosphodiester bonds link 5′ to 3′; write sequences 5′ → 3′.</li>
+<li>A–T (2 H-bonds), G–C (3); strands antiparallel, so reverse the partner.</li>
+</ul>
+<p><strong>Where to go next:</strong> start at Obj 0 in your Chemfolio, and use the nomenclature site&#39;s <a href="https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#heterocycles">Nitrogen Rings</a> section for the bases. Post your 2-1-1 to unlock the Video Key, then check your work.</p>
+
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHEM&amp;131 A34 · Fatty Acids, Triglycerides and Lipid Reactions</title>
+<style>
+  @font-face { font-family: 'Source Sans 3'; font-weight: 400; src: url(../fonts/source-sans-3-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 600; src: url(../fonts/source-sans-3-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 700; src: url(../fonts/source-sans-3-latin-700-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Serif 4'; font-weight: 700; src: url(../fonts/source-serif-4-latin-700-normal.woff2) format('woff2'); }
+  :root {
+    --bg: #F5F7F6; --surface: #FFFFFF; --ink: #17211E; --ink-soft: #445048;
+    --primary: #1D5C6B; --primary-dark: #143F49; --tint: #E4EEEC;
+    --warn-tint: #F6EBD9; --warn-border: #C98A2E; --border: #D8DDD9; --code-bg: #EDF2F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10171A; --surface: #16201F; --ink: #E8EDEA; --ink-soft: #AFC0B8;
+      --primary: #7FC3CE; --primary-dark: #9AD3DC; --tint: #1B2D2C;
+      --warn-tint: #2B2416; --warn-border: #8A6423; --border: #2A3936; --code-bg: #1C2725;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 'Source Sans 3', -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  .back { display: inline-block; margin-bottom: 12px; color: var(--primary); font-weight: 600; text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  .band { display: inline-block; background: var(--primary-dark); color: var(--bg); font-weight: 700; font-size: 13px; letter-spacing: .04em; padding: 3px 10px; border-radius: 4px; }
+  h1 { font-family: 'Source Serif 4', Georgia, serif; color: var(--primary-dark); font-size: 30px; line-height: 1.2; margin: 10px 0 6px; }
+  h3 { font-size: 19px; color: var(--primary-dark); border-bottom: 2px solid var(--border); padding-bottom: 3px; margin: 26px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 22px 18px; }
+  ul { padding-left: 22px; } li { margin-bottom: 4px; }
+  .watch { background: var(--warn-tint); border-left: 4px solid var(--warn-border); padding: 8px 12px; border-radius: 4px; }
+  .check { background: var(--tint); border-left: 4px solid var(--primary); padding: 8px 12px; border-radius: 4px; }
+  .answer { display: block; margin-top: 4px; color: var(--ink-soft); }
+  .work, .boxes { font-variant-numeric: tabular-nums; background: var(--code-bg); padding: 6px 12px; border-radius: 4px; }
+  .boxes { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .03em; }
+  blockquote { margin: 14px 0; padding: 8px 14px; border: 1px dashed var(--primary); border-radius: 6px; background: var(--surface); font-size: 15.5px; }
+  blockquote p { margin: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 15px; }
+  th, td { border: 1px solid var(--border); padding: 5px 9px; text-align: left; vertical-align: top; }
+  th { background: var(--tint); color: var(--primary-dark); }
+  .source { font-size: 13px; color: var(--ink-soft); border-top: 1px solid var(--border); padding-top: 6px; margin-top: 14px; }
+  .printbtn { float: right; font: inherit; font-size: 14px; color: var(--primary); background: none; border: 1px solid var(--primary); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+  @media print {
+    @page { size: Letter; margin: 0.45in; }
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --ink-soft: #333; --primary: #1D5C6B; --primary-dark: #143F49; --tint: #EEF3F2; --warn-tint: #FBF3E6; --code-bg: #F3F5F4; --border: #ccc; }
+    body { font-size: 11.6px; line-height: 1.4; background: #fff; }
+    body.two-page { font-size: 13.4px; line-height: 1.45; }
+    main { max-width: none; padding: 0; }
+    .back, .printbtn { display: none; }
+    .card { border: none; padding: 0; }
+    h1 { font-size: 19px; margin: 4px 0 2px; }
+    h3 { font-size: 12.5px; margin: 9px 0 3px; padding-bottom: 1px; }
+    p, ul { margin: 3px 0; }
+    .watch, .check, .work, .boxes, blockquote { padding: 3px 8px; margin: 4px 0; font-size: inherit; break-inside: avoid; }
+    .band { background: none; color: #143F49; padding: 0; }
+    table { font-size: inherit; margin: 4px 0; } th, td { padding: 2px 6px; }
+    .source { font-size: 9.5px; margin-top: 6px; padding-top: 3px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html#chem131-covered">← What's Covered</a>
+  <button class="printbtn" onclick="window.print()">Print</button>
+  <div class="band">CHEM&amp;131 · WEEK 7 · A34 ONE-PAGER</div>
+  <h1>Fatty Acids, Triglycerides and Lipid Reactions</h1>
+  <div class="card">
+<p><em>Your way into A34. Read it, copy it into your comp notebook, then start the activity in your Chemfolio.</em></p>
+<p><strong>Why it matters:</strong> whether a fat is solid butter or liquid olive oil comes down to the shape of its fatty acids, and that same shape is why trans fats raise heart-disease risk. Soap, and the bioremediation in this week&#39;s lab, both rely on breaking lipids apart. <strong>This week in lab:</strong> Sugar Spill and Enzymes, then Bioremediation.</p>
+<h3>Obj 0 · What a fatty acid is</h3>
+<p>A long, unbranched chain with a –COOH at one end, usually an even number of carbons (12–20).</p>
+<ul>
+<li><strong>Saturated:</strong> no C=C, so chains are straight and pack tightly: solid at room temperature.</li>
+<li><strong>Unsaturated:</strong> one or more C=C, almost always <strong>cis</strong>. Each cis double bond puts a kink in the chain, so chains pack loosely, dispersion forces are weaker, and the fat is a liquid oil.</li>
+<li><strong>Shorthand:</strong> 18:1 means 18 carbons and 1 C=C. Omega (ω) numbering counts from the CH₃ end, so an omega-3 has its first C=C at the third carbon from that end.</li>
+</ul>
+<p class="watch"><strong>Watch out:</strong> "unsaturated" describes the chain, and only the two carbons in a C=C are themselves unsaturated. The C=O in –COOH doesn't make a fatty acid unsaturated.</p><h3>Obj 1 · Fatty acid derivatives</h3>
+<ul>
+<li><strong>Triglyceride:</strong> glycerol (three –OH) joined to three fatty acids by <strong>ester</strong> bonds (condensation, A28). Fats and oils are triglycerides.</li>
+<li><strong>Wax:</strong> one fatty acid esterified to a long-chain alcohol.</li>
+</ul>
+<h3>Obj 2 · Reactions of lipids</h3>
+<ul>
+<li><strong>Hydrolysis</strong> (digestion): water splits each ester, releasing glycerol and three fatty acids.</li>
+<li><strong>Saponification:</strong> hydrolysis with a base such as NaOH gives glycerol and fatty acid <strong>salts</strong>, which are soap.</li>
+<li><strong>Hydrogenation:</strong> adding H₂ across C=C turns oils into solid fats. <strong>Partial</strong> hydrogenation can flip some cis bonds to <strong>trans</strong>, making trans fats.</li>
+</ul>
+<p class="check"><strong>Check:</strong> A triglyceride is hydrolyzed. How many water molecules are used, and where did the glycerol go in the products?<br><span class="answer"><em>Answer:</em> Three waters, one per ester. Glycerol comes back out as its own molecule with its three –OH restored.</span></p><h3>For your notes</h3>
+<ul>
+<li>Saturated = straight, packs, solid. Cis unsaturated = kinked, liquid.</li>
+<li>Triglyceride = glycerol + 3 fatty acids joined by esters.</li>
+<li>Hydrolysis splits esters; base gives soap; partial hydrogenation can make trans fats.</li>
+</ul>
+<p><strong>Where to go next:</strong> start at Obj 0 in your Chemfolio, and use the nomenclature site&#39;s <a href="https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#fatty-acids">Fatty Acids: Chain Length and Cis/Trans</a>, <a href="https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#hydrolysis">Digestion and Saponification</a> and <a href="https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#other-additions">Margarine and Trans Fats</a> sections. Post your 2-1-1 to unlock the Video Key, then check your work.</p>
+
+  </div>
+</main>
+</body>
+</html>

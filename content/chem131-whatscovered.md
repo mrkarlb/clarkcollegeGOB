@@ -67,7 +67,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Required Reading: Smith Ch. 11 (11.5–11.7), Ch. 12 (12.1–12.7)
 - Naming guide: [Alcohols, Ethers, Halides, Nitro Compounds, and Thiols](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#alcohols)
 - Reactions guide: [Identify the Reaction Type](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#identify), [Addition and Elimination](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#addelim), [Oxidizing Alcohols](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#alcohols)
-- One-pagers: [A25 · Polymers and Plastics](launch/chem131-a25.html)
+- One-pagers: [A25 · Polymers and Plastics](launch/chem131-a25.html), [A26 · Reaction Types in Biological Systems](launch/chem131-a26.html)
 
 <details>
 <summary>Weekly logistics</summary>
@@ -87,6 +87,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Required Reading: Smith Ch. 12 (12.8–12.12), Ch. 13 (13.1–13.6)
 - Naming guide: [Aldehydes and Ketones](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#carbonyls), [Chirality, R and S, and Meso Compounds](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#chirality), [Carboxylic Acids, Esters, and Anhydrides](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#acids)
 - Reactions guide: [Oxidation and Reduction](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#redox), [Esters: Condensation and Hydrolysis](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#esters), [Carboxylic Acids Give Up H⁺](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#acids)
+- One-pagers: [A27 · Oxygen in Organic Molecules: Alcohols and Ethers](launch/chem131-a27.html), [A28 · Oxidation, Reduction, Carboxylic Acids and Esters](launch/chem131-a28.html)
 
 <details>
 <summary>Weekly logistics</summary>
@@ -107,6 +108,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Required Reading: Smith Ch. 13 (13.7–13.10), Ch. 16 (16.1–16.7)
 - Naming guide: [Amines and Amides](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#amines)
 - Reactions guide: [Amides and Peptide Bonds](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#condensation), [Amines Pick Up H⁺](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#amines), [Amino Acids as Zwitterions](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#zwitterions)
+- One-pagers: [A29 · Nitrogen in Organic Molecules: Amines and Amides](launch/chem131-a29.html), [A30 · Amino Acids, Peptides and Protein Shape](launch/chem131-a30.html)
 
 <details>
 <summary>Weekly logistics</summary>
@@ -128,6 +130,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Required Reading: Smith Ch. 16 (16.8–16.11), Ch. 14 (14.1–14.3), Ch. 18 (18.4)
 - Naming guide: [Fischer Projections and D/L](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#fischer)
 - Reactions guide: [Protein Digestion (Hydrolysis)](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#hydrolysis), [Reading an Enzyme's Name](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#enzyme-names), [Sugar Rings (Hemiacetals)](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#hemiacetal)
+- One-pagers: [A31 · Enzymes: Binding, Catalysis and Inhibition](launch/chem131-a31.html), [A32 · Simple Sugars and a First Look at Glycolysis](launch/chem131-a32.html)
 
 <details>
 <summary>Weekly logistics</summary>
@@ -148,6 +151,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Required Reading: Smith Ch. 14 (14.4–14.7), Ch. 15 (15.1–15.5)
 - Naming guide: [Fatty Acids: Chain Length and Cis/Trans](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#fatty-acids)
 - Reactions guide: [Sugar Oxidation and Reduction](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#sugar-redox), [Reducing Sugars and Benedict's Test](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#benedicts), [Glycosidic Bonds and Triglycerides](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#condensation), [Digestion and Saponification](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#hydrolysis), [Margarine and Trans Fats](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#other-additions)
+- One-pagers: [A33 · Sugar Rings, Reducing Sugars and Polysaccharides](launch/chem131-a33.html), [A34 · Fatty Acids, Triglycerides and Lipid Reactions](launch/chem131-a34.html)
 
 <details>
 <summary>Weekly logistics</summary>
@@ -168,6 +172,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Lab: Bioplastics (Design Challenge)
 - Required Reading: Smith Ch. 15 (15.6–15.10), Ch. 17 (17.1–17.5), Ch. 18 (18.9)
 - Naming guide: [Steroids](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#steroids), [Nitrogen Rings](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#heterocycles)
+- One-pagers: [A35 · Membranes, Steroids and Energy from Fats](launch/chem131-a35.html), [A36 · Nucleic Acids: Building Blocks and Structure](launch/chem131-a36.html)
 
 <details>
 <summary>Weekly logistics</summary>
@@ -188,6 +193,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Required Reading: Smith Ch. 17 (17.6–17.11), Ch. 18 (18.1–18.3)
 - Naming guide: [Phosphates and ATP](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/#phosphates)
 - Reactions guide: [Reactions in Metabolism](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#metabolism), [NAD⁺ and FAD as Coenzymes](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#redox-pair), [Reading an Enzyme's Name](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#enzyme-names)
+- One-pagers: [A37 · DNA Replication and Protein Synthesis](launch/chem131-a37.html), [A38 · Metabolism and the Cell's Energy Currencies](launch/chem131-a38.html)
 
 <details>
 <summary>Weekly logistics</summary>
@@ -212,6 +218,7 @@ Everything covered in this course, organized by topic and week — useful for co
   10% of course grade, due Friday, 3/12
 - Required Reading: Smith Ch. 18 (18.4–18.11; 18.4 and 18.9 revisited from Weeks 6 and 8)
 - Reactions guide: [One Pattern, Used Again and Again](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#pattern), [Combustion: The Whole Trip at Once](https://mrkarlb.github.io/clarkcollegeGOBNomenclature/reactions.html#combustion)
+- One-pagers: [A39 · From Glucose to CO₂ and ATP](launch/chem131-a39.html), [A40 · Fats, Amino Acids and the Rest of Metabolism](launch/chem131-a40.html)
 
 <details>
 <summary>Weekly logistics</summary>
