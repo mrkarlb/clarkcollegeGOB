@@ -19,13 +19,13 @@ If you read one part of this syllabus, read this one.
 
 | Item | Details |
 |---|---|
-| **What it costs** | **Chemfolio** *($19.50)* + **CHEM&131 Lab Manual** *(~$16.70)* (Clark Bookstore) + ALEKS (paid through your course registration). |
+| **What it costs** | **Chemfolio** *(~$20)* + **CHEM&131 Lab Manual** *(~$17)* (Clark Bookstore) + ALEKS (paid through your course registration). |
 | **When things are due** | Wednesday through Sunday each carry something — see Weekly Flow below for the exact rhythm. Once you learn it, it repeats every module. |
 | **Time to budget** | About 10–12 hours a week outside of lab, plus your 4-hour on-campus lab — see How to Work in This Class. |
 | **How to reach me** | Canvas Inbox only — I don't use email during the term. I reply within 24 hours on weekdays. |
 | **Help Hours** | Monday–Thursday, 10:00 AM–12:00 PM and 4:00–5:00 PM. Bring your Chemfolio and whatever you're stuck on. |
 | **The two big ones** | Weekly lab attendance (required every week — see About the Lab Requirement for how a missed lab is handled) and the Final TYC (Teach Your Community) Project — 10% of your grade, in place of a final exam. |
-| **The AI rule** | No AI-generated content in anything you submit — ever, no exceptions. See the AI Agreement below for the full policy. |
+| **The AI rule** | Your thinking and your words are the work. Tools can support your learning, but what you submit has to be yours. See the AI Agreement below for the full policy. |
 | **If you fall behind** | No explanation needed. Late work loses 1% per hour after the due date, down to zero after about 5 days — then it can still be submitted for zero credit. See Late Work below for the full policy. |
 
 **Your grade in one line:** 2-1-1 Team Posts 15% · OOL Discussions 15% · Lab Experiments 25% · Exams 20% · ALEKS Problem Sets 15% · Final TYC Project 10%. **You need at least 65% in every category except Exams to pass**, not just a passing overall average.
@@ -100,7 +100,7 @@ Canvas Modules are your home base. This rhythm repeats every module — once you
 |---|---|
 | Monday | New module opens |
 | Wednesday | OOL discussion post due |
-| Thursday (second lab day) | Team huddle in lab; 2-1-1 Team post due, covering both Activities (posting unlocks your Activity uploads, Video Keys, and ALEKS) |
+| Thursday (second lab day) | 2-1-1 Team post due, covering both Activities (posting unlocks your Activity uploads, Video Keys, and ALEKS) |
 | Friday | TEAM LEAD TRIAGE post due (Team Lead only, that week); OOL replies due; Lab Results (20 pts), Findings (10 pts), and Conclusions (20 pts) due; next week's Launch goes live |
 | Saturday | TRIAGE digest posted in Canvas |
 | Sunday | 2-1-1 reply to one teammate's STUCK POINTS + both Activity PDF uploads due (one submission each); ALEKS homework due; Lab Background (10 pts) and Methods (40 pts) due |
@@ -123,7 +123,7 @@ No classes Monday, January 18 (Martin Luther King Jr. Day) or Monday, February 1
 
 1. Watch the week's Launch video in Canvas and copy the Launch one-pager into your notebook.
 2. Work the Activity in your Chemfolio on your own, with the assigned Smith reading as your reference. Every question gets an honest attempt: wrong answers are fine, blanks are not.
-3. Mark where you got stuck. Those become your STUCK POINTS. Bring your TRIAGE question to the huddle on your second lab day.
+3. Mark where you got stuck. Those become your STUCK POINTS. Pick one question for your team as your TRIAGE question.
 4. Post your 2-1-1 (due Thursday; earlier is better). Posting unlocks your Activity uploads (with their Video Keys) and ALEKS.
 5. Use the Video Key to check and correct your work, note in your Chemfolio what changed, then upload each Activity PDF once by Sunday.
 
@@ -170,7 +170,7 @@ I've spent more than 25 years building and refining active-learning chemistry co
 
 | Item | Details |
 |---|---|
-| **Texts/Other learning materials** | **Chemfolio** (lecture workbook) — required, drives our 2-1-1 discussion format. *($19.50, edition/ISBN TBD)*<br><br>**CHEM&131 Lab Manual** (lab manual) — required. *(~$16.70, edition/ISBN TBD)*<br><br>**Composition Notebook**, college ruled, 7.5 x 10 in — required.<br><br>**Scientific or Graphing Calculator** — required physical calculator, no alternative electronic devices. If you'll be taking Math 146 Statistics, we recommend a graphing calculator (Ti-84 or Ti-Nspire); otherwise any scientific calculator (Ti-34 Multiview, Ti-36 Pro, or Ti-30Xs Multiview) works. Available for purchase at the Clark Bookstore or rent at the Library.<br><br>**ALEKS** — required online homework platform, includes access to the Smith textbook. Paid through your course registration. |
+| **Texts/Other learning materials** | **Chemfolio** (lecture workbook) — required, drives our 2-1-1 discussion format. *(~$20, edition/ISBN TBD)*<br><br>**CHEM&131 Lab Manual** (lab manual) — required. *(~$17, edition/ISBN TBD)*<br><br>**Composition Notebook**, college ruled, 7.5 x 10 in — required.<br><br>**Scientific or Graphing Calculator** — required physical calculator, no alternative electronic devices. If you'll be taking Math 146 Statistics, we recommend a graphing calculator (Ti-84 or Ti-Nspire); otherwise any scientific calculator (Ti-34 Multiview, Ti-36 Pro, or Ti-30Xs Multiview) works. Available for purchase at the Clark Bookstore or rent at the Library.<br><br>**ALEKS** — required online homework platform, includes access to the Smith textbook. Paid through your course registration. |
 | **Companion Web Site** | ALEKS (aleks.com), accessed through Canvas |
 | **Software** | Microsoft Office (primarily Word and Excel) — accessible right inside Canvas through the Microsoft Education integration, using your free Clark student Office 365 account. |
 | **Electronic Resources** | Canvas Learning Management System. You'll need to scan and upload multi-page PDF files to Canvas — Microsoft OneDrive or Adobe Scan are recommended.<br><br>Follow the directions in the Getting Started: Course Orientation guide, which include enabling your Clark student email and Clark Labs account to activate your free Microsoft Office 365 account. |
@@ -179,7 +179,7 @@ I've spent more than 25 years building and refining active-learning chemistry co
 
 # What Are the Course Agreements?
 
-*TL;DR: Message me in Canvas Inbox, cite anything that isn't yours, never use AI to create anything you submit, and show up ready to work.*
+*TL;DR: Message me in Canvas Inbox, cite anything that isn't yours, make what you submit your own thinking in your own words, and show up ready to work.*
 
 ## Communication
 
@@ -195,25 +195,29 @@ A citation is when you give credit to another source of information that you are
 
 ## AI (Artificial Intelligence) Guidelines — Community AI Agreement
 
-*TL;DR: No AI-generated content anywhere, in anything you submit — discussions, labs, ALEKS, exams, the Final Project. No exceptions, no declaring your way around it. Any AI use in a submission earns 20% on that assignment — a failing score — with repeated or more serious violations dropping to zero.*
+*TL;DR: This class is about your learning, so what you submit has to be your own thinking in your own words. Use tools to understand, check, find sources, and get unstuck, not to do the work for you. If more than 20% of the sentences in an assignment are AI-generated, it earns a flat 20%; smaller amounts are scored down at my discretion, and repeated or more serious violations may drop to zero. Not sure whether a use is okay? Ask me before you submit.*
 
-**Writing is integral to thinking. It is also hard.** In this class, I look forward to and am excited to see your original work and perspectives written in your own voice. You are not graded on grammar. Natural language processing (NLP) applications like ChatGPT, OpenAI, xAI, and LLMs like DeepSeek may not be used to create any part of the work you submit in this course. You should note that the material generated by these programs may be inaccurate, incomplete, biased, or otherwise really crappy. Beware that use WILL stifle your own independent thinking and creativity. You cannot submit any work or even one sentence generated by an AI tool as your own. That includes "brainstormed" material or ideas — AI cannot brainstorm for you, even if you credit it. **Assignments with AI-generated or AI-edited content earn 20% — a failing score. Repeated or more serious violations may result in a zero on that assignment.**
+You will use tools like AI in your careers, and I want you to learn to use them well. AI is very good at finding and summarizing data patterns, and it can help you find sources, check your understanding, and get an idea moving. It is adept at recognizing patterns and reflecting them back at us, not at creating and expressing. Learning is about how to interpret that data and put information into action, be it patient care or writing care reports, and that part is yours. In all aspects of life, we need to be ethical and responsible in what we present in any forum, and make sure it is accurate, complete, and unbiased. Approach AI as a machine version of the human help you can get from professors, Clark College Librarians or Writing Center tutors. A good professor, librarian or tutor invests in your human intelligence to connect dots in your learning, jump-start your imagination, or identify a poorly organized paragraph, and never does the learning for you. We know that struggling through the work is the way forward, and getting stuck is where learning happens. Your discussion posts and replies are different: they show your own thinking, so they are yours alone, start to finish.
 
-Think of the help you get from NLP apps as a much less sophisticated version of the assistance you can receive (for free!) from the Clark College Librarians or Writing Center tutors. A librarian or tutor might legitimately ask you a question to jump-start your imagination, or identify a poorly organized paragraph, but should never do the writing for you. A major difference here is that an NLP app is not a person. It's a machine which is adept at recognizing patterns and reflecting those patterns back at us. It cannot think for itself. It cannot think for you. It is getting worse at writing for you.
+Writing is integral to thinking and expressing yourself. Writing is also difficult and we need practice. Your professors understand this because we did that same work to get to where we are. There are no shortcuts to learning, and mistakes along the way are part of it. Above all, we look forward to your perspectives written in your voice – this class is about you. This class does not grade your writing on misspellings or grammar, just college-level writing that stays on topic and concisely and directly answers the questions presented. So the line is this: the ideas, the sentences, and the reasoning you submit must be yours. Spell check, grammar check, dictation, translation, and other assistive tools are welcome supports when the ideas are yours and the words are yours. If you rely on assistive tools through an accommodation, talk to me and we will make a plan together. If a tool is writing or rewriting your sentences, that is no longer your work. Any assignment where more than 20% of the sentences are AI-generated earns a flat 20%. Repeated or more serious violations may result in a zero on that assignment.
 
 **We need honest folks in healthcare occupations. Here's how to avoid cheating:**
 
-- **Document ALL your work offline in Microsoft Word in your OneDrive (see Canvas).**
-- **Appropriate use of AI for any assignment in this class:**
-  - You are free to use spell check, grammar check, and synonym identification tools in applications (e.g., those in Microsoft Word, Google Docs, Pages, or Canvas).
-  - You are free to use in-app recommendations when it comes to spelling and grammar of only sentences you have written entirely yourself first.
-  - You are free to use in-app recommendations when it comes to tweaking outlines you have written entirely yourself first.
-- **Inappropriate use of AI for any assignment in this class:**
-  - You cannot have an app write a draft (either rough or final) or brainstorm any assignment.
-  - You cannot use any content generated from prompts given to you in assignments.
-  - You cannot use sentences or paragraphs suggested by an app — not even with quotation marks and a citation.
-  - You cannot have an app reply to your classmates or provide their words to an AI tool. **This is a violation of your classmates' privacy as a student at Clark.**
-  - You cannot give any AI tool the learning materials and assignments from this class. **This is a violation of my privacy, as these materials were made by us.**
+- **Document ALL your work offline in Microsoft Word in your OneDrive (see Canvas).** Your version history shows your own process, and it protects you if anyone ever questions your work.
+- **Ways AI and other tools can support your learning:**
+  - Use spell check, grammar check, and synonym identification tools in applications (e.g., those in Microsoft Word, Google Docs, Pages, or Canvas) that flag problems for you to fix.
+  - Use dictation, translation, and other assistive tools to put your own ideas into words.
+  - Use AI to help you find sources and background reading outside of this class's materials.
+  - Ask general questions to understand a concept (without pasting in this class's assignments or materials), then check what you learned against your Chemfolio and the Video Keys.
+  - Use in-app recommendations on the spelling and grammar of sentences you have written entirely yourself first.
+  - Use in-app recommendations to tweak outlines you have written entirely yourself first.
+- **What takes the learning away from you:**
+  - Having an app write a draft (either rough or final).
+  - Using any app content generated from prompts given to you in assignments.
+  - Using sentences or paragraphs suggested by or paraphrased from an app; not even with quotation marks and a citation.
+  - Having an app reply to your classmates or providing their words to an AI tool. **This is a violation of your classmates' privacy as a student at Clark.**
+  - Giving any AI tool the learning materials and assignments from this class. **This is a violation of my privacy, as these materials were made by us.**
+- **Not sure whether a use is okay? Ask me before you submit.** Questions about this policy are always welcome.
 - **Evidence of inappropriate AI use will be grounds for submission of an Academic Dishonesty report to the College, along with course sanctions at my discretion.**
 
 > **Dr. B's Note:** *You're entering health careers where accuracy and integrity matter. This policy isn't about distrust — it's about protecting your own growth as a thinker, which is the actual skill you're here to build.*
