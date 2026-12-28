@@ -110,6 +110,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Activity: A09 (5.5–5.8)
 - Activity: A10 (5.9–5.10)
 - Lab 5 (finished with a Graphing Workshop)
+- Graphing guide: [Lab 5 · Graphing Heat-Trapping Gas Emissions](launch/chem121-lab05-graphing.html)
 - Also this week: Exam 2 (Ch. 3 + Ch. 4)
 
 </details>
@@ -151,6 +152,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Activity: A14 (7.1–7.4)
 - Lab 7 (NOx tube collection, ozone strip placement; finished with a
   Graphing Workshop for air-quality results)
+- Graphing guide: [Lab 7 · Graphing Air Quality Results](launch/chem121-lab07-graphing.html)
 - Also this week: Exam 3 (Ch. 5)
 
 </details>

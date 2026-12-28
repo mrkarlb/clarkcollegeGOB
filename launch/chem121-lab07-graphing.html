@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHEM&amp;121 LAB 7 · Graphing Air Quality Results in Excel for the Web</title>
+<style>
+  @font-face { font-family: 'Source Sans 3'; font-weight: 400; src: url(../fonts/source-sans-3-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 600; src: url(../fonts/source-sans-3-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 700; src: url(../fonts/source-sans-3-latin-700-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Serif 4'; font-weight: 700; src: url(../fonts/source-serif-4-latin-700-normal.woff2) format('woff2'); }
+  :root {
+    --bg: #F5F7F6; --surface: #FFFFFF; --ink: #17211E; --ink-soft: #445048;
+    --primary: #1D5C6B; --primary-dark: #143F49; --tint: #E4EEEC;
+    --warn-tint: #F6EBD9; --warn-border: #C98A2E; --border: #D8DDD9; --code-bg: #EDF2F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10171A; --surface: #16201F; --ink: #E8EDEA; --ink-soft: #AFC0B8;
+      --primary: #7FC3CE; --primary-dark: #9AD3DC; --tint: #1B2D2C;
+      --warn-tint: #2B2416; --warn-border: #8A6423; --border: #2A3936; --code-bg: #1C2725;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 'Source Sans 3', -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  .back { display: inline-block; margin-bottom: 12px; color: var(--primary); font-weight: 600; text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  .band { display: inline-block; background: var(--primary-dark); color: var(--bg); font-weight: 700; font-size: 13px; letter-spacing: .04em; padding: 3px 10px; border-radius: 4px; }
+  h1 { font-family: 'Source Serif 4', Georgia, serif; color: var(--primary-dark); font-size: 30px; line-height: 1.2; margin: 10px 0 6px; }
+  h3 { font-size: 19px; color: var(--primary-dark); border-bottom: 2px solid var(--border); padding-bottom: 3px; margin: 26px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 22px 18px; }
+  ul { padding-left: 22px; } li { margin-bottom: 4px; }
+  .watch { background: var(--warn-tint); border-left: 4px solid var(--warn-border); padding: 8px 12px; border-radius: 4px; }
+  .check { background: var(--tint); border-left: 4px solid var(--primary); padding: 8px 12px; border-radius: 4px; }
+  .answer { display: block; margin-top: 4px; color: var(--ink-soft); }
+  .work, .boxes { font-variant-numeric: tabular-nums; background: var(--code-bg); padding: 6px 12px; border-radius: 4px; }
+  .boxes { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .03em; }
+  blockquote { margin: 14px 0; padding: 8px 14px; border: 1px dashed var(--primary); border-radius: 6px; background: var(--surface); font-size: 15.5px; }
+  blockquote p { margin: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 15px; }
+  th, td { border: 1px solid var(--border); padding: 5px 9px; text-align: left; vertical-align: top; }
+  th { background: var(--tint); color: var(--primary-dark); }
+  .source { font-size: 13px; color: var(--ink-soft); border-top: 1px solid var(--border); padding-top: 6px; margin-top: 14px; }
+  .printbtn { float: right; font: inherit; font-size: 14px; color: var(--primary); background: none; border: 1px solid var(--primary); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+  @media print {
+    @page { size: Letter; margin: 0.45in; }
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --ink-soft: #333; --primary: #1D5C6B; --primary-dark: #143F49; --tint: #EEF3F2; --warn-tint: #FBF3E6; --code-bg: #F3F5F4; --border: #ccc; }
+    body { font-size: 11.6px; line-height: 1.4; background: #fff; }
+    body.two-page { font-size: 13.4px; line-height: 1.45; }
+    main { max-width: none; padding: 0; }
+    .back, .printbtn { display: none; }
+    .card { border: none; padding: 0; }
+    h1 { font-size: 19px; margin: 4px 0 2px; }
+    h3 { font-size: 12.5px; margin: 9px 0 3px; padding-bottom: 1px; }
+    p, ul { margin: 3px 0; }
+    .watch, .check, .work, .boxes, blockquote { padding: 3px 8px; margin: 4px 0; font-size: inherit; break-inside: avoid; }
+    .band { background: none; color: #143F49; padding: 0; }
+    table { font-size: inherit; margin: 4px 0; } th, td { padding: 2px 6px; }
+    .source { font-size: 9.5px; margin-top: 6px; padding-top: 3px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html#chem121-covered">← What's Covered</a>
+  <button class="printbtn" onclick="window.print()">Print</button>
+  <div class="band">CHEM&amp;121 · WEEK 7 · LAB 7 GRAPHING GUIDE</div>
+  <h1>Graphing Air Quality Results in Excel for the Web</h1>
+  <div class="card">
+<p><em>Your guide to the Lab 7 graphs in Excel for the web. Keep it open on your phone while you work on the laptop.</em></p>
+<p><strong>Why it matters:</strong> ozone (O₃) and nitrogen dioxide (NO₂) are air pollutants tied to traffic and sunlight-driven reactions. They irritate your lungs and can stress the native pollinators on our wildflower plots, which is what this project with Biology is tracking.</p>
+<h3>Before you start</h3>
+<ol>
+<li>Download the Lab 7 spreadsheet from Canvas.</li>
+<li>Go to <strong>office.com</strong>, sign in with your <strong>Clark email</strong>, open <strong>Excel</strong>, choose <strong>Upload</strong>, and open the spreadsheet.</li>
+<li>Check the three tabs along the bottom: your group data (Graphs 1 and 2), class ozone (Graph 3), class NO₂ (Graph 4).</li>
+<li>Read the follow-up questions before you graph, so you know what the graphs need to show.</li>
+</ol>
+<h3>Graphs 1 and 2: your group&#39;s data</h3>
+<p>On the first tab, enter your group&#39;s results in the cells marked &quot;Add Your Group Data Below&quot;: your ozone blank strip and test strips, and the NO₂ readings for your sample tubes from the spectrophotometer. If a strip or tube was lost, enter <strong>0</strong> and keep the bar.</p>
+<ol>
+<li><strong>Select</strong> the ozone sample names and values (Blank Strip and Test Strips), including the heading row.</li>
+<li>Insert › Column › <strong>Clustered Column</strong> (2-D vertical bars).</li>
+<li><strong>Chart title:</strong> <em>Graph 1: Group Ozone Data</em>.</li>
+<li><strong>Axis titles</strong> (Chart tab › Axis Titles): horizontal <em>Samples</em>; vertical (Rotated Title) <em>Ozone (ppb)</em>.</li>
+<li>Repeat for the NO₂ tubes: <em>Graph 2: Group NO₂ Data</em>, vertical axis <em>Nitrogen dioxide (ppb)</em>.</li>
+</ol>
+<h3>Graphs 3 and 4: the class data</h3>
+<ol>
+<li>On the class ozone tab, <strong>select column A (site names) and column B (averages)</strong> from the heading row to the last row. <strong>Don&#39;t select column C</strong>, the standard error.</li>
+<li>Insert › Column › <strong>Clustered Column</strong>. There&#39;s one bar per row: the blank, every site and each area&#39;s average.</li>
+<li>Title <em>Graph 3: Class Ozone Data</em>; axis titles <em>Site</em> and <em>Ozone (ppb)</em>.</li>
+<li>Repeat on the class NO₂ tab: <em>Graph 4: Class NO₂ Data</em>, axis titles <em>Site</em> and <em>Nitrogen dioxide (ppb)</em>.</li>
+</ol>
+<p class="watch"><strong>Watch out:</strong> leave off error bars. Excel for the web can't plot the standard error values in column C as custom error bars, and the built-in "Standard Deviation" option gives every bar the same size, which is wrong. If you want to try them in the desktop app, the Lab 7 graphing video in Canvas shows how.</p><p><strong>Optional:</strong> change a bar color by clicking the bars › Format › Fill. Coloring the area averages differently makes Graphs 3 and 4 easier to read.</p>
+<p class="check"><strong>Check each graph:</strong> one bar per row of data, sample or site names along the bottom, a chart title, and both axis titles with units. The heights should match the numbers in the table.</p><h3>Submit</h3>
+<ol>
+<li>In Excel: File › Save As › <strong>Download a Copy</strong> (.xlsx).</li>
+<li>Upload the .xlsx to the Lab 7 follow-up questions in Canvas.</li>
+</ol>
+
+  </div>
+</main>
+</body>
+</html>

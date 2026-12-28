@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHEM&amp;121 LAB 5 · Graphing Heat-Trapping Gas Emissions in Excel for the Web</title>
+<style>
+  @font-face { font-family: 'Source Sans 3'; font-weight: 400; src: url(../fonts/source-sans-3-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 600; src: url(../fonts/source-sans-3-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Sans 3'; font-weight: 700; src: url(../fonts/source-sans-3-latin-700-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Serif 4'; font-weight: 700; src: url(../fonts/source-serif-4-latin-700-normal.woff2) format('woff2'); }
+  :root {
+    --bg: #F5F7F6; --surface: #FFFFFF; --ink: #17211E; --ink-soft: #445048;
+    --primary: #1D5C6B; --primary-dark: #143F49; --tint: #E4EEEC;
+    --warn-tint: #F6EBD9; --warn-border: #C98A2E; --border: #D8DDD9; --code-bg: #EDF2F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10171A; --surface: #16201F; --ink: #E8EDEA; --ink-soft: #AFC0B8;
+      --primary: #7FC3CE; --primary-dark: #9AD3DC; --tint: #1B2D2C;
+      --warn-tint: #2B2416; --warn-border: #8A6423; --border: #2A3936; --code-bg: #1C2725;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 'Source Sans 3', -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  .back { display: inline-block; margin-bottom: 12px; color: var(--primary); font-weight: 600; text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  .band { display: inline-block; background: var(--primary-dark); color: var(--bg); font-weight: 700; font-size: 13px; letter-spacing: .04em; padding: 3px 10px; border-radius: 4px; }
+  h1 { font-family: 'Source Serif 4', Georgia, serif; color: var(--primary-dark); font-size: 30px; line-height: 1.2; margin: 10px 0 6px; }
+  h3 { font-size: 19px; color: var(--primary-dark); border-bottom: 2px solid var(--border); padding-bottom: 3px; margin: 26px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 22px 18px; }
+  ul { padding-left: 22px; } li { margin-bottom: 4px; }
+  .watch { background: var(--warn-tint); border-left: 4px solid var(--warn-border); padding: 8px 12px; border-radius: 4px; }
+  .check { background: var(--tint); border-left: 4px solid var(--primary); padding: 8px 12px; border-radius: 4px; }
+  .answer { display: block; margin-top: 4px; color: var(--ink-soft); }
+  .work, .boxes { font-variant-numeric: tabular-nums; background: var(--code-bg); padding: 6px 12px; border-radius: 4px; }
+  .boxes { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .03em; }
+  blockquote { margin: 14px 0; padding: 8px 14px; border: 1px dashed var(--primary); border-radius: 6px; background: var(--surface); font-size: 15.5px; }
+  blockquote p { margin: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 15px; }
+  th, td { border: 1px solid var(--border); padding: 5px 9px; text-align: left; vertical-align: top; }
+  th { background: var(--tint); color: var(--primary-dark); }
+  .source { font-size: 13px; color: var(--ink-soft); border-top: 1px solid var(--border); padding-top: 6px; margin-top: 14px; }
+  .printbtn { float: right; font: inherit; font-size: 14px; color: var(--primary); background: none; border: 1px solid var(--primary); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+  @media print {
+    @page { size: Letter; margin: 0.45in; }
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --ink-soft: #333; --primary: #1D5C6B; --primary-dark: #143F49; --tint: #EEF3F2; --warn-tint: #FBF3E6; --code-bg: #F3F5F4; --border: #ccc; }
+    body { font-size: 11.6px; line-height: 1.4; background: #fff; }
+    body.two-page { font-size: 13.4px; line-height: 1.45; }
+    main { max-width: none; padding: 0; }
+    .back, .printbtn { display: none; }
+    .card { border: none; padding: 0; }
+    h1 { font-size: 19px; margin: 4px 0 2px; }
+    h3 { font-size: 12.5px; margin: 9px 0 3px; padding-bottom: 1px; }
+    p, ul { margin: 3px 0; }
+    .watch, .check, .work, .boxes, blockquote { padding: 3px 8px; margin: 4px 0; font-size: inherit; break-inside: avoid; }
+    .band { background: none; color: #143F49; padding: 0; }
+    table { font-size: inherit; margin: 4px 0; } th, td { padding: 2px 6px; }
+    .source { font-size: 9.5px; margin-top: 6px; padding-top: 3px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html#chem121-covered">← What's Covered</a>
+  <button class="printbtn" onclick="window.print()">Print</button>
+  <div class="band">CHEM&amp;121 · WEEK 5 · LAB 5 GRAPHING GUIDE</div>
+  <h1>Graphing Heat-Trapping Gas Emissions in Excel for the Web</h1>
+  <div class="card">
+<p><em>Your guide to the Lab 5 graphs in Excel for the web. Keep it open on your phone while you work on the laptop.</em></p>
+<p><strong>Why it matters:</strong> these three graphs show which gases, and which human activities, are warming the planet, and how fast emissions have grown since 1990.</p>
+<h3>Before you start</h3>
+<ol>
+<li>Download the Lab 5 spreadsheet from Canvas.</li>
+<li>Go to <strong>office.com</strong> and sign in with your <strong>Clark email</strong>. Check the account icon in the top corner: it must be your Clark account, not a personal one.</li>
+<li>Open <strong>Excel</strong>, choose <strong>Upload</strong>, and open the spreadsheet. Excel for the web saves to your OneDrive automatically.</li>
+<li>Check the tabs along the bottom. There are three, one per graph.</li>
+</ol>
+<p class="watch"><strong>Watch out:</strong> the procedure's step to highlight the Year column is for the desktop app. In the browser, select only the gas columns, and you'll add the years in step 3.</p><h3>Graphs 1 and 2: emissions by gas</h3>
+<p>Graph 1 uses the <strong>U.S. GHG by gas</strong> tab; Graph 2 uses <strong>global GHG by gas</strong>. GHGs are greenhouse gases, also called heat-trapping gases (HTGs).</p>
+<ol>
+<li><strong>Select the gas columns only:</strong> from the Carbon dioxide heading across to the last gas column and down to the last year. Don&#39;t select Year or the title and source lines above the table.</li>
+<li><strong>Insert the chart:</strong> Insert › Area › <strong>Stacked Area</strong>. Skip Recommended Charts; it won&#39;t offer a stacked area chart in the browser.</li>
+<li><strong>Put years on the horizontal axis:</strong> right-click the chart › <strong>Select Data</strong>. In the task pane, go to Data › Setup › Horizontal Axis › <strong>Add field</strong> › Add new field. Select the years only, with no heading, and click the green checkmark. The axis should change from 1, 2, 3… to 1990 onward.</li>
+<li><strong>Chart title:</strong> click the title and type <strong>U.S. GHG Emissions</strong> (Graph 2: <strong>Global GHG Emissions</strong>).</li>
+<li><strong>Axis titles:</strong> with the chart selected, open the Chart tab › Axis Titles:<ul>
+<li>Primary Horizontal › <strong>Title Below Axis</strong>: type <em>Year</em>.</li>
+<li>Primary Vertical › <strong>Rotated Title</strong>: type <em>Emissions (million metric tons of CO₂ equivalents)</em>. You can copy the units from the Units line above the table.</li>
+</ul>
+</li>
+<li><strong>Optional:</strong> double-click the vertical axis › Number › Category › <strong>General</strong> to drop the extra decimal places.</li>
+</ol>
+<h3>Graph 3: global emissions by sector</h3>
+<p>The <strong>global GHG by source</strong> tab has six sectors and only a few years, so the browser plots it sideways. Build this one from a blank chart:</p>
+<ol>
+<li>Click an empty cell away from the table, then Insert › Area › <strong>Stacked Area</strong>. A blank chart appears.</li>
+<li>Right-click the chart › <strong>Select Data</strong> › Data › Setup › Horizontal Axis › <strong>Add field</strong>. Select the years only and click the green checkmark.</li>
+<li>Click the existing <strong>Series1</strong>. Use the range button to select the <strong>Energy</strong> values, then the pencil to set its name to the <strong>Energy</strong> heading cell. Click the green checkmark each time.</li>
+<li><strong>Add field</strong> for each remaining sector (Agriculture, Land-use change and forestry, Industrial processes, Waste, International transport): select its values, then set its name to its heading.</li>
+<li>Title: <strong>Sources of Global GHG Emissions</strong>. Add the same axis titles as Graphs 1 and 2.</li>
+</ol>
+<p class="check"><strong>Check each graph:</strong> years along the bottom (not 1, 2, 3…), one colored band per gas or sector, a chart title, and both axis titles with units.</p><h3>Submit</h3>
+<ol>
+<li>Leave each chart in the workbook, on the same tab as its data.</li>
+<li>In Excel: File › Save As › <strong>Download a Copy</strong> (.xlsx).</li>
+<li>Upload the .xlsx to the Lab 5 follow-up questions in Canvas.</li>
+</ol>
+
+  </div>
+</main>
+</body>
+</html>
