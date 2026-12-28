@@ -34,7 +34,7 @@ On the first tab, enter your group's results in the cells marked "Add Your Group
 3. Title *Graph 3: Class Ozone Data*; axis titles *Site* and *Ozone (ppb)*.
 4. Repeat on the class NO₂ tab: *Graph 4: Class NO₂ Data*, axis titles *Site* and *Nitrogen dioxide (ppb)*.
 
-<p class="watch"><strong>Watch out:</strong> leave off error bars. Excel for the web can't plot the standard error values in column C as custom error bars, and the built-in "Standard Deviation" option gives every bar the same size, which is wrong. If you want to try them in the desktop app, the Lab 7 graphing video in Canvas shows how.</p>
+<p class="watch"><strong>Watch out:</strong> if you're working in the browser, skip the error-bar instruction on the class-data tabs and leave error bars off. Excel for the web can't plot the standard error values in column C as custom error bars, and the built-in "Standard Deviation" option gives every bar the same size, which is wrong. If you want to try them in the desktop app, the Lab 7 graphing video in Canvas shows how.</p>
 
 **Optional:** change a bar color by clicking the bars › Format › Fill. Coloring the area averages differently makes Graphs 3 and 4 easier to read.
 
