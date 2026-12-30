@@ -28,7 +28,7 @@ If you read one part of this syllabus, read this one.
 | **The AI rule** | Your thinking and your words are the work. Tools can support your learning, but what you submit has to be yours. See the AI Agreement below for the full policy. |
 | **If you fall behind** | No explanation needed. Late work loses 1% per hour after the due date, down to zero after about 5 days — then it can still be submitted for zero credit. See Late Work below for the full policy. |
 
-**Your grade in one line:** 2-1-1 Team Posts 15% · OOL Discussions 15% · Lab Experiments 25% · Exams 20% · ALEKS Problem Sets 15% · Final TYC Project 10%. **You need at least 65% in every category except Exams to pass**, not just a passing overall average.
+**Your grade in one line:** 2-1-1 Team Posts 15% · OOL Discussions 15% · Lab Experiments 25% · Exams 25% · ALEKS Problem Sets 10% · Final TYC Project 10%. **You need at least 60% in every category, including Exams, to pass**, not just a passing overall average.
 
 ## Course Terms You'll See
 
@@ -143,7 +143,7 @@ Either one means something about how you're working needs adjusting, and that's 
 3. **Use what's already there:** the Launch one-pager and video, your teammates' posts, and the latest TRIAGE digest.
 4. **Message me in Canvas Inbox and tell me where you are.** No explanation or apology needed. Telling me early is how I can help.
 
-> **Dr. B's Note:** *Work smarter, not harder. Slow is smooth, and smooth is fast. Put your effort where it pays off most directly in learning: 2-1-1 Team Posts (15%), ALEKS Problem Sets (15%), and Exams (20%) together make up 50% of your grade — see How Will I Be Graded below. Lab work and OOL matter too, and both take real writing and analysis. Both will feel slow at first, and you'll get faster as we go. That's the point: both are professional expectations in your future career, which is why they're in this class.*
+> **Dr. B's Note:** *Work smarter, not harder. Slow is smooth, and smooth is fast. Put your effort where it pays off most directly in learning: 2-1-1 Team Posts (15%), ALEKS Problem Sets (10%), and Exams (25%) together make up 50% of your grade — see How Will I Be Graded below. Lab work and OOL matter too, and both take real writing and analysis. Both will feel slow at first, and you'll get faster as we go. That's the point: both are professional expectations in your future career, which is why they're in this class.*
 
 # About Your Instructor
 
@@ -284,9 +284,9 @@ The table below lists the learning outcomes for this course with the correspondi
 
 # How Will I Be Graded, and Why?
 
-*TL;DR: 2-1-1 Team Posts 15% · OOL Discussions 15% · Lab Experiments 25% · Exams 20% · ALEKS Problem Sets 15% · Final TYC Project 10%. Here's why those weights, and the full breakdown.*
+*TL;DR: 2-1-1 Team Posts 15% · OOL Discussions 15% · Lab Experiments 25% · Exams 25% · ALEKS Problem Sets 10% · Final TYC Project 10%. Here's why those weights, and the full breakdown.*
 
-These weights aren't arbitrary. Lab Experiments carry the most weight because that's where the real demonstration of your learning happens — applying what you know, not just recognizing it. Exams are the next-largest individual measure of your understanding. 2-1-1 Team Posts and OOL Discussions are lighter individually, but combined (30%) they carry as much weight as Labs. ALEKS Problem Sets support your learning but aren't proof of understanding on their own, which is why they're weighted below Labs and Exams. The Final TYC Project replaces a comprehensive exam because teaching a concept to someone else is a better test of whether you actually understand it than a timed exam is (e.g. “Learn one, do one, teach one.”)
+These weights aren't arbitrary. Lab Experiments and Exams carry the most weight, 25% each. Labs are where the real demonstration of your learning happens — applying what you know, not just recognizing it. Exams are where you show what you've learned on your own, without a Video Key playing. 2-1-1 Team Posts and OOL Discussions are lighter individually, but combined (30%) they carry as much weight as Labs. ALEKS Problem Sets support your learning but aren't proof of understanding on their own, which is why they carry 10%. The Final TYC Project replaces a comprehensive exam because teaching a concept to someone else is a better test of whether you actually understand it than a timed exam is (e.g. “Learn one, do one, teach one.”)
 
 ## Assignment Categories and Their Percentage of the Final Grade
 
@@ -295,11 +295,11 @@ These weights aren't arbitrary. Lab Experiments carry the most weight because th
 | 2-1-1 Team Posts | 15% | Weekly 2-1-1 Team Discussions — one post Thursday (STUCK POINTS, TRIAGE, CALLBACK), one reply Sunday to a teammate's STUCK POINTS, and both lecture Activities completed and uploaded |
 | OOL Discussions | 15% | Weekly Outside-of-Lecture discussion post and replies |
 | Lab Experiments | 25% | Weekly on-campus labs — Background, Methods, Results, Findings, and Conclusions (100 points per lab) |
-| Exams | 20% | In person, given during lab (Weeks 4, 6, 8, and 10). When your next exam score improves, it replaces your lowest exam score so far. |
-| ALEKS Problem Sets | 15% | Online adaptive homework for content practice |
+| Exams | 25% | In person, given during lab (Weeks 4, 6, 8, and 10). When your next exam score improves, it replaces your lowest exam score so far. |
+| ALEKS Problem Sets | 10% | Online adaptive homework for content practice |
 | Final TYC Project | 10% | Teach Your Community project — no final exam – details in the TYC Canvas module |
 
-**You must earn at least 65% in each of the five non-exam grading categories above to pass this course — not just an overall passing average.** Falling below 65% in any one of those five, even with a passing overall grade, means you cannot pass. Exams have no minimum; they count toward your grade at their full weight.
+**You must earn at least 60% in each of the six grading categories above, including Exams, to pass this course — not just an overall passing average.** Falling below 60% in any one category, even with a passing overall grade, means you cannot pass.
 
 ## About the Lab Requirement
 
@@ -308,7 +308,7 @@ Lab hours are part of this course's official credit hours — 1 of your 5 credit
 - Each lab has five parts, totaling 100 points: Background (10 pts) and Methods (40 pts), Results (20 pts), and Findings (10 pts) and Conclusions (20 pts) — see Weekly Flow above for exactly when each is due.
 - Makeup labs are typically not possible. If you miss one experiment, notify me beforehand to be eligible for make-up data — you'll take an 11-point deduction for not collecting the data yourself, but can still complete the rest of the lab assignments for up to 89 of the 100 possible points.
 - If you miss two experiments, the second missed lab is scored zero.
-- Missing three weeks of lab, or having two incomplete labs, means you cannot pass the course.
+- Missing three lab days, or having two incomplete labs, means you cannot pass the course.
 
 ## Grading Scale
 
