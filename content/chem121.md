@@ -19,12 +19,12 @@ If you read one part of this syllabus, read this one.
 
 | Item | Details |
 |---|---|
-| **What it costs** | **Chemfolio** *(~$20)* + **CHEM&121 Lab Manual** *(~$17)* (Clark Bookstore) + ALEKS (paid through your course registration). |
+| **What it costs** | **Chemfolio** *(~$20)* + **CHEM&121 Lab Manual** *(~$17)* + a scientific calculator and composition notebook (Clark Bookstore) + ALEKS (paid through your course registration). |
 | **When things are due** | Wednesday through Sunday each carry something — see Weekly Flow below for the exact rhythm. Once you learn it, it repeats every module. |
-| **Time to budget** | About 10–12 hours a week outside of lab, plus your 4-hour on-campus lab — see How to Work in This Class. |
+| **Time to budget** | About 10–12 hours a week outside of lab, plus your 4-hour on-campus lab — see How to Work in This Class and What will this class take? |
 | **How to reach me** | Canvas Inbox only — I don't use email during the term. I reply within 24 hours on weekdays. |
 | **Help Hours** | Monday–Thursday, 10:00 AM–12:00 PM and 4:00–5:00 PM. Bring your Chemfolio and whatever you're stuck on. |
-| **The two big ones** | Weekly lab attendance (required every week — see About the Lab Requirement for how a missed lab is handled) and the Final TYC (Teach Your Community) Project — 10% of your grade, in place of a final exam. |
+| **The two big ones** | Weekly lab attendance (required every week; missing three lab days means you can't pass — see About the Lab Requirement) and the Final TYC (Teach Your Community) Project — 10% of your grade, in place of a final exam. |
 | **The AI rule** | Your thinking and your words are the work. Tools can support your learning, but what you submit has to be yours. See the AI Agreement below for the full policy. |
 | **If you fall behind** | No explanation needed. Late work loses 1% per hour after the due date, down to zero after about 5 days — then it can still be submitted for zero credit. See Late Work below for the full policy. |
 
@@ -38,21 +38,23 @@ A few abbreviations come up constantly in this course. Here's what they mean, so
 |---|---|
 | 2-1-1 | Your weekly Team Discussion post, which takes the place of coming to lecture: two STUCK POINTS (one per Activity), one TRIAGE question for your team, and one CALLBACK to last week's TRIAGE digest. Full format: HOW TO: 2-1-1 Team Post Format in Canvas. |
 | TRIAGE digest | Dr. B's weekly answers to your teams' TRIAGE questions, posted Saturdays in Canvas. Week 1 starts with a prepared math digest. |
+| Lecture Group Work | The Canvas grade category for your 2-1-1 posts, replies, and Activity uploads. |
 | Launch | A short video (in Canvas) and a one-page notebook guide (on this site) that set up each week's Activities. |
+| Video Key | A video walkthrough of each Activity that unlocks after your 2-1-1 post; use it to check and correct your work. |
 | OOL | Outside Of Lecture — a separate weekly class discussion, not the 2-1-1. |
 | TYC | Teach Your Community — your Final Project, replacing a final exam. |
 | ALEKS | Your online adaptive homework and textbook-access platform. |
-| DAC | Disability Access Center — Clark's office for accommodations. |
 | Chemfolio | Your required lecture/discussion workbook — you buy this! |
-| TL;DR | "Too long; didn't read" — a quick plain-language summary. Wherever you see TL;DR, that line tells you the gist before the official/detailed text below it. |
 
 ## Your First Week
 
-1. Attend your scheduled lab session. Missing it means being dropped from the course.
-2. Log into Canvas and read the announcements at the top of the course.
-3. Work through Getting Started: Course Orientation, including the ALEKS/Office/OneDrive setup guide — both need to be done by the end of your first lab, so budget the time.
-4. Read this syllabus, especially the Start Here box and the Course Agreements section, and watch the Week 1 Launch.
-5. Confirm you have both your Chemfolio and lab manual from the Clark Bookstore before class — your first 2-1-1 team post is due Thursday of Week 1. In Week 1 only, your TRIAGE question can come from the math in your lab manual Appendices, and your CALLBACK cites a section of the Week 1 Starter TRIAGE digest.
+1. Confirm you have both your Chemfolio and lab manual from the Clark Bookstore before class.
+2. Attend your scheduled lab session. Missing it means being dropped from the course.
+3. Log into Canvas and read the announcements at the top of the course, starting with the Welcome Announcement. The Quick Links on the home page take you straight to Getting Started.
+4. Work through Getting Started: Course Orientation, including the ALEKS/Office/OneDrive setup guides. Read this syllabus, especially the Start Here box and the Course Agreements section. Accept the EULA (our course agreement) by Tuesday at 11:59 pm.
+5. In ALEKS, finish the Knowledge Check and your Math Remediation; Problem Set 1 won't open until both are done. Watch the Week 1 Launch as soon as you can; both need to be done no later than your second lab day. Your first 2-1-1 team post is due Thursday of Week 1. In Week 1 only, your TRIAGE question can come from the math in your lab manual Appendices, and your CALLBACK cites a section of the Week 1 Starter TRIAGE digest.
+
+See you in lab Monday or Tuesday! I'm looking forward to meeting you.
 
 # Course Information
 
@@ -70,7 +72,7 @@ A few abbreviations come up constantly in this course. Here's what they mean, so
 
 # Welcome to Class!
 
-*TL;DR: No lectures — everything happens through weekly team discussions and hands-on labs. Show up, stay engaged, and ask for help before you're stuck.*
+*TL;DR (the quick version): No lectures — everything happens through weekly team discussions and hands-on labs. Show up, stay engaged, and ask for help before you're stuck.*
 
 Welcome, welcome, welcome! I'm Dr. B (Dr. Karl Bailey, he/him), and I'm so glad to be your Chemistry instructor this term. However you landed in this course, I'm glad you're here — let's get into how it actually runs, week to week.
 
@@ -82,13 +84,13 @@ CHEM is a math class combined with a foreign language course, and we move fast. 
 
 ## What can I expect in class?
 
-This course is entirely discussion-based online — there are no traditional lectures. Instead, you'll work through weekly Activities from your Chemfolio in a 2-1-1 Team Discussion format and apply what you're learning hands-on in your required weekly on-campus labs. Labs involve real data collection and analysis, not cookbook steps — more on exactly how in Weekly Flow and the Grading section below.
+Lecture is entirely discussion-based online — there are no traditional lectures. Instead, you'll work through weekly Activities from your Chemfolio in a 2-1-1 Team Discussion format and apply what you're learning hands-on in your required weekly on-campus labs. Labs involve real data collection and analysis, not cookbook steps — more on exactly how in Weekly Flow and the Grading section below.
 
 > **Dr. B's Note:** *If you've taken a science course before, don't assume this one works the same way: there are no traditional lectures, exams happen in person during lab, and labs are real science, not a recipe to follow. More on exactly how below.*
 
 ## What if I need an accommodation?
 
-Clark College and the Disability Access Center (DAC) office assist students with disabilities in pursuing their educational goals. DAC can provide classroom accommodations, as well as serve as a resource to the campus community in striving to make Clark College both an accessible and hospitable place for students with disabilities. Interested in getting accommodations? Begin with [viewing the steps for requesting accommodations](https://www.clark.edu/campus-life/student-support/disability_support/access_procedure.php).
+Clark College and the Disability Access Center (DAC) office assist students with disabilities in pursuing their educational goals. DAC can provide classroom accommodations, as well as serve as a resource to the campus community in striving to make Clark College both an accessible and hospitable place for students with disabilities. We strive to create a welcoming environment for diverse students to seek disability accommodations. Interested in getting accommodations? Begin with [viewing the steps for requesting accommodations](https://www.clark.edu/campus-life/student-support/disability_support/access_procedure.php).
 
 ## Weekly Flow
 
@@ -129,10 +131,10 @@ No classes Monday, January 18 (Martin Luther King Jr. Day) or Monday, February 1
 
 **Why this order matters.** Points come from completing the work, but exams measure what you learned, and exams don't come with a video. If you can only do a problem while the video is playing, you haven't learned it yet. Getting stuck first and then fixing it is what makes it stick.
 
-**How much time.** Plan on 10–12 hours a week outside of lab. Check in with me if either of these happens:
+**How much time.** Plan on 10–12 hours a week outside of lab (see What will this class take? below for a breakdown by grade goal). Check in with me if either of these happens:
 
-- You're regularly spending more than 12 hours a week.
-- You're putting in 10–12 hours and doing all the work, but your exam scores are low.
+- You're regularly spending more time than What will this class take? lists for your grade goal.
+- You're putting in the hours for your grade goal and doing all the work, but your exam scores are low.
 
 Either one means something about how you're working needs adjusting, and that's what Help Hours are for.
 
@@ -144,6 +146,50 @@ Either one means something about how you're working needs adjusting, and that's 
 4. **Message me in Canvas Inbox and tell me where you are.** No explanation or apology needed. Telling me early is how I can help.
 
 > **Dr. B's Note:** *Work smarter, not harder. Slow is smooth, and smooth is fast. Put your effort where it pays off most directly in learning: Lecture Group Work (your 2-1-1 posts and Activity uploads, 15%), ALEKS Problem Sets (10%), and Exams (25%) together make up 50% of your grade — see How Will I Be Graded below. Lab work and OOL matter too, and both take real writing and analysis. Both will feel slow at first, and you'll get faster as we go. That's the point: both are professional expectations in your future career, which is why they're in this class.*
+
+## What will this class take?
+
+*TL;DR: 4 hours in lab each week, plus about 8–12 hours on your own depending on the grade you're aiming for. Your grade reflects your labor and investment.*
+
+To be eligible for a passing grade, you need at least 60% in every grading category and fewer than three missed lab days. Each week includes:
+
+- **4 hours in lab** (2 × 2-hour labs), where you apply the week's Activities
+
+*You're good at different things than the person sitting next to you, and these tasks vary widely in how long they take. The times below assume focused, distraction-minimized work and a solid grasp of the prerequisite math. If you're multitasking (listening to or watching anything else), expect the same work to take three or four times as long.*
+
+**If your goal is a C,** plan on at least **8 hours a week** outside of lab:
+
+- 0.5 h for the Launch video and copying the one-pager
+- 3 h working both Chemfolio Activities on your own — the same 3 hours in-person sections spend in lecture
+- 1 h for your 2-1-1 post and reply
+- 0–1 h finishing the lab (Background, Methods, Results, Findings, Conclusions)
+- 1 h on the ALEKS Problem Set (to complete > 75%)
+- 0–1 h on the OOL post and replies
+- (before each exam) 1 h of study
+
+**If your goal is a B,** plan on at least **10 hours a week** outside of lab:
+
+- 0.5 h for the Launch
+- 1 h reading or listening to the assigned Smith sections (usually two 30-minute chunks)
+- 3 h working both Activities on your own
+- 1 h for your 2-1-1 post and reply
+- 1 h checking and correcting your work with the Video Keys
+- 1–2 h finishing the lab
+- 1–2 h on the ALEKS Problem Set (to complete > 85%)
+- 1 h on the OOL post and replies
+- (before each exam) 1–2 h of study
+
+**If your goal is an A,** plan on at least **12 hours a week** outside of lab:
+
+- 0.5 h for the Launch
+- 1–2 h reading or listening to the assigned Smith sections
+- 3 h working both Activities on your own
+- 1 h for your 2-1-1 post and reply
+- 1–2 h checking and correcting your work with the Video Keys
+- 1–2 h finishing the lab
+- 1–3 h on the ALEKS Problem Set (to complete > 95%)
+- 1–2 h on the OOL post and replies
+- (before each exam) 1–3 h of study
 
 # About Your Instructor
 
@@ -174,7 +220,7 @@ I've spent more than 25 years building and refining active-learning chemistry co
 | **Companion Web Site** | ALEKS (aleks.com), accessed through Canvas |
 | **Software** | Microsoft 365, using your free Clark student account. Log in at office.com to use the web versions of Word, Excel, and OneDrive this term, on the college laptops in lab or at home. Turn in written work as Word or Excel files in Canvas, and scanned Activities as PDFs; Google and Apple file types aren't accepted. |
 | **Electronic Resources** | Canvas Learning Management System. You'll need to scan and upload multi-page PDF files to Canvas — Microsoft OneDrive or Adobe Scan are recommended. OneDrive is the easier choice, since you'll use it for your writing assignments anyway.<br><br>Follow the directions in the Getting Started: Course Orientation guide, which include enabling your Clark student email and Clark Labs account to activate your free Microsoft Office 365 account. |
-| **Privacy & accessibility for course tools and materials** | See Clark's [eLearning accessibility and privacy policies page](https://www.clark.edu/academics/eLearning/policies-standards/accessibility-statements.php) for Canvas, ALEKS, and other tools used in this course. This course also uses PhET simulations and YouTube. Ask me for help setting up accessible features in any of our tools, or contact the Disability Access Center if you'd rather talk with someone outside the course. |
+| **Privacy & accessibility for course tools and materials** | See Clark's [eLearning accessibility and privacy policies page](https://www.clark.edu/academics/eLearning/policies-standards/accessibility-statements.php) for Canvas, ALEKS, and other tools used in this course. This course also uses PhET simulations and YouTube. Accessibility statements: [ALEKS](https://www.mheducation.com/support/aleks-support-center/knowledge/aleks-accessibility-statement-for-higher-ed-math.html) · [PhET](https://phet.colorado.edu/en/accessibility). Ask me for help setting up accessible features in any of our tools, or contact the Disability Access Center if you'd rather talk with someone outside the course. |
 | **Where to find necessary materials** | Chemfolio and your lab manual: [Clark College Bookstore](https://www.clarkbookstore.com/textbook_express.asp?mode=2&step=2).<br><br>ALEKS: access is set up automatically in Canvas once your registration is processed.<br><br>Each week's readings and assignments are linked in that week's Canvas module, with a summary in my Monday announcement. The Launch one-pagers and What's Covered are on this site. |
 
 # What Are the Course Agreements?
@@ -209,6 +255,7 @@ Writing is integral to thinking and expressing yourself. Writing is also difficu
   - Use dictation, translation, and other assistive tools to put your own ideas into words.
   - Use AI to help you find sources and background reading outside of this class's materials.
   - Ask general questions to understand a concept (without pasting in this class's assignments or materials), then check what you learned against your Chemfolio and the Video Keys.
+  - If AI helps you brainstorm or gets an idea moving, credit it the same way you would any other source.
   - Use in-app recommendations on the spelling and grammar of sentences you have written entirely yourself first.
   - Use in-app recommendations to tweak outlines you have written entirely yourself first.
 - **What takes the learning away from you:**
@@ -218,7 +265,7 @@ Writing is integral to thinking and expressing yourself. Writing is also difficu
   - Having an app reply to your classmates or providing their words to an AI tool. **This is a violation of your classmates' privacy as a student at Clark.**
   - Giving any AI tool the learning materials and assignments from this class. **This is a violation of my privacy, as these materials were made by us.**
 - **Not sure whether a use is okay? Ask me before you submit.** Questions about this policy are always welcome.
-- **Evidence of inappropriate AI use will be grounds for submission of an Academic Dishonesty report to the College, along with course sanctions at my discretion.**
+- **Repeat inappropriate AI use will be grounds for submission of an Academic Dishonesty report to the College, along with course sanctions at my discretion.**
 
 > **Dr. B's Note:** *You're entering health careers where accuracy and integrity matter. This policy isn't about distrust — it's about protecting your own growth as a thinker, which is the actual skill you're here to build.*
 
@@ -249,6 +296,8 @@ Alongside that spirit, a few practical expectations:
 - Be a courteous member of the team and don't get in the way of anyone else's learning: post and reply before the due dates, not hours or minutes before.
 - Keep phones and other devices put away in lab unless I approve a use (for example, A2.5 on the first lab day, the graphing workshop, or photos of your lab setup).
 - Tell me as early as you can about anything affecting your ability to take part fully.
+
+This course is designed to prepare you for the intensive nursing or dental hygiene program you are trying to enter. You will need our help to be successful, just ask for it!
 
 *"How you do anything is how you do everything."*
 
@@ -356,6 +405,7 @@ There is no separate revision or regrade policy at this time — the late-work w
 | **[Student Success Coaches](https://www.clark.edu/campus-life/student-support/success-coaches/)** | One-on-one coaching for study/organization skills, emotional and personal support, and connections to college resources. PUB 002 or Zoom. |
 | **[Clark College Tutoring Services](https://www.clark.edu/campus-life/student-support/tutoring/index.php)** | In-person and virtual tutoring via Zoom; see the [Virtual Tutoring Center](https://clarkcollege.instructure.com/courses/2008261) Canvas course; [eTutoringOnline.org](https://etutoringonline.org/) for additional online writing lab support. |
 | **[Clark College Librarians](https://library.clark.edu/)** | One-on-one help with research projects and source citations, in person or by [chat](https://library.clark.edu/content/ask-librarian). |
+| **[Student Resource Workshops](https://www.clark.edu/campus-life/student-support/student-success/success_workshops.php)** | Free, one-hour workshops every quarter on topics like time management, study skills, note taking, test anxiety, and procrastination. |
 
 ## Student Support
 
@@ -363,6 +413,7 @@ There is no separate revision or regrade policy at this time — the late-work w
 |---|---|
 | **[Counseling and Health Center](https://www.clark.edu/campus-life/student-support/counseling/index.php)** | Physical and mental health services to support student wellness and academic success. |
 | **[Office of People and Culture (OPC)](https://www.clark.edu/campus-life/student-support/diversity-and-equity/index.php)** | Supports systemically non-dominant groups navigating Clark College; the [Diversity Center](https://www.clark.edu/campus-life/student-support/diversity-and-equity/diversity_center.php) is a great place to visit between classes. |
+| **[Peer Mentors](https://www.clark.edu/campus-life/student-support/diversity-and-equity/team-1.php)** | Current Clark students who offer peer-to-peer guidance and support. Contact Rosalba De La Rosa Pitkin in the Diversity Center ([rpitkin@clark.edu](mailto:rpitkin@clark.edu)). |
 | **[Penguin Pantry](https://www.clark.edu/campus-life/student-support/penguinpantry/index.php)** | Monthly pre-packaged food boxes. Contact Cath Busha, Dean of Student Engagement ([cbusha@clark.edu](mailto:cbusha@clark.edu)). |
 | **[Basic Needs Hub](https://www.clark.edu/campus-life/student-support/basic-needs/)** | Help with food, housing, and financial challenges — [intake form](https://forms.office.com/r/QYMvHDdhxF). basicneeds@clark.edu · 360-992-2766 · Gaiser Hall (GHL) 216. |
 | **[Advising Services](https://www.clark.edu/enroll/advising-services/)** | Co-create academic plans aligned with your career and personal goals — [schedule an appointment](https://www.clark.edu/enroll/advising-services/schedule.php). |
