@@ -23,7 +23,7 @@ If you read one part of this syllabus, read this one.
 | **When things are due** | Wednesday through Sunday each carry something — see Weekly Flow below for the exact rhythm. Once you learn it, it repeats every module. |
 | **Time to budget** | About 10–12 hours a week outside of lab, plus your 4-hour on-campus lab — see How to Work in This Class and What will this class take? |
 | **How to reach me** | Canvas Inbox only — I don't use email during the term. I reply within 24 hours on weekdays. |
-| **Help Hours** | Monday–Thursday, 10:00 AM–12:00 PM and 4:00–5:00 PM. Bring your Chemfolio and whatever you're stuck on. |
+| **Help Hours** | Monday–Thursday, 10:00 AM–12:00 PM and 4:00–5:00 PM, in my office or online — [book a time](https://bookings.cloud.microsoft/bookwithme/user/4481991c80914c479cdf36a11d6277a5%40clark.edu?anonymous&ismsaljsauthenabled). Bring your Chemfolio and whatever you're stuck on. |
 | **The two big ones** | Weekly lab attendance (required every week; missing three lab days means you can't pass — see About the Lab Requirement) and the Final TYC (Teach Your Community) Project — 10% of your grade, in place of a final exam. |
 | **The AI rule** | Your thinking and your words are the work. Tools can support your learning, but what you submit has to be yours. See the AI Agreement below for the full policy. |
 | **If you fall behind** | No explanation needed. Late work loses 1% per hour after the due date, down to zero after about 5 days — then it can still be submitted for zero credit. See Late Work below for the full policy. |
@@ -200,7 +200,7 @@ To be eligible for a passing grade, you need at least 60% in every grading categ
 | **Instructor Name and pronouns** | Dr. Karl Bailey, Ph.D. (he/him) |
 | **How I like to be addressed** | Dr. B |
 | **Communication** | Canvas Inbox only — I do not use email during the term.<br><br>Not a current student? Reach me at kbailey@clark.edu or 360-992-2313. |
-| **Help Hours** | Monday–Thursday, 10:00 AM–12:00 PM and 4:00–5:00 PM |
+| **Help Hours** | Monday–Thursday, 10:00 AM–12:00 PM and 4:00–5:00 PM, in my office or online — [book a time](https://bookings.cloud.microsoft/bookwithme/user/4481991c80914c479cdf36a11d6277a5%40clark.edu?anonymous&ismsaljsauthenabled) |
 | **Preferred Mode of Communication** | Canvas Inbox — I reply within 24 hours on weekdays. |
 
 ## What can you expect from me?
