@@ -153,7 +153,6 @@ Everything covered in this course, organized by topic and week — useful for co
 - Lab 7 (NOx tube collection, ozone strip placement; finished with a
   Graphing Workshop for air-quality results)
 - Graphing guide: [Lab 7 · Graphing Air Quality Results](launch/chem121-lab07-graphing.html)
-- Also this week: Exam 3 (Ch. 5)
 
 </details>
 
@@ -172,7 +171,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Activity: A15 (7.5–7.8)
 - Activity: A16 (8.1–8.3)
 - Lab 8 (Analysis — "My Waterway Report")
-- Calendar note: 11/11 campus holiday — lecture and lab still held this week
+- Also this week: Exam 3 (Ch. 5 + Ch. 6)
 
 </details>
 
@@ -191,7 +190,6 @@ Everything covered in this course, organized by topic and week — useful for co
 - Activity: A17 (8.4–8.6)
 - Activity: A18 (8.8–8.9)
 - Lab 9 (finished with Water Quality Index calculations)
-- Also this week: Exam 4 (Ch. 6 + Ch. 7)
 
 </details>
 
@@ -215,7 +213,7 @@ Everything covered in this course, organized by topic and week — useful for co
 - Activity: A20 (9.4–9.7)
 - Lab 10
 - Field trip / TYC Outline work sessions
-- Also this week: Exam 5 (Ch. 8 + Ch. 9)
+- Also this week: Exam 4 (Ch. 7 + Ch. 8)
 - Finals week: course potluck
 
 </details>

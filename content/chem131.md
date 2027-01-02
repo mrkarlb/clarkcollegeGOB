@@ -28,7 +28,7 @@ If you read one part of this syllabus, read this one.
 | **The AI rule** | Your thinking and your words are the work. Tools can support your learning, but what you submit has to be yours. See the AI Agreement below for the full policy. |
 | **If you fall behind** | No explanation needed. Late work loses 1% per hour after the due date, down to zero after about 5 days — then it can still be submitted for zero credit. See Late Work below for the full policy. |
 
-**Your grade in one line:** 2-1-1 Team Posts 15% · OOL Discussions 15% · Lab Experiments 25% · Exams 25% · ALEKS Problem Sets 10% · Final TYC Project 10%. **You need at least 60% in every category, including Exams, to pass**, not just a passing overall average.
+**Your grade in one line:** Lecture Group Work 15% · OOL Discussions 15% · Lab Experiments 25% · Exams 25% · ALEKS Problem Sets 10% · Final TYC Project 10%. **You need at least 60% in every category, including Exams, to pass**, not just a passing overall average.
 
 ## Course Terms You'll See
 
@@ -37,7 +37,7 @@ A few abbreviations come up constantly in this course. Here's what they mean, so
 | Term | What it means |
 |---|---|
 | 2-1-1 | Your weekly Team Discussion post, which takes the place of coming to lecture: two STUCK POINTS (one per Activity), one TRIAGE question for your team, and one CALLBACK to last week's TRIAGE digest. Full format: HOW TO: 2-1-1 Team Post Format in Canvas. |
-| TRIAGE digest | Dr. B's weekly answers to your teams' TRIAGE questions, posted Saturdays in Canvas. Week 1 starts with a prepared math digest. |
+| TRIAGE digest | Dr. B's weekly answers to your teams' TRIAGE questions, posted Saturdays in Canvas. Week 1 starts with a prepared Starter digest. |
 | Launch | A short video (in Canvas) and a one-page notebook guide (on this site) that set up each week's Activities. |
 | OOL | Outside Of Lecture — a separate weekly class discussion, not the 2-1-1. |
 | TYC | Teach Your Community — your Final Project, replacing a final exam. |
@@ -52,7 +52,7 @@ A few abbreviations come up constantly in this course. Here's what they mean, so
 2. Log into Canvas and read the announcements at the top of the course.
 3. Work through Getting Started: Course Orientation, including the ALEKS/Office/OneDrive setup guide — both need to be done by the end of your first lab, so budget the time.
 4. Read this syllabus, especially the Start Here box and the Course Agreements section, and watch the Week 1 Launch.
-5. Confirm you have both your Chemfolio and lab manual from the Clark Bookstore before class — your first 2-1-1 team post is due Thursday of Week 1, your second lab day. In Week 1 only, your TRIAGE question can come from the math in your lab manual Appendices, and your CALLBACK cites a section of the Week 1 Starter TRIAGE digest.
+5. Confirm you have both your Chemfolio and lab manual from the Clark Bookstore before class — your first 2-1-1 team post is due Thursday of Week 1, your second lab day. In Week 1 only, your TRIAGE question can come from the lab manual Appendices you start in Week 1 lab (Appendix 1 Molecular Shapes, Appendix 2 Molecular Polarity, Appendix 3 Properties of Organic Compounds), and your CALLBACK cites a section of the Week 1 Starter TRIAGE digest.
 
 # Course Information
 
@@ -143,7 +143,7 @@ Either one means something about how you're working needs adjusting, and that's 
 3. **Use what's already there:** the Launch one-pager and video, your teammates' posts, and the latest TRIAGE digest.
 4. **Message me in Canvas Inbox and tell me where you are.** No explanation or apology needed. Telling me early is how I can help.
 
-> **Dr. B's Note:** *Work smarter, not harder. Slow is smooth, and smooth is fast. Put your effort where it pays off most directly in learning: 2-1-1 Team Posts (15%), ALEKS Problem Sets (10%), and Exams (25%) together make up 50% of your grade — see How Will I Be Graded below. Lab work and OOL matter too, and both take real writing and analysis. Both will feel slow at first, and you'll get faster as we go. That's the point: both are professional expectations in your future career, which is why they're in this class.*
+> **Dr. B's Note:** *Work smarter, not harder. Slow is smooth, and smooth is fast. Put your effort where it pays off most directly in learning: Lecture Group Work (your 2-1-1 posts and Activity uploads, 15%), ALEKS Problem Sets (10%), and Exams (25%) together make up 50% of your grade — see How Will I Be Graded below. Lab work and OOL matter too, and both take real writing and analysis. Both will feel slow at first, and you'll get faster as we go. That's the point: both are professional expectations in your future career, which is why they're in this class.*
 
 # About Your Instructor
 
@@ -166,16 +166,16 @@ I've spent more than 25 years building and refining active-learning chemistry co
 
 # What Course Materials Will I Need?
 
-*TL;DR: Chemfolio + your lab manual (Clark Bookstore) + ALEKS (set up automatically in Canvas).*
+*TL;DR: Chemfolio + your lab manual + a scientific calculator + a composition notebook, all by your first lab day (Clark Bookstore). ALEKS and your eTextbook are already paid for and set up in Canvas.*
 
 | Item | Details |
 |---|---|
-| **Texts/Other learning materials** | **Chemfolio** (lecture workbook) — required, drives our 2-1-1 discussion format. *(~$20, edition/ISBN TBD)*<br><br>**CHEM&131 Lab Manual** (lab manual) — required. *(~$17, edition/ISBN TBD)*<br><br>**Composition Notebook**, college ruled, 7.5 x 10 in — required.<br><br>**Scientific or Graphing Calculator** — required physical calculator, no alternative electronic devices. If you'll be taking Math 146 Statistics, we recommend a graphing calculator (Ti-84 or Ti-Nspire); otherwise any scientific calculator (Ti-34 Multiview, Ti-36 Pro, or Ti-30Xs Multiview) works. Available for purchase at the Clark Bookstore or rent at the Library.<br><br>**ALEKS** — required online homework platform, includes access to the Smith textbook. Paid through your course registration. |
+| **Texts/Other learning materials** | **Chemfolio** (lecture workbook) — required, drives our 2-1-1 discussion format. Bring it to every lab along with your calculator; labs are built on its Activities. *(~$20, edition/ISBN TBD)*<br><br>**CHEM&131 Lab Manual** (lab manual) — required. Bring it to every lab session. *(~$17, edition/ISBN TBD)*<br><br>**Composition Notebook**, college ruled, 7.5 x 10 in — required. It holds only your Launch one-pager notes and your ALEKS homework journal, not textbook notes. You can use it on exams, along with your Chemfolio and lab manual.<br><br>**Scientific or Graphing Calculator** — required physical calculator, no alternative electronic devices. If you'll be taking Math 146 Statistics, we recommend a graphing calculator (Ti-84 or Ti-Nspire); otherwise any scientific calculator (Ti-34 Multiview, Ti-36 Pro, or Ti-30Xs Multiview) works. Available for purchase at the Clark Bookstore or rent at the Library.<br><br>**ALEKS** — required online homework platform, paid through your course registration. ALEKS 360 hosts your eTextbook: *Principles of General, Organic, and Biological Chemistry*, Janice Smith, 3rd edition. Assigned readings and audiobook chapters are linked in Canvas. An optional printed companion is sold at the Clark Bookstore. |
 | **Companion Web Site** | ALEKS (aleks.com), accessed through Canvas |
-| **Software** | Microsoft Office (primarily Word and Excel) — accessible right inside Canvas through the Microsoft Education integration, using your free Clark student Office 365 account. |
-| **Electronic Resources** | Canvas Learning Management System. You'll need to scan and upload multi-page PDF files to Canvas — Microsoft OneDrive or Adobe Scan are recommended.<br><br>Follow the directions in the Getting Started: Course Orientation guide, which include enabling your Clark student email and Clark Labs account to activate your free Microsoft Office 365 account. |
-| **Privacy & accessibility for course tools and materials** | See Clark's [eLearning accessibility and privacy policies page](https://www.clark.edu/academics/eLearning/policies-standards/accessibility-statements.php) for Canvas, ALEKS, and other tools used in this course. |
-| **Where to find necessary materials** | Chemfolio and your lab manual: [Clark College Bookstore](https://www.clarkbookstore.com/textbook_express.asp?mode=2&step=2).<br><br>ALEKS: access is set up automatically in Canvas once your registration is processed. |
+| **Software** | Microsoft 365, using your free Clark student account. Log in at office.com to use the web versions of Word, Excel, and OneDrive this term, on the college laptops in lab or at home. Turn in work as Word or Excel files in Canvas; Google and Apple file types aren't accepted. |
+| **Electronic Resources** | Canvas Learning Management System. You'll need to scan and upload multi-page PDF files to Canvas — Microsoft OneDrive or Adobe Scan are recommended. OneDrive is the easier choice, since you'll use it for your writing assignments anyway.<br><br>Follow the directions in the Getting Started: Course Orientation guide, which include enabling your Clark student email and Clark Labs account to activate your free Microsoft Office 365 account. |
+| **Privacy & accessibility for course tools and materials** | See Clark's [eLearning accessibility and privacy policies page](https://www.clark.edu/academics/eLearning/policies-standards/accessibility-statements.php) for Canvas, ALEKS, and other tools used in this course. This course also uses PhET simulations and YouTube. Ask me for help setting up accessible features in any of our tools, or contact the Disability Access Center if you'd rather talk with someone outside the course. |
+| **Where to find necessary materials** | Chemfolio and your lab manual: [Clark College Bookstore](https://www.clarkbookstore.com/textbook_express.asp?mode=2&step=2).<br><br>ALEKS: access is set up automatically in Canvas once your registration is processed.<br><br>Each week's readings and assignments are linked in that week's Canvas module, with a summary in my Monday announcement. The Launch one-pagers and What's Covered are on this site. |
 
 # What Are the Course Agreements?
 
@@ -247,6 +247,7 @@ Alongside that spirit, a few practical expectations:
 - Complete each week's assignments — discussions, labs, ALEKS — by the posted due date.
 - Attend your scheduled labs (both) every week; all lab hours are required to pass the course — see the Lab Requirement section below for exactly what that means.
 - Be a courteous member of the team and don't get in the way of anyone else's learning: post and reply before the due dates, not hours or minutes before.
+- Keep phones and other devices put away in lab unless I approve a use (for example, A2.5 on the first lab day or photos of your lab setup).
 - Tell me as early as you can about anything affecting your ability to take part fully.
 
 *"How you do anything is how you do everything."*
@@ -277,22 +278,22 @@ The table below lists the learning outcomes for this course with the correspondi
 
 | Course Outcomes | Assessment of Course Outcomes |
 |---|---|
-| CLO1 | ALEKS Problem Sets, 2-1-1 Team Posts, Lab Experiments, OOL Discussions, Final TYC Project |
-| CLO2 | Exams, ALEKS Problem Sets, 2-1-1 Team Posts, Lab Experiments, Final TYC Project |
-| CLO3 | Exams, ALEKS Problem Sets, 2-1-1 Team Posts, Lab Experiments, Final TYC Project |
+| CLO1 | ALEKS Problem Sets, Lecture Group Work, Lab Experiments, OOL Discussions, Final TYC Project |
+| CLO2 | Exams, ALEKS Problem Sets, Lecture Group Work, Lab Experiments, Final TYC Project |
+| CLO3 | Exams, ALEKS Problem Sets, Lecture Group Work, Lab Experiments, Final TYC Project |
 | CLO4 | OOL Discussions, Lab Experiments, Final TYC Project |
 
 # How Will I Be Graded, and Why?
 
-*TL;DR: 2-1-1 Team Posts 15% · OOL Discussions 15% · Lab Experiments 25% · Exams 25% · ALEKS Problem Sets 10% · Final TYC Project 10%. Here's why those weights, and the full breakdown.*
+*TL;DR: Lecture Group Work 15% · OOL Discussions 15% · Lab Experiments 25% · Exams 25% · ALEKS Problem Sets 10% · Final TYC Project 10%. Here's why those weights, and the full breakdown.*
 
-These weights aren't arbitrary. Lab Experiments and Exams carry the most weight, 25% each. Labs are where the real demonstration of your learning happens — applying what you know, not just recognizing it. Exams are where you show what you've learned on your own, without a Video Key playing. 2-1-1 Team Posts and OOL Discussions are lighter individually, but combined (30%) they carry as much weight as Labs. ALEKS Problem Sets support your learning but aren't proof of understanding on their own, which is why they carry 10%. The Final TYC Project replaces a comprehensive exam because teaching a concept to someone else is a better test of whether you actually understand it than a timed exam is (e.g. “Learn one, do one, teach one.”)
+These weights aren't arbitrary. Lab Experiments and Exams carry the most weight, 25% each. Labs are where the real demonstration of your learning happens — applying what you know, not just recognizing it. Exams are where you show what you've learned on your own, without a Video Key playing. Lecture Group Work and OOL Discussions are lighter individually, but combined (30%) they carry more weight than Labs or Exams alone. ALEKS Problem Sets support your learning but aren't proof of understanding on their own, which is why they carry 10%. The Final TYC Project replaces a comprehensive exam because teaching a concept to someone else is a better test of whether you actually understand it than a timed exam is (e.g. “Learn one, do one, teach one.”)
 
 ## Assignment Categories and Their Percentage of the Final Grade
 
 | Category | Weight | What it is |
 |---|---|---|
-| 2-1-1 Team Posts | 15% | Weekly 2-1-1 Team Discussions — one post Thursday (STUCK POINTS, TRIAGE, CALLBACK), one reply Sunday to a teammate's STUCK POINTS, and both lecture Activities completed and uploaded |
+| Lecture Group Work | 15% | Weekly 2-1-1 Team Discussions — one post Thursday (STUCK POINTS, TRIAGE, CALLBACK), one reply Sunday to a teammate's STUCK POINTS, and both lecture Activities completed and uploaded |
 | OOL Discussions | 15% | Weekly Outside-of-Lecture discussion post and replies |
 | Lab Experiments | 25% | Weekly on-campus labs — Background, Methods, Results, Findings, and Conclusions (100 points per lab) |
 | Exams | 25% | In person, given during lab (Weeks 4, 6, 8, and 10). When your next exam score improves, it replaces your lowest exam score so far. |
@@ -307,7 +308,6 @@ Lab hours are part of this course's official credit hours — 1 of your 5 credit
 
 - Each lab has five parts, totaling 100 points: Background (10 pts) and Methods (40 pts), Results (20 pts), and Findings (10 pts) and Conclusions (20 pts) — see Weekly Flow above for exactly when each is due.
 - Makeup labs are typically not possible. If you miss one experiment, notify me beforehand to be eligible for make-up data — you'll take an 11-point deduction for not collecting the data yourself, but can still complete the rest of the lab assignments for up to 89 of the 100 possible points.
-- If you miss two experiments, the second missed lab is scored zero.
 - Missing three lab days, or having two incomplete labs, means you cannot pass the course.
 
 ## Grading Scale

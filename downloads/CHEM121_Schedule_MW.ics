@@ -163,11 +163,10 @@ UID:121-mw-w27-13@clarkcollegeGOB
 DTSTAMP:20261220T010158Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-SUMMARY:CHEM&121 – Solubility + Exam
+SUMMARY:CHEM&121 – Solubility
 DESCRIPTION:Week 7 — Activity A14 (7.0-7.4): Solubility | Graphing Worksh
- op 2 for air-quality results | Exam 3 – Stoichiometry\, Energy\, Equilib
- rium (Ch.5)
-SEQUENCE:1
+ op 2 for air-quality results
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:121-mw-w27-14@clarkcollegeGOB
@@ -184,10 +183,11 @@ UID:121-mw-w27-15@clarkcollegeGOB
 DTSTAMP:20261220T010158Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:CHEM&121 – Acids\, Bases
+SUMMARY:CHEM&121 – Acids\, Bases + Exam
 DESCRIPTION:Week 8 — Activity A16 (8.0-8.3): Acids\, Bases | LAB8 Day 2 A
- nalysis – My Waterway Report
-SEQUENCE:1
+ nalysis – My Waterway Report | Exam 3 – Stoichiometry\, Energy\, Equil
+ ibrium\, Gases (Ch.5+6)
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:121-mw-w27-16@clarkcollegeGOB
@@ -204,10 +204,10 @@ UID:121-mw-w27-17@clarkcollegeGOB
 DTSTAMP:20261220T010158Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:CHEM&121 – Buffers + Exam
+SUMMARY:CHEM&121 – Buffers
 DESCRIPTION:Week 9 — Activity A18 (8.8-8.9): Buffers | Finish LAB9 – WQ
- I Calculations | Exam 4 – Gases and Solubility\, Dosing (Ch.6+7)
-SEQUENCE:1
+ I Calculations
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:121-mw-w27-18@clarkcollegeGOB
@@ -226,9 +226,9 @@ DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:CHEM&121 – Imaging and Nuclear Energy + Exam
 DESCRIPTION:Week 10 — Activity A20 (9.4-9.7): Imaging and Nuclear Energy 
- | LAB10: UV Radiation and Alginate Beads | Exam 5 – Proton and Electron 
- Transfer Reactions (Ch.8+9)
-SEQUENCE:1
+ | LAB10: UV Radiation and Alginate Beads | Exam 4 – Solutions\, Acids\, 
+ Bases and Buffers (Ch.7+8)
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:121-mw-w27-outline@clarkcollegeGOB
