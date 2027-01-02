@@ -244,7 +244,8 @@ async function dayOneHtml(courseData, title) {
   <h1>${title}</h1>
   <div class="sub">Dr. Karl Bailey (Dr. B) · ${courseData.meta.term} · Canvas Inbox only</div>
   ${s.starthere.replace("<h1>Start Here</h1>", "").replace(/<table>/, '<table class="def">')}
-  ${s.weeklyflow}
+  ${s.firstweek}
+  ${s.weeklyflow.split("<h2>How to Work in This Class</h2>")[0]}
   <div class="foot">This is the condensed version, generated automatically from the same source as the full syllabus — so it can never drift out of sync. The full syllabus (with grading detail, the AI agreement, lab requirements, and all college policies) is linked from the top of the living syllabus page. If anything here and the full syllabus disagree, the full syllabus online is correct.</div>
   </body></html>`;
 }
